@@ -39,7 +39,7 @@ This background should be a `320 x 240` (game resolution) image. It is typically
 
 #### Board logo
 
-> Appears over the spashscreen background.
+> Appears over the splashscreen background.
 
 This image should be `250 x 100`. It is currently shrunk a little bit depending on the replaced board. It should contain the title of the board. The original board logos all are styled related to the board theme.
 
@@ -47,7 +47,9 @@ This image should be `250 x 100`. It is currently shrunk a little bit depending 
 
 > Appears in the warp pipe when choosing a board
 
-This image should be `128 x 64` and should be made with a specific surrounding transparent area. [This mask](http://i.imgur.com/sj729Rg.png) can be used to help select that area in an image editor. Currently, you also should switch the image to indexed color mode with at most 255 colors (usually a setting in an image editor).
+This image should be `128 x 64` and should be made with the consideration that it will be automatically rounded/masked at the corners. [This mask](http://i.imgur.com/sj729Rg.png) can be used to help select that area in an image editor. You also should switch the image to indexed color mode with at most 256 colors (usually a setting in an image editor).
+
+The image will be automatically masked for you and will be checked against the color restrictions mentioned above. It will be reduced to 8-bit color by a naive algorithm if the color count is too high, so for the best quality, use an image editor to reduce the palette.
 
 ## Other details
 
@@ -65,7 +67,7 @@ This music is played while on the board itself and through conversations. Curren
 
 #### Difficulty
 
-The original boards were ranked 1 - 3 stars to indicate level of difficulty. The PartyPlanner64 exposes a 1 - 5 ranking that can be set based on how tough you think your board is.
+The original boards were ranked 1 - 3 stars to indicate level of difficulty. PartyPlanner64 exposes a 1 - 5 ranking that can be set based on how tough you think your board is.
 
 ## Editing the board
 
@@ -99,9 +101,9 @@ Certain characters can appear on the map along with the players, mostly as decor
 
 > There are strict counts of how many characters can be added to a board. This can vary depending on the board you overwrite.
 
-**Toad**: Include one Toad per star space, and preferably keep the Toad nearby to the space. Only the active star space's Toad will appear, and nearest Toad to the space will be considered associated with a particular star space.
+**Toad**: Include up to one Toad per star space, and preferably keep the Toad nearby to the space. Only the active star space's Toad will appear, and nearest Toad to the space will be considered associated with a particular star space.
 
-**Bowser**: Include at most one Bowser, typically near a `Bowser` event.
+**Bowser**: Include at most one Bowser, typically near a space with a `Bowser` event.
 
 **Boo**: Include 1 - 2 Boos, typically near `Boo` events.
 
@@ -121,14 +123,14 @@ With spaces in place, you now need to connect them. The top actions in the **Too
 
 Boards that meet certain criteria can replace the existing boards in the game.
 
-First, load a compatible Mario Party ROM by clicking **Load ROM** in the toolbar.
+First, load a compatible Mario Party ROM by clicking **Load ROM** from the toolbar.
 
 > Currently, only the USA Mario Party ROM is supported. Previously edited ROMs from PartyPlanner64 are also compatible.
 
 Then, select the board you want to write from the board list, and click the **Overwrite** dropdown that appeared in the toolbar. The available ROM boards to overwrite will be listed.
 
-> Currently, you can only overwrite DK's Jungle Adventure.
-
 If your board is simple enough to be inserted into the ROM, you will be able to select one of the existing board to overwrite. If there are some issues preventing overwriting, they will be indicated below the board as warnings.
+
+> Currently, you can only overwrite DK's Jungle Adventure.
 
 > Even if you receive no warnings, there could be problems when running the game. File an Issue if you think there is a board validation rule that should be added, or something should be working when it is not.
