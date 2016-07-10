@@ -1,0 +1,71 @@
+The **FORM** file format appears to be a package format for model data. PartyPlanner64 only needs to do minimal manipulation of FORM structures.
+
+## Structure
+
+FORM is simply the name of the file format because the first magic in each file is FORM, but in reality the contents nested within the FORM have the exact same structure but with a different magic; it is a generic data container format.
+
+    struct FormEntry {
+        u32/u64 entry_magic; // "FORM" or another identifier
+        u32 entry_len; // Length of the entire entry starting just after this u32.
+        u8 contents[entry_len];
+    }
+
+The `entry_len` is byte-accurate, but the format will always pad the next `FormEntry` to align on 16 bits.
+
+### Entry Types
+
+`FORM` is always the outer entry that holds multiple entries. These are the known entry types and descriptions (if known).
+
+| Type        | Description    |
+| :---------- | :------------- |
+| `FORM`      | Always just a wrapper around a series of entries.  |
+| `HBINMODE`  | Unknown.  |
+| `OBJ1`      | Object?  |
+| `ATR1`      |   |
+| `VTX1`      | Vertices?  |
+| `FAC1`      |   |
+| `MTN1`      |   |
+| `SKL1`      | Skeleton?  |
+| `BMP1`      | Bitmap data.  |
+| `PAL1`      | Palette data.  |
+| `STRG`      | Strings.  |
+
+The order in which the types are listed above is the typical order they appear. There may be more than one of the same type (particularly for bitmap and palette data) and the entries of the same type are usually grouped together. It is not known if the ordering or grouping is mandated by the game engine.
+
+#### Bitmap data
+
+The bitmap data seems to have the following structure.
+
+    struct BMP1Contents {
+        u16 mystery; // Palette entry?
+        u16 mystery; // 0x0128
+        u16 decoded_size; // Not exactly but an overestimate it seems
+        u16 width; // Byte width
+        u16 height; // Byte height
+        u16 mystery; // BPP?
+        u16 mystery; // zeroes
+        u16 encoded_size; // Size of the encoded image in bytes
+        // bitmap data follows
+    }
+
+Typically, there are an equal amount of `BMP1` and `PAL1` entries in a FORM, although there may be some way to share palettes.
+
+#### Palette data
+
+The palette data seems to have the following structure.
+
+    struct PAL1Contents {
+        u16 mystery; // Matches the first mystery in BMP1Contents
+        u16 color_count; // Number of palette entries
+        // Palette colors follow one by one
+    }
+
+#### Strings
+
+The strings present within FORM typically appear to be file names. They may relate to the rest of the entries of the FORM. These strings are not encoded in the same way as the displayed game text; they appear to be plain ASCII or another standard encoding.
+
+    struct STRGContents {
+        u16 str_count; // Number of strings packed within.
+        u8[str_count] str_lens; // Byte lengths of each string
+        // All the strings one after another follow, no delimiters or null bytes.
+    }
