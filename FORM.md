@@ -21,9 +21,9 @@ The `entry_len` is byte-accurate, but the format will always pad the next `FormE
 | `FORM`      | Always just a wrapper around a series of entries.  |
 | `HBINMODE`  | Unknown.  |
 | `OBJ1`      | Object?  |
-| `ATR1`      |   |
+| `ATR1`      | Attributes?  |
 | `VTX1`      | Vertices?  |
-| `FAC1`      |   |
+| `FAC1`      | Faces?  |
 | `MTN1`      |   |
 | `SKL1`      | Skeleton?  |
 | `BMP1`      | Bitmap data.  |
