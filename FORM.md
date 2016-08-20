@@ -1,5 +1,7 @@
 The **FORM** file format appears to be a package format for model data. PartyPlanner64 only needs to do minimal manipulation of FORM structures.
 
+It is speculated that this format is turned into display list(s) at runtime.
+
 ## Structure
 
 FORM is simply the name of the file format because the first magic in each file is FORM, but in reality the contents nested within the FORM have the exact same structure but with a different magic; it is a generic data container format.
@@ -19,18 +21,53 @@ The `entry_len` is byte-accurate, but the format will always pad the next `FormE
 | Type        | Description    |
 | :---------- | :------------- |
 | `FORM`      | Always just a wrapper around a series of entries.  |
-| `HBINMODE`  | Unknown.  |
+| `HBINMODE`  | Unknown  |
 | `OBJ1`      | Object?  |
+| `COL1`      | Colors  |
+| `MAT1`      | Material?  |
 | `ATR1`      | Attributes?  |
-| `VTX1`      | Vertices?  |
+| `VTX1`      | Vertex data  |
 | `FAC1`      | Faces?  |
 | `MTN1`      |   |
 | `SKL1`      | Skeleton?  |
-| `BMP1`      | Bitmap data.  |
-| `PAL1`      | Palette data.  |
+| `BMP1`      | Bitmap data  |
+| `PAL1`      | Palette data  |
 | `STRG`      | Strings.  |
+| `MAP1`      | Map?  |
 
 The order in which the types are listed above is the typical order they appear. There may be more than one of the same type (particularly for bitmap and palette data) and the entries of the same type are usually grouped together. It is not known if the ordering or grouping is mandated by the game engine.
+
+#### Color data
+
+This is just a simple array of RGBA32 colors, leading with the number of colors.
+
+    struct COL1Contents {
+        u16 color_count; // Number of colors entries
+        u32 colors[color_count]
+    }
+
+#### Vertex data
+
+This includes what you would expect (x, y, z coordinates) as well as some other mysterious values.
+
+    struct VTX1Contents {
+        u16 vertex_count;
+        u16 mystery1; // Always 0x0001
+        f16 mysteryf1; // A float value
+        f16 mysteryf2; // A float value
+        VTX1VertexEntry vertices[vertex_count];
+    }
+
+    struct VTX1VertexEntry {
+      f16 x;
+      f16 y;
+      f16 z; // xyz order not certain
+      u8 mystery1;
+      u8 mystery2;
+      u8 mystery3; // These take either 0 or certain common values (0x78 in particular)
+
+      // Yes, that's 9 bytes per entry
+    }
 
 #### Bitmap data
 
