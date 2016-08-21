@@ -41,15 +41,63 @@ This seems to be some very core level common assets, including the fonts.
 
 ## Directory 1
 
+This contains Mario's model/animation data.
+
+| Index | Notes |
+| :---- | :---- |
+| 0 - 157 | Animation data (MTNX) |
+| 158   | Large model (FORM) |
+| 159   | Smaller model (FORM) |
+
 ## Directory 2
+
+This contains Luigi's model/animation data.
+
+| Index | Notes |
+| :---- | :---- |
+| 0 - 157 | Animation data (MTNX) |
+| 158   | Large model (FORM) |
+| 159   | Smaller model (FORM) |
 
 ## Directory 3
 
+This contains Yoshi's model/animation data.
+
+| Index | Notes |
+| :---- | :---- |
+| 0 - 157 | Animation data (MTNX) |
+| 158   | Large model (FORM) |
+| 159   | Smaller model (FORM) |
+
 ## Directory 4
+
+This contains Wario's model/animation data.
+
+| Index | Notes |
+| :---- | :---- |
+| 0 - 157 | Animation data (MTNX) |
+| 158   | Large model (FORM) |
+| 159   | Smaller model (FORM) |
 
 ## Directory 5
 
+This contains DK's model/animation data.
+
+| Index | Notes |
+| :---- | :---- |
+| 0 - 157 | Animation data (MTNX) |
+| 158   | Large model (FORM) |
+| 159   | Smaller model (FORM) |
+
 ## Directory 6
+
+This contains Peach's model/animation data.
+
+| Index | Notes |
+| :---- | :---- |
+| 0 - 157 | Animation data (MTNX) |
+| 158   | Large model (FORM) |
+| 159   | Smaller model (FORM) |
 
 ## Directory 7
 
@@ -874,6 +922,38 @@ This directory appears to have maintained its "general asset dump" role.
 | 581 | Horror Land logo |
 
 # Mario Party 3
+
+## Directory 2
+
+This contains Mario's model/animation data.
+
+## Directory 3
+
+This contains Luigi's model/animation data.
+
+## Directory 4
+
+This contains Yoshi's model/animation data.
+
+## Directory 5
+
+This contains Wario's model/animation data.
+
+## Directory 6
+
+This contains DK's model/animation data.
+
+## Directory 7
+
+This contains Peach's model/animation data.
+
+## Directory 8
+
+This contains Waluigi's model/animation data.
+
+## Directory 9
+
+This contains Daisy's model/animation data. Notably, Daisy likely shares data with Peach, because this directory is pretty sparse.
 
 ## Directory 16
 
