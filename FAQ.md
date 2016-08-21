@@ -4,11 +4,7 @@ Answers to some common questions about PartyPlanner64...
 
 ### What games does the editor support?
 
-Currently, only the USA NTSC Mario Party 1 game is supported.
-
-### What games could the editor someday support?
-
-The similarities between the 3 N64 titles suggest that they could all be supported one day. Contribute and help make that possible!
+Only the USA NTSC Mario Party 1 game has decent support right now. The sequels (Mario Party 2 and 3) can be enabled through UI settings, but have incomplete support.
 
 ### Could PartyPlanner64 do _[insert-feature]_ some day?
 

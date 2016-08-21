@@ -4,7 +4,7 @@ Due to differences between the 3 Mario Party titles, you will need to specify th
 
 ## Adding a new board
 
-When PartyPlanner64 is opened, you will have a new MP1 board open for editing. Boards you have made appear in the **board list** on the left as cards.
+When PartyPlanner64 is first opened, you will have a new MP1 board open for editing. Boards you have made appear in the **board list** on the left as cards.
 
 Use the **New Board** option in the toolbar to create a new board that targets a specific game. You can specify a pre-made theme for the board here as well.
 

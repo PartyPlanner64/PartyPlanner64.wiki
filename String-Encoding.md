@@ -1,0 +1,82 @@
+The strings in the string filesystem have a special encoding, and can include fancy things like small icons and colors.
+
+## Mario Party 1
+
+The string format is mostly ASCII in that in can be easily identified and read, but most non-alphanumeric characters have been remapped.
+
+The following describes the character encoding. The byte you would see in the ROM is on the left and the rendered character is in the middle. PartyPlanner64 has its own "universal" encoding for these strings, and this is found in the right column when different than normal ASCII.
+
+| Encoded byte | Rendered character | PartyPlanner64 |
+| :----------- | :----------------- | :------------- |
+| `0x00` | Null byte       | |
+| `0x01` | Begin black color      | |
+| `0x02` | Begin default color    | |
+| `0x03` | Begin red color        | |
+| `0x04` | Begin purple color     | |
+| `0x05` | Begin green color      | |
+| `0x06` | Begin blue color    | |
+| `0x07` | Begin yellow color        | |
+| `0x08` | Begin white color     | |
+| `0x09` | Begin seizure colors     | |
+| `0x0A` | `\n`     | |
+| `0x0B` | Feed old text away     | |
+| `0x0C` | Indicates location the "selection pointer" can move to | |
+| `0x0D` |      | |
+| `0x0E` | `\t`     | |
+| `0x0F` | _nothing_    | |
+| `0x10` | `" "` (space)   | |
+| `0x11` | Replaced with argument 1 in string format | |
+| `0x12` | Replaced with argument 2 in string format | |
+| `0x13` | Replaced with argument 3 in string format | |
+| `0x14` | Replaced with argument 4 in string format | |
+| `0x15` | Replaced with argument 5 in string format | |
+| `0x16` | Replaced with argument 6 in string format | |
+| `0x17 - 0x20` | _unknown / nothing_ | |
+| `0x21` | A button icon | |
+| `0x22` | B button icon | |
+| `0x23` | C Up button icon | |
+| `0x24` | C Right button icon | |
+| `0x25` | C Left button icon | |
+| `0x26` | C Down button icon | |
+| `0x27` | Z button icon | |
+| `0x28` | Analog stick icon | |
+| `0x29` | Coin icon | |
+| `0x2A` | Star icon | |
+| `0x2B` | Start button icon | |
+| `0x2C` | R button icon | |
+| `0x2D - 0x2F` | _nothing_ | |
+| `0x30 - 0x39` | `0 - 9` ASCII | |
+| `0x3A` | Hollow coin icon | |
+| `0x3B` | Hollow star icon | |
+| `0x3C` | `+` (plus) | |
+| `0x3D` | `-` (minus) | |
+| `0x3E` | `×` (multiply)| |
+| `0x3F` | `→` (right arrow) | |
+| `0x40` | _nothing_ | |
+| `0x41 - 0x5A` | `A - Z` ASCII | |
+| `0x5B` | `”` (end double quote) | |
+| `0x5C` | `'` (single quote) | |
+| `0x5D` | `(` | |
+| `0x5E` | `)` | |
+| `0x5F` | `/` | |
+| `0x60` | _nothing_ | |
+| `0x61 - 0x7A` | `a - z` ASCII | |
+| `0x7B` | `:` | |
+| `0x80` | `"` (double quote) | |
+| `0x81` | `°` (degree) | |
+| `0x82` | `,` (comma) | |
+| `0x83` | Upside down degree? | |
+| `0x85` | `.` (period) | |
+| `0xC0` | `“` (start double quote) | |
+| `0xC1` | `”` (end double quote) | |
+| `0xC2` | `!` | |
+| `0xC3` | `?` | |
+| `0xFF` | Show prompt to continue arrow | |
+
+## Mario Party 2
+
+Mostly the same (details need to be added).
+
+## Mario Party 3
+
+Mostly the same (details need to be added).
