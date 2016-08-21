@@ -1,6 +1,6 @@
-The **MTNX** file format is suspected to be related to models or textures. As such, PartyPlanner64 does not (currently) need to interpret this format, and it remains largely a mystery.
+The **MTNX** file format is suspected to be animation data. As such, PartyPlanner64 does not (currently) need to interpret this format, and it remains largely a mystery.
 
-This file format is found exclusively in the main filesystem, both compressed and decompressed, suggesting it sometimes has frequent use and needs fast read performance.
+This file format is found exclusively in the main filesystem, both compressed and decompressed.
 
 | Offset   | Description |
 | :------- | :---------- |
