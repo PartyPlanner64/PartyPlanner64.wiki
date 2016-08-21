@@ -36,3 +36,15 @@ It appears to also be the same as compression type 2. It may be that the decompr
 ## Compression Type 5
 
 Mario Party 3 is the only title to include this compression format.
+
+This is mostly a run-length encoding. The algorithm can be pretty simply described:
+
+1. Read a byte
+
+2. If the byte has the sign bit (byte & 0x80), then get rid of the sign bit and use that to count and copy in that many bytes.
+
+3. If there is no sign bit, use the byte to count and repeat the next byte for that many times.
+
+4. Repeat until decompressed size reached.
+
+Typically this is used when there are a lot of zeroes or repeated single values, like in some images.
