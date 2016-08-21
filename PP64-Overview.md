@@ -1,8 +1,8 @@
-This page aims to describe the approach and techniques PartyPlanner64 uses. You'll want to review the game engine overview to understand the decisions described on this page.
+This page aims to describe the approach and techniques PartyPlanner64 uses. You'll want to review the [[game engine overview|Engine-Overview]] to understand the decisions described on this page.
 
 ## Board Format
 
-PartyPlanner64 works with a universal board file format created for the purposes of the editor. The intent is to extend this format to support Mario Party 1, 2, and 3 boards. The board format is unique to the editor and does not contain any proprietary code.
+PartyPlanner64 works with a universal [[board file format|Board-Format]] created for the purposes of the editor. The intent is to extend this format to support Mario Party 1, 2, and 3 boards. The board format is unique to the editor and does not contain any proprietary code.
 
 ### Why use a new format?
 
@@ -41,7 +41,7 @@ In the board format, the mapping structure simply includes these connections bec
 
 ## HVQ
 
-PP64 doesn't know anything about HVQ, which is surprising given how important it is!
+PP64 doesn't know anything about [[HVQ|HVQ-Image-Format]], which is surprising given how important it is!
 
 For Mario Party 1, PP64 patches the HVQ decompression in ROM with a small ASM hook, and writes a couple dozen lines of logic to check whether the file being decoded is actually HVQ. If not, it performs a direct copy. If it sees HVQ, it jumps back to the original HVQ decode method. This lets PP64 write raw RGBA5551 images in place of HVQ files. This might save performance, but the real reason it is done is because nobody has figured out HVQ!
 
