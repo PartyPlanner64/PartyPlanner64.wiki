@@ -65,11 +65,13 @@ In implementation, these are all _events_, which are described in more general f
 An event, for our purposes, is a hard coded function pointer call that fits within a certain common pattern the game uses.
 
 Events can fire in the following situations:
+
 1. A player touches a space (walking past it).
 2. A player lands on a space.
 3. A turn begins (unusual)
 
 What are some examples of each?
+
 1. Walking over the star space triggers event code to visit Toad.
 2. Stepping on a happening space triggers some surprise event.
 3. Bowser's Magma Mountain uses an event to countdown volcano eruption cooldown at the start of a turn.
@@ -87,6 +89,7 @@ The details from this table seem to be merged into the space information that wa
 ##### Event List
 
 Event lists exist for the sole reason that there may be a (short) sequence of multiple events that could fire on a given space. An event list includes entries that specify:
+
 1. When does the event fire? Walking over the space or landing on it?
 2. A function pointer to the event ASM.
 3. Sometimes "arguments" for the function are also present.
