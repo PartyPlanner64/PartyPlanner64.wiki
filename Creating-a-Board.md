@@ -20,12 +20,12 @@ Your new board will appear very blank at first.
 
 The board itself should be a single `960 x 720` image (![Mario Party 1 only](http://i.imgur.com/1MaevC1.png)) or `1152 x 864` image (![Mario Party 2 only](http://i.imgur.com/mXsckK5.png), ![Mario Party 3 only](http://i.imgur.com/Wyn7gZ4.png)).
 * Try to model the style used by some of the [original boards](http://www.vgmaps.com/Atlas/N64/), and include a slight 3D effect. Incorporating direction arrows is also recommended.
-* Do not include spaces in the image, because PartyPlanner64 is used to add these on top.
+* Do not include game spaces in the image, because PartyPlanner64 is used to add these on top.
 
 #### Large scene background
 (![Mario Party 1 only](http://i.imgur.com/1MaevC1.png), ![Mario Party 2 only](http://i.imgur.com/mXsckK5.png), ![Mario Party 3 only](http://i.imgur.com/Wyn7gZ4.png))
 
-> Used at the start and end of the game with Koopa Troopa and all the players. Used behind the Mini-Game results screen.
+> Used at the start and end of the game with all the players, where they hear briefly about the board, roll the dice to determine player order, and receive 10 coins. Also used as a backdrop to the Mini-Game results screen.
 
 This background should be a `320 x 240` (game resolution) image. The image should be a 3D scene with roughly half of the lower part of the image dedicated to standing room for the players.
 
@@ -49,7 +49,9 @@ This background should be a `320 x 240` (game resolution) image. It is typically
 
 > Appears during the splashscreen / intro screen for the board.
 
-This image should be `250 x 100`. It is currently shrunk a little bit depending on the replaced board. It should contain the title of the board. The original board logos all are styled related to the board theme.
+This image should be `250 x 100` (![Mario Party 1 only](http://i.imgur.com/1MaevC1.png)), `260 x 120` (![Mario Party 2 only](http://i.imgur.com/mXsckK5.png)), or `226 x 120` (![Mario Party 3 only](http://i.imgur.com/Wyn7gZ4.png)).
+
+It should contain the title of the board in Mario Party 1 and 2. In Mario Party 3, the separate "board logo text" asset should contain the text.
 
 ##### Board logo text
 (![Mario Party 3 only](http://i.imgur.com/Wyn7gZ4.png))
@@ -79,7 +81,7 @@ The edges will be automatically masked for you, but there are no color restricti
 
 ##### Mario Party 3 board select
 
-This image should be `64 x 64`. The masking is not really that important for this title, although you should ideally use [this mask](http://i.imgur.com/2sfoAzF.png) and replace the green area with your graphics; all the original boards have that two pixel border.
+This image should be `64 x 64`. The masking is not really that important for this title, although you should ideally use [this mask](http://i.imgur.com/2sfoAzF.png) and replace the green area with your graphics; all the original graphics have that two pixel border.
 
 ## Other details
 
@@ -87,9 +89,13 @@ This image should be `64 x 64`. The masking is not really that important for thi
 
 The board name should be a single line describing the board. It shows up in various places, particularly when selecting a board.
 
+In Mario Party 2, the convention is to name each board _Something_ Land.
+
 #### Board description
 
-Each of the original boards shows a description below the board name when choosing a board. The original descriptions all start with _"Use your Star Power to ..."_ but you can write whatever you want in these two lines.
+Each of the original boards shows a description below the board name when choosing a board.
+
+In Mario Party 1, the original descriptions all start with _"Use your Star Power to ..."_ but you can write whatever you want in these two lines.
 
 #### Background music
 
@@ -144,6 +150,8 @@ Certain characters and objects can appear on the map along with the players, mos
 
 > There are strict counts of how many characters can be added to a board. This can vary depending on the board you overwrite.
 
+> Mario Party 2 and 3 are missing support for some of the common characters (Boo, Banks, Item Shops). These may be supported in a future release.
+
 **Toad**: Include up to one Toad per star space, and preferably keep the Toad nearby to the space. Only the active star space's Toad will appear, and nearest Toad to the space will be considered associated with a particular star space.
 * In Mario Party 3, the **Millennium Star** is the equivalent of Toad.
 
@@ -162,6 +170,10 @@ With spaces in place, you now need to connect them. The top actions in the **Too
 * **Delete**: Erases a space from the board, and any of its connections.
 
 > Branching is currently limited to **2** directions, or the board cannot be used to overwrite another. In the future, this restriction could be lifted.
+
+When you create a split in the board path, the convention is to perform the split starting from an invisible space. If you do split directly from a normal space, the game engine will handle it fine, but if the player runs out of remaining spaces there, they get to pick the direction that turn but only follow it in the next turn.
+
+![Branching Example](http://i.imgur.com/1lrVioa.png)
 
 ## Overwriting a ROM board
 
