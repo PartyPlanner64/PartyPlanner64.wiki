@@ -170,6 +170,42 @@ When you create a split in the board path, the convention is to perform the spli
 
 ![Branching Example](http://i.imgur.com/1lrVioa.png)
 
+### Events
+
+Certain spaces should be marked to indicate that they trigger **events**. In the original boards, there are a lot of various custom events, mostly triggered on Happening Spaces. PartyPlanner64 supports creating boards with a small subset of these events that form the core gameplay features.
+
+When you select a space, the Space Properties toolbox will have a **Events** section where you can select one or more events that will occur on a space.
+
+![Boo Event Example](http://i.imgur.com/AT63gQr.png)
+
+The above space shows a typical example of a Boo event. The invisible space has the _e_ badge to indicate it has one or more events. The "Visit Boo" event is configured to fire when the space is walked over, as indicated by the small blue legs walking.
+
+If you clicked the blue legs icon, it will switch to a standing posture, which indicates that the Boo event would only fire when landing on the space at the end of your turn. When you pick an event, a usual default (walking vs. standing) for that type of event will be chosen for you.
+
+Some spaces have implied events that are always performed. These include:
+
+* Bowser spaces: Always cause Bowser to appear.
+* Mini-Game spaces: Always trigger a Mini-Game when landed on.
+* Mushroom spaces: Always cause the poison/double roll event.
+* Chance Time spaces: Always trigger chance time, except in Mario Party 1 (see below).
+* Item spaces: Always trigger some sort of item game/giveaway.
+* Duel spaces: Always trigger a duel.
+* Game Guy spaces: Always trigger Game Guy's event.
+
+> It is not usual to have more than one event on a space. The only exception is if you have different events for walking over a space vs. landing on it.
+
+> Event support is not ready for Mario Party 2 and 3 yet. These titles do have more space types that perform implied events though, so there is still some variety available.
+
+#### Mario Party 1 events
+
+The following events are available for use in Mario Party 1:
+
+* **Visit Boo**: Causes the thief Boo to appear.
+* **Visit Bowser**: This is typically the event used on an invisible space next to the Bowser character on the map.
+* **Pass Start**: The event/scene triggered when passing Koopa Troopa. This is usually placed on a space that you can only reach once you have made your way around the entire map.
+* **Chance Time**: Triggers a Chance Time. PartyPlanner64 places this on normal Chance Time spaces by default, but you can also use it on any other space, and as a "walk over" event as well, if you choose.
+
+
 ### Special characters/objects
 
 Certain characters and objects can appear on the map along with the players, mostly as decoration in association with a certain event. These are found below the spaces in the **Toolbox**.
