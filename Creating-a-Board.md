@@ -77,11 +77,16 @@ The image will be automatically masked for you and will be checked against the c
 
 This image should be `64 x 48` and should be made with the consideration that it will be automatically rounded/masked at the corners. It displays on the top of a cloud, so it should fade into white at the edges ideally.
 
-The edges will be automatically masked for you, but there are no color restrictions to worry about.
+The edges will be automatically masked for you, but there are no color restrictions to worry about. This mask](http://i.imgur.com/nOlpp7n.png) may help.
 
 #### Mario Party 3 board select
 
 This image should be `64 x 64`. The masking is not really that important for this title, although you should ideally use [this mask](http://i.imgur.com/2sfoAzF.png) and replace the green area with your graphics; all the original graphics have that two pixel border.
+
+### Board select icon
+(![Mario Party 2 only](http://i.imgur.com/mXsckK5.png))
+
+In Mario Party 2, this `32 x 32` brown icon will go alongside the others when choosing a board to play. It should have a transparent background, and the shade of brown that matches well is `#905030`.
 
 ## Other details
 
