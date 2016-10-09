@@ -30,7 +30,7 @@ The board itself should be a single `960 x 720` image (![Mario Party 1 only](htt
 This background should be a `320 x 240` (game resolution) image. The image should be a 3D scene with roughly half of the lower part of the image dedicated to standing room for the players.
 
 ### Conversation background
-(![Mario Party 1 only](http://i.imgur.com/1MaevC1.png), ![Mario Party 2 only](http://i.imgur.com/mXsckK5.png))
+(![Mario Party 1 only](http://i.imgur.com/1MaevC1.png))
 
 > Used when talking to various characters (Bowser, Koopa Troopa, Boo, Toad, etc.)
 
@@ -77,7 +77,7 @@ The image will be automatically masked for you and will be checked against the c
 
 This image should be `64 x 48` and should be made with the consideration that it will be automatically rounded/masked at the corners. It displays on the top of a cloud, so it should fade into white at the edges ideally.
 
-The edges will be automatically masked for you, but there are no color restrictions to worry about. This mask](http://i.imgur.com/nOlpp7n.png) may help.
+The edges will be automatically masked for you, but there are no color restrictions to worry about. [This mask](http://i.imgur.com/nOlpp7n.png) may help.
 
 #### Mario Party 3 board select
 
@@ -210,6 +210,11 @@ The following events are available for use in Mario Party 1:
 * **Pass Start**: The event/scene triggered when passing Koopa Troopa. This is usually placed on a space that you can only reach once you have made your way around the entire map.
 * **Chance Time**: Triggers a Chance Time. PartyPlanner64 places this on normal Chance Time spaces by default, but you can also use it on any other space, and as a "walk over" event as well, if you choose.
 
+#### Mario Party 2 and 3 events
+
+* **Visit Boo**: Causes the thief Boo to appear.
+* **Visit Bank**: Koopa will appear and ask for coins if you pass by, or will give you the bank's savings if you land on the space. Placed on a bank space typically.
+* **Visit Item Shop**: Purchase items from a shop.
 
 ### Special characters/objects
 
@@ -217,22 +222,37 @@ Certain characters and objects can appear on the map along with the players, mos
 * With one of these selected, you can click anywhere on the map and the character will be placed with a new invisible space.
 * If you instead click an existing space, the character will be added to that space.
 
-When adding a character, place them adjacent to the path. Never place them on the path, otherwise the players will run into them!
+When adding these, place them adjacent to the path. Never place them on the path, otherwise the players will run into them!
 
 ![Character Placement Example](http://i.imgur.com/WhOES6V.png)
 
 > There are strict counts of how many characters can be added to a board. This can vary depending on the board you overwrite.
 
-> Mario Party 2 and 3 are missing support for some of the common characters (Boo, Banks, Item Shops). These may be supported in a future release.
+#### Mario Party 1 characters
 
 **Toad**: Include up to one Toad per star space, and preferably keep the Toad nearby to the space. Only the active star space's Toad will appear, and nearest Toad to the space will be considered associated with a particular star space.
-* In Mario Party 3, the **Millennium Star** is the equivalent of Toad.
 
-**Bowser**: Include at most one Bowser, typically near a space with a `Bowser` event. (Mario Party 1 only)
+**Bowser**: Include at most one Bowser, typically near a space with a `Bowser` event.
 
-**Boo**: Include 1 - 2 Boos, typically near `Boo` events. Boo is always visible in Mario Party 1, but appears only when visited in 2 and 3.
+**Boo**: Include 1 - 2 Boos, typically near `Boo` events. Boo is always visible in Mario Party 1.
 
-**Koopa Troopa**: Include at most one Koopa Troopa, typically near the start space and associated with a `Pass Start` event. (Mario Party 1 only)
+**Koopa Troopa**: Include at most one Koopa Troopa, typically near the start space and associated with a `Pass Start` event.
+
+#### Mario Party 2 characters/objects
+
+Bowser and Koopa Troopa are not present in Mario Party 2 or 3. Several new characters/objects are available though:
+
+**Bank**: Place adjacent to a bank space with the bank event. In Mario Party 2, the only purpose of this object is to point the character towards the bank which is drawn as part of the background.
+
+**Bank Coin Stack**: Each Bank can have a coin stack that rests adjacent to it. Koopa will pile coins here as the savings grows.
+
+**Item Shop**: Place adjacent to a space with an item shop event. The purpose of this object is the same as the Bank.
+
+#### Mario Party 3 characters/objects
+
+Same availability as Mario Party 2, but the banks and item shops will actually appear as 3D objects when visited on the map.
+
+**Millennium Star**: The Millennium star is the equivalent of Toad in Mario Party 3.
 
 ## Overwriting a ROM board
 
