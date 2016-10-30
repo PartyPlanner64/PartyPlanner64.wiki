@@ -1,4 +1,4 @@
-The **MTNX** file format is suspected to be animation data. As such, PartyPlanner64 does not (currently) need to interpret this format, and it remains largely a mystery.
+The **MTNX** file format is model animation, or "motion" data. As such, PartyPlanner64 does not (currently) need to interpret this format, and it remains undocumented.
 
 This file format is found exclusively in the main filesystem, both compressed and decompressed.
 
