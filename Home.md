@@ -9,6 +9,7 @@ The following are resources for using and contributing to **PartyPlanner64**, th
 * [Engine Overview](/PartyPlanner64/PartyPlanner64/wiki/Engine-Overview)
 * [ROM Layout](/PartyPlanner64/PartyPlanner64/wiki/ROM-Layout)
 * [RAM Layout](/PartyPlanner64/PartyPlanner64/wiki/RAM-Layout)
+    * [RAM Locations](/PartyPlanner64/PartyPlanner64/wiki/RAM-Locations)
 * [Event Structures](/PartyPlanner64/PartyPlanner64/wiki/Event-Structures)
 * Filesystems
     * [Main Filesystem](/PartyPlanner64/PartyPlanner64/wiki/Main-Filesystem)
