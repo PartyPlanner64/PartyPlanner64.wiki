@@ -1,0 +1,16 @@
+## Mario Party
+
+| Address                   | Description |
+|---------------------------|-------------|
+| `0x800ED142 - 0x800ED143` | Coins in the bank |
+| `0x800ED144 - 0x800ED145` | Stars in the bank |
+
+
+## Mario Party 2
+
+| Address                   | Description |
+|---------------------------|-------------|
+| `0x800F8C7C ~ 0x800F8C90` | Available and bought Mini-Games bit flags |
+| `0x800F8CD2 - 0x800F8CD3` | Saved coin count |
+| `0x800F93AF` | Turns remaining |
+| `0x800FA63C - 0x800FA63F` | Current "scene" number |
