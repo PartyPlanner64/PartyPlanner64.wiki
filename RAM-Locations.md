@@ -14,3 +14,9 @@
 | `0x800F8CD2 - 0x800F8CD3` | Saved coin count |
 | `0x800F93AF` | Turns remaining |
 | `0x800FA63C - 0x800FA63F` | Current "scene" number |
+
+## Mario Party 3
+
+| Address                   | Description |
+|---------------------------|-------------|
+| `0x800CE202 - 0x800CE203` | Current "scene" number |
