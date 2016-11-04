@@ -16,4 +16,6 @@ Perhaps, but it may not necessarily make sense to include certain features in th
 
 If your board is overly complicated, try to simplify it.
 
+Make sure you are running the game with 8MB of RAM. The original games did not require an Expansion Pak and some emulators incorrectly assume 4MB is sufficient.
+
 If it is already pretty straightforward, there could be some other issue in the editor. From PP64, choose *Export Board* to get a copy of the board and submit it along with an issue and someone can investigate why it caused the game to crash. The board file is JSON so it is plain text and could be uploaded to various places.
