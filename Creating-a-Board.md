@@ -100,7 +100,7 @@ In Mario Party 2, the convention is to name each board _Something_ Land.
 
 Each of the original boards shows a description below the board name when choosing a board.
 
-In Mario Party 1, the original descriptions all start with _"Use your Star Power to ..."_ but you can write whatever you want in these two lines.
+In Mario Party 1, the original descriptions all start with _"Use your Star Power to ..."_ but you can write whatever you want in these two lines. Right now, there are no protections against really long strings, and ideally line breaks should be added rather than allowing it to wrap.
 
 ### Background music
 
