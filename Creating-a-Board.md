@@ -224,7 +224,7 @@ Certain characters and objects can appear on the map along with the players, mos
 
 When adding these, place them adjacent to the path. Never place them on the path, otherwise the players will run into them!
 
-![Character Placement Example](http://i.imgur.com/WhOES6V.png)
+![Character Placement Example](http://i.imgur.com/HRjBd36.png)
 
 > There are strict counts of how many characters can be added to a board. This can vary depending on the board you overwrite.
 
