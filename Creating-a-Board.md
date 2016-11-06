@@ -264,7 +264,10 @@ First, load a compatible Mario Party ROM by clicking **Load ROM** from the toolb
 
 Then, select the board you want to write from the board list, and click the **Overwrite** dropdown that appeared in the toolbar. The available ROM boards to overwrite will be listed.
 
-If your board is simple enough to be inserted into the ROM, you will be able to select one of the existing board to overwrite. If there are some issues preventing overwriting, they will be indicated below the board as warnings.
+If your board is simple enough to be inserted into the ROM, you will be able to select one of the existing board to overwrite. If there are some issues with the board, they will be indicated as follows:
+
+- A red icon beside the issue means you cannot overwrite the board until you address the problem.
+- A yellow icon means something is not really right with your board, but the issue will not prevent you from overwriting the board.
 
 > Currently, you can only overwrite specific original boards.
 
