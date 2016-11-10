@@ -20,3 +20,7 @@
 | Address                   | Description |
 |---------------------------|-------------|
 | `0x800CE202 - 0x800CE203` | Current "scene" number |
+| `0x800D1120 - 0x800D1122` | Player 1 items |
+| `0x800D1158 - 0x800D115A` | Player 2 items |
+| `0x800D1190 - 0x800D1192` | Player 3 items |
+| `0x800D11C8 - 0x800D11CA` | Player 4 items |
