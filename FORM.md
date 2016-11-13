@@ -76,11 +76,12 @@ The bitmap data seems to have the following structure.
     struct BMP1Contents {
         u16 mystery; // Palette entry?
         u16 mystery; // 0x0128
-        u16 decoded_size; // Not exactly but an overestimate it seems
+        u8 mystery;
         u16 width; // Byte width
         u16 height; // Byte height
-        u16 mystery; // BPP?
-        u16 mystery; // zeroes
+        u16 mystery;
+        u16 mystery;
+        u16 mystery;
         u16 encoded_size; // Size of the encoded image in bytes
         // bitmap data follows
     }
