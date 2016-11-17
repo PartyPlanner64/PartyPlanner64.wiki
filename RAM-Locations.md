@@ -14,6 +14,10 @@
 | `0x800F8CD2 - 0x800F8CD3` | Saved coin count |
 | `0x800F93AF` | Turns remaining |
 | `0x800FA63C - 0x800FA63F` | Current "scene" number |
+| `0x800FD2D9` | Player 1 item |
+| `0x800FD30D` | Player 2 item |
+| `0x800FD341` | Player 3 item |
+| `0x800FD375` | Player 4 item |
 
 ## Mario Party 3
 
