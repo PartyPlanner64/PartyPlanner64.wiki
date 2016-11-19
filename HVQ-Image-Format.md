@@ -1,22 +1,24 @@
-The **HVQ image format** is a proprietary hybrid vector quantization compression format created by Hudson. Based on the technology used, it is probably similar to JPEG. Being proprietary, there is no source code available.
+The **HVQ image format** is based on proprietary hybrid vector quantization compression created by Hudson. Based on the technology used, it is probably similar to JPEG. Being proprietary, there is no source code available.
 
 Mario Party 1 has one kind of HVQ, and 2 and 3 have a slightly different (more complicated?) flavor of HVQ.
 
 ## What do we know?
 
-PartyPlanner64 does not implement HVQ decoding or encoding. New backgrounds are written raw to the ROM and the game code is patched to skip HVQ decoding if it detects a non-HVQ image.
+PartyPlanner64 does not implement HVQ decoding or encoding. New backgrounds are written raw to the ROM.
+* Mario Party 1 game code is patched to skip HVQ decoding if it detects a non-HVQ image.
+* Mario Party 2 and 3 do not need this patch, they can already read raw images.
 
 There are one or more similar [patents](http://www.google.com/patents/US6714687) describing the file format, which give somewhat of an overview.
 
-Some of the leaked N64 SDKs include the compiled HVQ libraries and some documentation, but, at least for Mario Party 1, this documentation is much newer and does not exactly match the header format seen in the game.
+Some of the leaked N64 SDKs include the compiled HVQ libraries and some documentation, but, at least for Mario Party 1, this documentation is different (newer?) and does not exactly match the header format seen in the game.
 
 The start of the HVQ decoding method begins at the following RAM offsets:
 
 | Game     | Offset    |
 | :------------- | :------------- |
-| Mario Party 1 (U) | `0x4A3A4`   |
+| Mario Party 1 (U) | `0x8004A3A4`   |
 
-> The others are not known at this time but should be easy to hunt down.
+> I don't remember the others but they should be easy to hunt down.
 
 The `JAL` at this address is called with 3 arguments; the two important ones are an offset to the HVQ file and an offset to where it should be decoded. (Third may be important but is a mystery.) PartyPlanner64 hooks in at this instruction.
 
