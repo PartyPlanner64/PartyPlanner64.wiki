@@ -4,7 +4,7 @@
 |---------------------------|-------------|
 | `0x800ED142 - 0x800ED143` | Coins in the bank |
 | `0x800ED144 - 0x800ED145` | Stars in the bank |
-
+| `0x800F09F7` | Current "scene" number |
 
 ## Mario Party 2
 
