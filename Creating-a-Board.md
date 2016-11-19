@@ -175,6 +175,19 @@ When you create a split in the board path, the convention is to perform the spli
 
 ![Branching Example](http://i.imgur.com/1lrVioa.png)
 
+#### Skeleton Key Gates
+
+Support has been added for Skeleton Key gates in Mario Party 3. These gates restrict access to a path unless the player has a Skeleton Key item. Use the Skeleton Key gate tool at the bottom of the Toolbox to mark an existing invisible space as the location of a gate.
+
+![Skeleton Key gate example](http://i.imgur.com/c5S8r2K.png)
+
+The space and board flow around a gate has several restrictions, which the example above illustrates.
+* The gate space and immediate surrounding spaces must be invisible spaces.
+* There should be no other paths intersecting the gate space and immediate surrounding spaces.
+* The two spaces seen in the image that are non-invisible can be of any type, but there should not be more than one space on either side of the gate and its immediate surrounding spaces as pictured. In other words, two or more spaces cannot connect to one of the gate's immediate surrounding invisible spaces.
+
+There are restrictions on the number of gates you can add. The limit right now is the same as the number of gates on the board you are overwriting, typically 2.
+
 ### Events
 
 Certain spaces should be marked to indicate that they trigger **events**. In the original boards, there are a lot of various custom events, mostly triggered on Happening Spaces. PartyPlanner64 supports creating boards with a small subset of these events that form the core gameplay features.
