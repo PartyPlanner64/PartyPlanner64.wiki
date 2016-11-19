@@ -39,6 +39,7 @@ The **activation type** determines under what situations the event code will exe
 | `0x1` | Walk over the space. |
 | `0x3` | Land on the space. |
 | `0x7` | Per-turn event. |
+| `0x8` | Walk over or start on the space. |
 
 ## Event Function
 
