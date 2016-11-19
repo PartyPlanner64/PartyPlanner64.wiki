@@ -17,7 +17,7 @@ The following are resources for using and contributing to **PartyPlanner64**, th
     * [HVQ Filesystem](/PartyPlanner64/PartyPlanner64/wiki/HVQ-Filesystem)
         * [HVQ Backgrounds](/PartyPlanner64/PartyPlanner64/wiki/HVQ-Backgrounds)
     * [String Filesystem](/PartyPlanner64/PartyPlanner64/wiki/String-Filesystem)
-        * [String-Encoding](/PartyPlanner64/PartyPlanner64/wiki/String-Encoding)
+        * [String Encoding](/PartyPlanner64/PartyPlanner64/wiki/String-Encoding)
     * [Audio](/PartyPlanner64/PartyPlanner64/wiki/Audio)
         * [Audio Tracks](/PartyPlanner64/PartyPlanner64/wiki/Audio-Tracks)
 * [Compression](/PartyPlanner64/PartyPlanner64/wiki/Compression)
