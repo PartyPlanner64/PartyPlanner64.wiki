@@ -4,6 +4,8 @@
 |---------------------------|-------------|
 | `0x800ED142 - 0x800ED143` | Coins in the bank |
 | `0x800ED144 - 0x800ED145` | Stars in the bank |
+| `0x800ED5C6 - 0x800ED5C7` | Total turns in game |
+| `0x800ED5C8 - 0x800ED5C9` | Current turn number |
 | `0x800F09F7` | Current "scene" number |
 
 ## Mario Party 2
