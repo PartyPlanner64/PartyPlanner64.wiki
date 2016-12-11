@@ -7,6 +7,14 @@
 | `0x800ED5C6 - 0x800ED5C7` | Total turns in game |
 | `0x800ED5C8 - 0x800ED5C9` | Current turn number |
 | `0x800F09F7` | Current "scene" number |
+| `0x800F32B8 - 0x800F32B9` | Player 1 coin count |
+| `0x800F32BC - 0x800F32BD` | Player 1 star count |
+| `0x800F32E8 - 0x800F32E9` | Player 2 coin count |
+| `0x800F32EC - 0x800F32ED` | Player 2 star count |
+| `0x800F3318 - 0x800F3319` | Player 3 coin count |
+| `0x800F331C - 0x800F331D` | Player 3 star count |
+| `0x800F3348 - 0x800F3349` | Player 4 coin count |
+| `0x800F334C - 0x800F334D` | Player 4 star count |
 
 ## Mario Party 2
 
