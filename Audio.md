@@ -31,8 +31,8 @@ This is a MIDI listing table. For an example, see `0x15396A0` in Mario Party (U)
         u8 constant; // 0x7F
         u16 constant; // 0xFFFF
         u32 soundbank_offset; // From start of S2
-        u32 mystery_offset;
-        u32 tbl_offset;
+        u32 tbl_offset; // From start of B1
+        u32 tbl_offset; // From start of S2
     }
 
 
