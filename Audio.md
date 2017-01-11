@@ -31,8 +31,8 @@ This is a MIDI listing table. For an example, see `0x15396A0` in Mario Party (U)
         u8 constant; // 0x7F
         u16 constant; // 0xFFFF
         u32 soundbank_offset; // From start of S2
-        u32 mystery_offset1;
-        u32 mystery_offset2;
+        u32 mystery_offset;
+        u32 tbl_offset;
     }
 
 
@@ -75,8 +75,8 @@ This is a soundbank format. For an example, see `0x1539E40` in Mario Party (U).
 
     struct ALSound {
         u32 env_offset; // From start of B1, offset to ALEnv
-        u32 keymap_offset;
-        u32 wavetable_offset;
+        u32 keymap_offset; // From start of B1, offset to ALKey
+        u32 wavetable_offset; // From start of B1, offset to ALWave
         u8 sample_pan;
         u8 sample_volume;
         u8 flags;
@@ -105,6 +105,28 @@ This is a soundbank format. For an example, see `0x1539E40` in Mario Party (U).
         u32 wave_len;
         u8 type;
         u8 flags;
+        u16 zeroes;
+        u32 loop_offset; // From start of B1, offset to either ALADPCMLoop or ALRawLoop
+        u32 predictor_offset; // Only if type == AL_ADPCM_WAVE
+        
         // Elsewhere...
-        u8 wave_data[wave_len]; // This is located at ROM[wave_base]
+        u8 wave_data[wave_len]; // This is located at TBL[wave_base]
+    }
+
+    struct ALADPCMWaveInfo {
+        ALADPCMLoop loop;
+        ALADPCMBook book;
+    }
+
+    struct ALADPCMLoop {
+        u32 start;
+        u32 end;
+        u32 count;
+        u16 state[0x10]; // aka next 0x20 bytes
+    }
+
+    struct ALADPCMBook {
+        u32 order;
+        u32 npredictors;
+        s16 predictors[order * npredictors * 8];
     }
