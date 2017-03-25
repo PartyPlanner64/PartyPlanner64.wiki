@@ -2,6 +2,7 @@
 
 | Address                   | Description |
 |---------------------------|-------------|
+| `0x800CB060 - 0x800CB084` | Jump table for converting space type to turn effect |
 | `0x800ED142 - 0x800ED143` | Coins in the bank |
 | `0x800ED144 - 0x800ED145` | Stars in the bank |
 | `0x800ED5C6 - 0x800ED5C7` | Total turns in game |
