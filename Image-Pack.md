@@ -1,4 +1,4 @@
-An **image pack** is a bundling format for one or more images that can each be in a variety of raw or bitmap formats. These are found extensively in the main filesystem, which means they are usually compressed by the filesystem itself.
+An **image pack** is a bundling format for one or more sprite images that can each be in a variety of raw or bitmap formats. These are found extensively in the main filesystem, which means they are usually compressed by the filesystem itself.
 
 The images in an image pack are often closely related; the faces of a dice block, for example, are all in one pack.
 
@@ -32,8 +32,8 @@ Following the header is a series of structures that describe each image. There a
 | `0x0`  | `u32 image_start_offset` |
 | `0x4`  | `u16 image_width` |
 | `0x6`  | `u16 image_height` |
-| `0x8`  | `u16 unknown1` |
-| `0x10`  | `u16 unknown2` |
+| `0x8`  | `u16 unknown1` (origin offset?) |
+| `0x10`  | `u16 unknown2` (origin offset?) |
 
 The unknowns are usually smaller than the width and height. One thought is they may be related to positioning of the image.
 
