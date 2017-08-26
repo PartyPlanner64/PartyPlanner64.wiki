@@ -14,11 +14,11 @@ A scene table entry has the following format:
         u32 rom_start;
         u32 rom_end;
         u32 ram_start;
-        u32 code_start;
+        u32 code_start; // Same as ram_start
         u32 code_end;
-        u32 rodata_start;
+        u32 rodata_start; // Same as code_end
         u32 rodata_end;
-        u32 bss_start;
+        u32 bss_start; // Same as rodata_end
         u32 bss_end;
     }
 
