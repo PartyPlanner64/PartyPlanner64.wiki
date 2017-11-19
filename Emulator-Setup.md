@@ -7,3 +7,10 @@ All custom ROMs produced by PartyPlanner64 require **8MB RDRAM**. This may not b
 ## Mario Party 3
 
 Requires **16K EEPROM save format**.
+
+## Emulator Specifics
+
+### Project 64
+
+* Use a different graphics plugin (GlideN64) if flickering occurs.
+* You'll need to load the ROM so the game-specific settings are available in the Settings window.
