@@ -14,3 +14,15 @@ Requires **16K EEPROM save format**.
 
 * Use a different graphics plugin (GlideN64) if flickering occurs.
 * You'll need to load the ROM so the game-specific settings are available in the Settings window.
+
+### Nemu 64
+
+In the `nemu64.ini` file, make sure there is a `MarioParty3` section that has `EEPromSize=2048`.
+
+    [MarioParty3]
+    Optimize=0
+    inlining=0
+    osHLE=0
+    EEPromSize=2048
+
+The 8MB RAM setting is a general setting you can set from the running program.
