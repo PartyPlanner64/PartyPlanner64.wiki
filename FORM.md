@@ -91,6 +91,30 @@ This includes what you would expect (x, y, z coordinates) as well as some other 
       // Yes, that's 9 bytes per entry
     }
 
+#### Faces data?
+
+    struct FAC1Contents {
+        u16 face_count;
+        u16 mystery1; // 0x0003?
+        u32 mystery2; // 00000000
+        FAC1Entry faces[face_count];
+    }
+
+    struct FAC1Entry {
+        u8 face_type; // 0x16 = 3, 0x35 = 4
+        FAC1VtxEntry vtx_entries[3 or 4, based on face_type]
+        s16 mystery1;
+        s16 mystery2;
+        u8 mystery3; // Always 0x36?
+    }
+
+    struct FAC1VtxEntry {
+        u16 vertex_index; // ? These strictly increase through the FAC1, number equals to # vertices
+        u16 mystery1; // 0xFFFF
+        f32 mystery2;
+        f32 mystery3;
+    }
+
 #### Bitmap data
 
 The bitmap data seems to have the following structure.
