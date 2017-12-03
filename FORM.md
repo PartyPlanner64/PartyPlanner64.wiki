@@ -46,6 +46,28 @@ This is just a simple array of RGBA32 colors, leading with the number of colors.
         u32 colors[color_count]
     }
 
+#### MAT1
+
+    struct MAT1Contents {
+        u16 count;
+        MAT1Entry entries[count];
+    }
+
+    struct MAT1Entry {
+        // Length 12 bytes each
+    }
+
+#### ATR1
+
+    struct ATR1Contents {
+        u16 count;
+        ATR1Entry entries[count];
+    }
+
+    struct ATR1Entry {
+        // Length 13 bytes each
+    }
+
 #### Vertex data
 
 This includes what you would expect (x, y, z coordinates) as well as some other mysterious values.
