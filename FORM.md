@@ -37,6 +37,58 @@ The `entry_len` is byte-accurate, but the format will always pad the next `FormE
 
 The order in which the types are listed above is the typical order they appear. There may be more than one of the same type (particularly for bitmap and palette data) and the entries of the same type are usually grouped together. It is not known if the ordering or grouping is mandated by the game engine.
 
+#### Object data?
+
+    struct OBJ1Contents {
+        u16 obj_count;
+        u16 mystery1; // 0x0001?
+        OBJ1Entry objects[obj_count];
+    }
+
+    struct OBJ1Entry {
+        u16 entry_len; // Total size of struct
+        u8 object_type; // Type of object?
+        u16 object_index; // between 0 and obj_count, but they aren't ordered
+
+        // What follows depends on object_type
+    }
+
+    struct OBJ1Type3A {
+        u16 mystery1; // 0x36
+        u16 face_index; // index into FAC1
+        u16 face_count; // count of faces included, starting at face_index
+        // Followed by 0x18 0x00s
+        f32 mystery2; // 0x3F800000
+        f32 mystery3; // 0x3F800000
+        f32 mystery4; // 0x3F800000
+        // Followed by 0xC 0x00s
+        u8 mystery5; // 0x01
+        // Followed by 0x0000003700
+    }
+
+    struct OBJ1Type3D {
+        u16 mystery_count;
+        u16 mysteries[mystery_count];
+        f32 mystery1;
+        f32 mystery2;
+        f32 mystery3;
+        f32 mystery4;
+        f32 mystery5;
+        f32 mystery6;
+        // Some 3F80s, 00s, etc.
+    }
+
+    struct OBJ1Type3E {
+        // Empty?
+    }
+
+    struct OBJ1Type61 {
+        f32 mystery1;
+        f32 mystery2;
+        f32 mystery3;
+        // Similar end to type 3A
+    }
+
 #### Color data
 
 This is just a simple array of RGBA32 colors, leading with the number of colors.
