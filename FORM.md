@@ -67,8 +67,8 @@ The order in which the types are listed above is the typical order they appear. 
     }
 
     struct OBJ1Type3D {
-        u16 mystery_count;
-        u16 mysteries[mystery_count];
+        u16 subobj_count;
+        u16 subobj_indices[subobj_count];
         f32 mystery1;
         f32 mystery2;
         f32 mystery3;
