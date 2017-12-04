@@ -69,9 +69,9 @@ The order in which the types are listed above is the typical order they appear. 
     struct OBJ1Type3D {
         u16 subobj_count;
         u16 subobj_indices[subobj_count];
-        f32 mystery1;
-        f32 mystery2;
-        f32 mystery3;
+        f32 offset_x;
+        f32 offset_y;
+        f32 offset_z;
         f32 mystery4;
         f32 mystery5;
         f32 mystery6;
@@ -127,8 +127,7 @@ This includes what you would expect (x, y, z coordinates) as well as some other 
     struct VTX1Contents {
         u16 vertex_count;
         u16 mystery1; // Always 0x0001
-        f16 mysteryf1; // A float value
-        f16 mysteryf2; // A float value
+        f32 scale; // Multiple against all xyz values
         VTX1VertexEntry vertices[vertex_count];
     }
 
