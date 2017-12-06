@@ -134,12 +134,10 @@ This includes what you would expect (x, y, z coordinates) as well as some other 
     struct VTX1VertexEntry {
       f16 x;
       f16 y;
-      f16 z; // xyz order not certain
-      u8 mystery1;
-      u8 mystery2;
-      u8 mystery3; // These take either 0 or certain common values (0x78 in particular)
-
-      // Yes, that's 9 bytes per entry
+      f16 z;
+      s8 normal_x; // Should be converted with x/(127+(x<0))
+      s8 normal_y;
+      s8 normal_z;
     }
 
 #### Faces data?
