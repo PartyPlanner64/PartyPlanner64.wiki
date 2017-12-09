@@ -106,7 +106,11 @@ This is just a simple array of RGBA32 colors, leading with the number of colors.
     }
 
     struct MAT1Entry {
-        // Length 12 bytes each
+        u16 mystery1;
+        u16 color_index;
+        u16 mystery2;
+        f32 mystery3;
+        u16 mystery4;
     }
 
 #### ATR1
