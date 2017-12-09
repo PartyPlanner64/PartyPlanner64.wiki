@@ -1,6 +1,6 @@
-The **FORM** file format appears to be a package format for model data. PartyPlanner64 only needs to do minimal manipulation of FORM structures.
+The **FORM** file format packages model data. PartyPlanner64 only needs to do minimal manipulation of FORM structures, but does include a model viewer that utilizes much of the data.
 
-It is speculated that this format is turned into display list(s) at runtime.
+This format is interpreted by the game engine at runtime and converted into a format for the N64 to display.
 
 ## Structure
 
@@ -20,24 +20,28 @@ The `entry_len` is byte-accurate, but the format will always pad the next `FormE
 
 | Type        | Description    |
 | :---------- | :------------- |
-| `FORM`      | Always just a wrapper around a series of entries.  |
-| `HBINMODE`  | Unknown  |
-| `OBJ1`      | Object?  |
-| `COL1`      | Colors  |
-| `MAT1`      | Material?  |
-| `ATR1`      | Attributes?  |
-| `VTX1`      | Vertex data  |
-| `FAC1`      | Faces?  |
-| `MTN1`      |   |
+| `FORM`      | Always just a wrapper around a series of entries. |
+| `HBINMODE`  | Unknown |
+| `OBJ1`      | Objects |
+| `COL1`      | Colors |
+| `MAT1`      | Materials |
+| `ATR1`      | Attributes? |
+| `VTX1`      | Vertices  |
+| `FAC1`      | Faces |
+| `MTN1`      | Embedded animation? |
 | `SKL1`      | Skeleton?  |
 | `BMP1`      | Bitmap data  |
-| `PAL1`      | Palette data  |
-| `STRG`      | Strings.  |
-| `MAP1`      | Map?  |
+| `PAL1`      | Palette |
+| `STRG`      | Strings |
+| `MAP1`      | Map? |
 
 The order in which the types are listed above is the typical order they appear. There may be more than one of the same type (particularly for bitmap and palette data) and the entries of the same type are usually grouped together. It is not known if the ordering or grouping is mandated by the game engine.
 
-#### Object data?
+Throughout many sections, entries will claim a `global_index` that is a globally unique identifier. This is usually how entries refer to each other, which can be confusing since it usually doesn't match the per-section ordering.
+
+#### Objects
+
+There are different types of objects in a list. Some of the objects refer to others, forming a tree relationship.
 
     struct OBJ1Contents {
         u16 obj_count;
@@ -48,7 +52,7 @@ The order in which the types are listed above is the typical order they appear. 
     struct OBJ1Entry {
         u16 entry_len; // Total size of struct
         u8 object_type; // Type of object?
-        u16 object_index; // between 0 and obj_count, but they aren't ordered
+        u16 global_index; // between 0 and obj_count typically
 
         // What follows depends on object_type
     }
@@ -89,7 +93,7 @@ The order in which the types are listed above is the typical order they appear. 
         // Similar end to type 3A
     }
 
-#### Color data
+#### Colors
 
 This is just a simple array of RGBA32 colors, leading with the number of colors.
 
@@ -98,7 +102,7 @@ This is just a simple array of RGBA32 colors, leading with the number of colors.
         u32 colors[color_count]
     }
 
-#### MAT1
+#### Materials
 
     struct MAT1Contents {
         u16 count;
@@ -107,7 +111,7 @@ This is just a simple array of RGBA32 colors, leading with the number of colors.
 
     struct MAT1Entry {
         u16 mystery1;
-        u16 color_index;
+        u16 color_index; // Color of the material
         u16 mystery2;
         f32 mystery3;
         u16 mystery4;
@@ -122,11 +126,12 @@ This is just a simple array of RGBA32 colors, leading with the number of colors.
 
     struct ATR1Entry {
         // Length 13 bytes each
+        // Appears to end with its own `global_index`
     }
 
-#### Vertex data
+#### Vertices
 
-This includes what you would expect (x, y, z coordinates) as well as some other mysterious values.
+Represents vertices in the model. When vertices need to be shared by different faces, there is simply a duplicate vertex.
 
     struct VTX1Contents {
         u16 vertex_count;
@@ -144,7 +149,7 @@ This includes what you would expect (x, y, z coordinates) as well as some other 
       s8 normal_z;
     }
 
-#### Faces data?
+#### Faces
 
     struct FAC1Contents {
         u16 face_count;
@@ -156,53 +161,53 @@ This includes what you would expect (x, y, z coordinates) as well as some other 
     struct FAC1Entry {
         u8 face_type; // 0x16 = 3, 0x35 = 4
         FAC1VtxEntry vtx_entries[3 or 4, based on face_type]
-        s16 mystery1;
-        s16 mystery2;
-        u8 mystery3; // Always 0x36?
+        s16 material_index; // Index into MAT1
+        s16 bitmap_index; // Index into `global_index` ordered BMPs. Can be -1 (0xFFFF)
+        u8 mystery3; // Has certain values, 0x36 is one
     }
 
     struct FAC1VtxEntry {
         u16 vertex_index; // ? These strictly increase through the FAC1, number equals to # vertices
         u16 mystery1; // 0xFFFF
-        f32 mystery2;
-        f32 mystery3;
+        f32 u; // Texture coord, between 0 - 1.0, sometimes negative
+        f32 v; // Texture coord
     }
 
 #### Bitmap data
 
-The bitmap data seems to have the following structure.
+Represents a bitmap image, used for texturing the model.
 
     struct BMP1Contents {
-        u16 mystery; // Palette entry?
+        u16 global_index;
         u16 mystery; // 0x0128
-        u8 mystery;
+        u8 color_count;
         u16 width; // Byte width
         u16 height; // Byte height
-        u16 mystery;
+        u16 palette_global_index; // Associated palette
         u16 mystery;
         u16 mystery;
         u16 encoded_size; // Size of the encoded image in bytes
         // bitmap data follows
     }
 
-Typically, there are an equal amount of `BMP1` and `PAL1` entries in a FORM, although there may be some way to share palettes.
+Typically, there are an equal amount of `BMP1` and `PAL1` entries in a FORM.
 
-#### Palette data
+#### Palette
 
-The palette data seems to have the following structure.
+Defines colors for a bitmap.
 
     struct PAL1Contents {
-        u16 mystery; // Matches the first mystery in BMP1Contents
+        u16 global_index;
         u16 color_count; // Number of palette entries
-        // Palette colors follow one by one
+        RGBA colors[color_count]
     }
 
 #### Strings
 
-The strings present within FORM typically appear to be file names. They may relate to the rest of the entries of the FORM. These strings are not encoded in the same way as the displayed game text; they appear to be plain ASCII or another standard encoding.
+The strings present within FORM appear to be file names. They appear to correlate to other entries by `global_index`. These strings are not encoded in the same way as the displayed game text; they appear to be plain ASCII or another standard encoding.
 
     struct STRGContents {
         u16 str_count; // Number of strings packed within.
-        u8[str_count] str_lens; // Byte lengths of each string
+        u8 str_lens[str_count]; // Byte lengths of each string
         // All the strings one after another follow, no delimiters or null bytes.
     }
