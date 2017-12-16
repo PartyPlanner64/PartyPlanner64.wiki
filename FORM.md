@@ -29,9 +29,9 @@ The `entry_len` is byte-accurate, but the format will always pad the next `FormE
 | `VTX1`      | Vertices  |
 | `FAC1`      | Faces |
 | `MTN1`      | Embedded animation? |
-| `SKL1`      | Skeleton?  |
 | `BMP1`      | Bitmap data  |
 | `PAL1`      | Palette |
+| `SKL1`      | Skeleton?  |
 | `STRG`      | Strings |
 | `MAP1`      | Map? |
 
@@ -55,6 +55,11 @@ There are different types of objects in a list. Some of the objects refer to oth
         u16 global_index; // between 0 and obj_count typically
 
         // What follows depends on object_type
+    }
+
+    struct OBJ1Type10 {
+        u16 skeleton_global_index;
+        // More floats after
     }
 
     struct OBJ1Type3A {
@@ -200,6 +205,16 @@ Defines colors for a bitmap.
         u16 global_index;
         u16 color_count; // Number of palette entries
         RGBA colors[color_count]
+    }
+
+#### SKL1
+
+    struct SKL1Contents {
+        u16 global_index;
+        u8 mystery1;
+        u8 mystery2;
+        u16 obj_global_index; // Refers to an OBJ1 entry, usually 0x3A type
+        // There are more floats after this, probably similar to OBJ1 floats
     }
 
 #### Strings
