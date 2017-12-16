@@ -115,7 +115,7 @@ This is just a simple array of RGBA32 colors, leading with the number of colors.
     }
 
     struct MAT1Entry {
-        u16 mystery1;
+        u16 mystery1; // Affects lighting
         u16 color_index; // Color of the material
         u16 mystery2;
         f32 mystery3;
@@ -124,14 +124,24 @@ This is just a simple array of RGBA32 colors, leading with the number of colors.
 
 #### ATR1
 
+ATR1 is, at least in part, a structure that specifies attributes for bitmaps.
+
     struct ATR1Contents {
         u16 count;
         ATR1Entry entries[count];
     }
 
     struct ATR1Entry {
-        // Length 13 bytes each
-        // Appears to end with its own `global_index`
+        u16 size;
+        u8 mystery1;
+        s16 mystery2;
+        u8 xBehavior;
+        u8 yBehavior;
+        u8 mystery3;
+        u8 mystery4;
+        u8 mystery5;
+        u16 bmp_global_index; // Associated bitmap
+        u8 mystery6;
     }
 
 #### Vertices
