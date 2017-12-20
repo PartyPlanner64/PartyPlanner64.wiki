@@ -221,10 +221,14 @@ Defines colors for a bitmap.
 
     struct SKL1Contents {
         u16 global_index;
+        u8 entry_count;
         u8 mystery1;
-        u8 mystery2;
+    }
+
+    struct SKL1Entry {
         u16 obj_global_index; // Refers to an OBJ1 entry, usually 0x3A type
         // There are more floats after this, probably similar to OBJ1 floats
+        // Some ints after the floats
     }
 
 #### Strings
