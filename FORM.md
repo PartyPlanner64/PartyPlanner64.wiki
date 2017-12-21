@@ -218,10 +218,10 @@ Represents a bitmap image, used for texturing the model.
 
 The bitmap data varies based on the `format` specified in the BMP1 header.
 
-
 | Type        | Description    |
 | :---------- | :------------- |
 | `0x128`     | Paletted data |
+| `0x228`     | Paletted data, but there's extra RGBA data too? |
 | `0x127`     | Raw 32-bit RGBA `RRGGBBAA` |
 | `0x126`     | Appears to be 24-bit per pixel |
 | `0x125`     | Grayscale? Often used with shadows/effects |
