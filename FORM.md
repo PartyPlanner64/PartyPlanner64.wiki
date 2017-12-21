@@ -226,6 +226,8 @@ Defines colors for a bitmap.
 
 #### SKL1
 
+The entries in SKL1 are very similar to those in OBJ1. It is possible that they are separate from OBJ1 only to facilitate direct lookup.
+
     struct SKL1Contents {
         u16 global_index;
         u8 entry_count;
@@ -234,7 +236,7 @@ Defines colors for a bitmap.
 
     struct SKL1Entry {
         u16 obj_global_index; // Refers to an OBJ1 entry, usually 0x3A type
-        // There are more floats after this, probably similar to OBJ1 floats
+        OBJ1ObjTransform transform;
         // Some ints after the floats
     }
 
