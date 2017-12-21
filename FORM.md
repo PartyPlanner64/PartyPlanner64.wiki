@@ -188,9 +188,14 @@ Represents vertices in the model. When vertices need to be shared by different f
         u8 mystery3; // Has certain values, 0x36 is one
     }
 
+    // Speculation on mystery3 above:
+    // 0x36: Face colors
+    // 0x37: Vertex colors
+    // 0x38: ?? (related to MAP1)?
+
     struct FAC1VtxEntry {
         u16 vertex_index; // ? These strictly increase through the FAC1, number equals to # vertices
-        u16 mystery1; // 0xFFFF
+        s16 material_index; // When not 0xFFFF, index into MAT1
         f32 u; // Texture coord, between 0 - 1.0, sometimes negative
         f32 v; // Texture coord
     }
