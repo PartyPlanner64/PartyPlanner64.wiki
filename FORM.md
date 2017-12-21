@@ -37,11 +37,11 @@ The `entry_len` is byte-accurate, but the format will always pad the next `FormE
 
 The order in which the types are listed above is the typical order they appear. There may be more than one of the same type (particularly for bitmap and palette data) and the entries of the same type are usually grouped together. It is not known if the ordering or grouping is mandated by the game engine.
 
-Throughout many sections, entries will claim a `global_index` that is a globally unique identifier. This is usually how entries refer to each other, which can be confusing since it usually doesn't match the per-section ordering.
+Throughout many sections, entries will claim a `global_index` that is a global (mostly) unique identifier. This is usually how entries refer to each other, which can be confusing since it usually doesn't match the per-section ordering.
 
 #### Objects
 
-There are different types of objects in a list. Some of the objects refer to others, forming a tree relationship.
+There are different types of objects in a list. Some of the objects refer to others, forming a tree relationship. There may be multiple objects that claim to have the same `global_index`.
 
     struct OBJ1Contents {
         u16 obj_count;
@@ -59,18 +59,15 @@ There are different types of objects in a list. Some of the objects refer to oth
 
     struct OBJ1Type10 {
         u16 skeleton_global_index;
-        // More floats after
+        OBJ1ObjTransform transform;
     }
 
     struct OBJ1Type3A {
         u16 mystery1; // 0x36
         u16 face_index; // index into FAC1
         u16 face_count; // count of faces included, starting at face_index
-        // Followed by 0x18 0x00s
-        f32 mystery2; // 0x3F800000
-        f32 mystery3; // 0x3F800000
-        f32 mystery4; // 0x3F800000
-        // Followed by 0xC 0x00s
+        OBJ1ObjTransform transform;
+        ...
         u8 mystery5; // 0x01
         // Followed by 0x0000003700
     }
@@ -78,13 +75,7 @@ There are different types of objects in a list. Some of the objects refer to oth
     struct OBJ1Type3D {
         u16 subobj_count;
         u16 subobj_indices[subobj_count];
-        f32 offset_x;
-        f32 offset_y;
-        f32 offset_z;
-        f32 mystery4;
-        f32 mystery5;
-        f32 mystery6;
-        // Some 3F80s, 00s, etc.
+        OBJ1ObjTransform transform;
     }
 
     struct OBJ1Type3E {
@@ -92,10 +83,20 @@ There are different types of objects in a list. Some of the objects refer to oth
     }
 
     struct OBJ1Type61 {
-        f32 mystery1;
-        f32 mystery2;
-        f32 mystery3;
-        // Similar end to type 3A
+        OBJ1ObjTransform transform;
+    }
+
+    // Many object types include this common set of positioning data.
+    struct OBJ1ObjTransform {
+        f32 position_x;
+        f32 position_y;
+        f32 position_z;
+        f32 rotation_x; // degrees
+        f32 rotation_y;
+        f32 rotation_z;
+        f32 scale_x;
+        f32 scale_y;
+        f32 scale_z;
     }
 
 #### Colors
@@ -135,13 +136,19 @@ ATR1 is, at least in part, a structure that specifies attributes for bitmaps.
         u16 size;
         u8 mystery1;
         s16 mystery2;
-        u8 xBehavior;
-        u8 yBehavior;
+        WrappingMode x_behavior;
+        WrappingMode y_behavior;
         u8 mystery3;
         u8 mystery4;
         u8 mystery5;
         u16 bmp_global_index; // Associated bitmap
         u8 mystery6;
+    }
+
+    enum WrappingMode {
+        MirroredRepeatWrapping = 0x2C;
+        RepeatWrapping = 0x2D;
+        Clamp = 0x2E;
     }
 
 #### Vertices
