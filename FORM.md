@@ -25,7 +25,7 @@ The `entry_len` is byte-accurate, but the format will always pad the next `FormE
 | `OBJ1`      | Objects |
 | `COL1`      | Colors |
 | `MAT1`      | Materials |
-| `ATR1`      | Attributes? |
+| `ATR1`      | Attributes |
 | `VTX1`      | Vertices  |
 | `FAC1`      | Faces |
 | `MTN1`      | Embedded animation? |
@@ -123,9 +123,9 @@ This is just a simple array of RGBA32 colors, leading with the number of colors.
         u16 mystery4;
     }
 
-#### ATR1
+#### Attributes
 
-ATR1 is, at least in part, a structure that specifies attributes for bitmaps.
+Each face can specify an index to an attribute. Attributes define the behavior of a bitmap texture.
 
     struct ATR1Contents {
         u16 count;
@@ -184,7 +184,7 @@ Represents vertices in the model. When vertices need to be shared by different f
         u8 face_type; // 0x16 = 3, 0x35 = 4
         FAC1VtxEntry vtx_entries[3 or 4, based on face_type]
         s16 material_index; // Index into MAT1
-        s16 bitmap_index; // Index into `global_index` ordered BMPs. Can be -1 (0xFFFF)
+        s16 atr_index; // Index into ATR1. Can be -1 (0xFFFF).
         u8 mystery3; // Has certain values, 0x36 is one
     }
 
@@ -206,18 +206,26 @@ Represents a bitmap image, used for texturing the model.
 
     struct BMP1Contents {
         u16 global_index;
-        u16 mystery; // 0x0128
-        u8 color_count;
+        u16 format;
+        u8 color_count; // May mean something else for non-paletted
         u16 width; // Byte width
         u16 height; // Byte height
         u16 palette_global_index; // Associated palette
-        u16 mystery;
-        u16 mystery;
-        u16 encoded_size; // Size of the encoded image in bytes
+        u16 mystery1; // Only present for format == 0x128
+        u32 encoded_size; // Size of the encoded image in bytes
         // bitmap data follows
     }
 
-Typically, there are an equal amount of `BMP1` and `PAL1` entries in a FORM.
+The bitmap data varies based on the `format` specified in the BMP1 header.
+
+
+| Type        | Description    |
+| :---------- | :------------- |
+| `0x128`     | Paletted data |
+| `0x127`     | Raw 32-bit RGBA `RRGGBBAA` |
+| `0x126`     | Appears to be 24-bit per pixel |
+| `0x125`     | Grayscale? Often used with shadows/effects |
+| `0x124`     | 4 bits per color? |
 
 #### Palette
 
