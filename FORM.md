@@ -200,6 +200,38 @@ Represents vertices in the model. When vertices need to be shared by different f
         f32 v; // Texture coord
     }
 
+#### MTN1
+
+    struct MTN1Contents {
+        u16 mystery1; // index?
+        u8 count;
+        u16 mystery2; // 0x0082
+    }
+
+    struct MTN1Entry {
+        u16 mystery1; // 0x0034, 0x0026
+        u8 mystery2; // 0x0D
+        u8 mystery3; // 0x4C, 0x17
+        u16 zeroes?;
+        MTN1SubEntry subentries[count];
+    }
+
+    struct MTN1SubEntry {
+        u16 mystery1; // 0x0082
+        u8 mystery2; // 0x45, 0x46, 0x47
+        u16 mystery3; // 0x2354
+        u8 count;
+        MTN1SubSubEntry subsubentries[count];
+    }
+
+    struct MTN1SubSubEntry {
+        u16 mystery1; // 0x00, 0x42, 0x81
+        f32 mystery2;
+        ?32 mystery3;
+        ?32 mystery4;
+    }
+
+
 #### Bitmap data
 
 Represents a bitmap image, used for texturing the model.
