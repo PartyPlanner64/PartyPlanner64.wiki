@@ -270,9 +270,9 @@ Defines colors for a bitmap.
         RGBA colors[color_count]
     }
 
-#### SKL1
+#### Skeleton
 
-The entries in SKL1 are very similar to those in OBJ1. It is possible that they are separate from OBJ1 only to facilitate direct lookup.
+SKL1 represents the model skeleton. Like OBJ1, there is also a tree hierarchy, and the OBJ1ObjTransform sub-structure is even shared. But the tree is represented differently; the first SKL1 entry is the root and each entry is marked as being a parent / having a sibling.
 
     struct SKL1Contents {
         u16 global_index;
@@ -283,7 +283,10 @@ The entries in SKL1 are very similar to those in OBJ1. It is possible that they 
         u8 mystery1; // 0x01
         u16 obj_global_index; // Refers to an OBJ1 entry, usually 0x3A type
         OBJ1ObjTransform transform;
-        // Some ints after the floats
+        // some zeroes
+        u16 next_sibling_relative_index;
+        u16 is_parent_node; // bool
+        u8 mystery2; // 0x1C
     }
 
 #### Strings
