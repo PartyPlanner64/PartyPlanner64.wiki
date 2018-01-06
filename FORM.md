@@ -244,10 +244,10 @@ The entries in SKL1 are very similar to those in OBJ1. It is possible that they 
     struct SKL1Contents {
         u16 global_index;
         u8 entry_count;
-        u8 mystery1;
     }
 
     struct SKL1Entry {
+        u8 mystery1; // 0x01
         u16 obj_global_index; // Refers to an OBJ1 entry, usually 0x3A type
         OBJ1ObjTransform transform;
         // Some ints after the floats
