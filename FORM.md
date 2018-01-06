@@ -57,11 +57,13 @@ There are different types of objects in a list. Some of the objects refer to oth
         // What follows depends on object_type
     }
 
+    // Skeleton object.
     struct OBJ1Type10 {
         u16 skeleton_global_index;
         OBJ1ObjTransform transform;
     }
 
+    // A mesh/leaf object
     struct OBJ1Type3A {
         u16 mystery1; // 0x36
         u16 face_index; // index into FAC1
@@ -73,16 +75,18 @@ There are different types of objects in a list. Some of the objects refer to oth
         u16 mystery4; // Usually 0x37, 0x17, but a value of 0 disables anti-aliasing on textures
     }
 
+    // A grouper object
     struct OBJ1Type3D {
         u16 subobj_count;
         u16 subobj_indices[subobj_count];
         OBJ1ObjTransform transform;
     }
 
+    // These nodes are labeled "null" so likely have limited purpose.
     struct OBJ1Type3E {
-        // Empty?
     }
 
+    // This is a camera node. There are usually 3 - eye, interest, and upper.
     struct OBJ1Type61 {
         OBJ1ObjTransform transform;
     }
