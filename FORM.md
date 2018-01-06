@@ -68,8 +68,9 @@ There are different types of objects in a list. Some of the objects refer to oth
         u16 face_count; // count of faces included, starting at face_index
         OBJ1ObjTransform transform;
         ...
-        u8 mystery5; // 0x01
-        // Followed by 0x0000003700
+        u16 mystery2; // 0x0001
+        u16 mystery3; // Setting bits 0x000X causes some sort of glossy effect. 0x00X0 freezes the object
+        u16 mystery4; // Usually 0x37, 0x17, but a value of 0 disables anti-aliasing on textures
     }
 
     struct OBJ1Type3D {
