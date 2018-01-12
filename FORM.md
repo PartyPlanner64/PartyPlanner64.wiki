@@ -244,7 +244,7 @@ Represents a bitmap image, used for texturing the model.
     struct BMP1Contents {
         u16 global_index;
         u16 format;
-        u8 color_count; // May mean something else for non-paletted
+        u8 color_count; // Or `u8 bpp` for non-paletted
         u16 width; // Byte width
         u16 height; // Byte height
         u16 palette_global_index; // Associated palette
@@ -259,7 +259,7 @@ The bitmap data varies based on the `format` specified in the BMP1 header.
 | :---------- | :------------- |
 | `0x128`     | Paletted data |
 | `0x228`     | Paletted data, but there's extra RGBA data too? |
-| `0x127`     | Raw 32-bit RGBA `RRGGBBAA` |
+| `0x127`     | Raw 32-bit RGBA `RRGGBBAA` or 16-bit `5551` |
 | `0x126`     | Appears to be 24-bit per pixel |
 | `0x125`     | Grayscale? Often used with shadows/effects |
 | `0x124`     | 4 bits per color? |
