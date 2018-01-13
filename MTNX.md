@@ -44,7 +44,7 @@ A track associates data with keyframes.
     enum MTNXTrackType {
         Transform = 0x17
         Rotation = 0x4C
-        ?? = 0x1B
+        Scale = 0x1B
     }
 
     enum MTNXDimension {
