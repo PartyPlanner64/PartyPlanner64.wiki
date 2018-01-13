@@ -33,7 +33,9 @@ A track associates data with keyframes.
         u24 zeroes;
         u16 total_frames;
         u8 mystery; // 0x80
-        u8 obj_index; // Object being animated. Not global index, direct into OBJ1!
+        // The obj being animated by this track.
+        // An index to a type 0x3D object in OBJ1 - not global index!
+        u8 obj_index;
         u16 keyframes_index;
         u16 data_index;
         u16 keyframe_count;
