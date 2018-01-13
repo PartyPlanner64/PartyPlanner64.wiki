@@ -1,11 +1,73 @@
-The **MTNX** file format is model animation, or "motion" data. As such, PartyPlanner64 does not (currently) need to interpret this format, and it remains undocumented.
+The **MTNX** file format contains keyframe animation ("motion") data.
 
 This file format is found exclusively in the main filesystem, both compressed and decompressed.
 
 | Offset   | Description |
 | :------- | :---------- |
 | `0x0`    | `"MTNX"` magic |
-| `0x4`    | `u32 unknown` |
-| `0x8`    | `u16 unknown` |
-| `0xA`    | `u16 unknown` |
-| `0xC`    | `u32 unknown_offsets[]` |
+| `0x4`    | `u32 byte_length` (excluding the magic above) |
+| `0x8`    | `u16 track_count` |
+| `0xA`    | `u16 total_keyframes` |
+| `0xC`    | `u32 unknown_offset` |
+| `0x10`   | `u32 keyframes_offset` |
+| `0x14`   | `u32 data_offset` |
+| `0x18`   | `u32 track_offsets[track_count]` (points to `MTNXTrack` below)|
+
+The remainder of the file is composed of four arrays of data.
+
+    struct MNTXBody {
+        u8 unknowns[track_count];
+        u16 keyframes[];
+        MTNXKeyframeData data[];
+        MTNXTrack tracks[track_count];
+    }
+
+#### Tracks
+
+A track associates data with keyframes.
+
+    struct MTNXTrack {
+        MTNXTrackType (u8) type;
+        MTNXDimension (u8) dimension;
+        u8 mystery1;
+        u24 zeroes;
+        u16 total_frames;
+        u8 mystery; // 0x80
+        u8 obj_global_index; // Object being animated
+        u16 keyframes_index;
+        u16 data_index;
+        u16 keyframe_count;
+    }
+
+    enum MTNXTrackType {
+        Transform = 0x17
+        Rotation = 0x4C
+        ?? = 0x1B
+    }
+
+    enum MTNXDimension {
+        X = 0x45
+        Y = 0x46
+        Z = 0x47
+    }
+
+#### Unknown data
+
+There is a `u8` array of data, need to investigate the purpose.
+
+#### Keyframes
+
+The keyframes data contains the keyframe numbers that `MTNXTrack` entries point to. This is simply a buffer of `u16`s, which typically are grouped into bunches of incrementing numbers.
+
+#### Data
+
+A single keyframe is associated with 12 bytes (3 floats). The data section of the MTNX is simply all the keyframe data bunched together.
+
+    struct MTNXKeyframeData {
+        // For a translation transformation, this would be a target value (`x` coord value for example)
+        f32 value1;
+
+        // Not sure what these are, they do have interesting effects though.
+        f32 value2;
+        f32 value3;
+    }
