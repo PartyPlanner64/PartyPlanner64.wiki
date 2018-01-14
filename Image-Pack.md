@@ -32,10 +32,10 @@ Following the header is a series of structures that describe each image. There a
 | `0x0`  | `u32 image_start_offset` |
 | `0x4`  | `u16 image_width` |
 | `0x6`  | `u16 image_height` |
-| `0x8`  | `u16 unknown1` (origin offset?) |
-| `0x10`  | `u16 unknown2` (origin offset?) |
+| `0x8`  | `s16 origin_x` |
+| `0x10`  | `s16 origin_y` |
 
-The unknowns are usually smaller than the width and height. One thought is they may be related to positioning of the image.
+The origin values are usually half of the width/height (center of the image) and are used as the reference point for transformations.
 
 ### Unknown data
 
