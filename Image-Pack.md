@@ -1,6 +1,6 @@
 An **image pack** is a bundling format for one or more sprite images that can each be in a variety of raw or bitmap formats. These are found extensively in the main filesystem, which means they are usually compressed by the filesystem itself.
 
-The images in an image pack are often closely related; the faces of a dice block, for example, are all in one pack.
+The images in an image pack are often closely related; the faces of a dice block, for example, are all in one pack. The format also includes timing data when multiple images are present.
 
 ## Structure
 
@@ -11,11 +11,11 @@ The structure is a header followed by the contiguous image data.
 | Offset | Description |
 | :----- | :---------- |
 | `0x0`  | `u32 entry_offset` of the first `ImgPackEntry` |
-| `0x4`  | `u32 unknown_offset` (only used when multiple images are present) |
+| `0x4`  | `u32 timing_offset` |
 | `0x8`  | `u32 images_offset`. Offset to the start of the first image data (redundant) |
 | `0xC`  | `u32 palette_offset`. Points to EOF if no palette. |
 | `0x10` | `u16 image_count` |
-| `0x12` | `u16 unknown` (palette presence bool?) |
+| `0x12` | `u16 timing_count` |
 | `0x14` | `u16 total_width` of all images combined |
 | `0x16` | `u16 total_height` of all images combined |
 | `0x18` | `u8 unknown` |
@@ -37,9 +37,20 @@ Following the header is a series of structures that describe each image. There a
 
 The origin values are usually half of the width/height (center of the image) and are used as the reference point for transformations.
 
-### Unknown data
+### Timing data
 
-There is a segment of unknown data sometimes, usually when multiple images are present. This follows the entries if it exists and is pointed to by `unknown_offset`.
+The timing data starts with a total of `timing_count` offsets, which point to data like the following.
+
+    struct TimingData {
+        u16 entry_count;
+        TimingEntry entries[entry_count];
+    }
+
+    struct TimingEntry {
+        u16 image_index;
+        s16 mystery; // Related to timing, can be -1
+        u24 mystery; // Zeroes?
+    }
 
 ### Raw data
 
