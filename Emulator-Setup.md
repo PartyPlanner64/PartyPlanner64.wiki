@@ -12,7 +12,7 @@ Requires **16K EEPROM save format**.
 
 ### Project 64
 
-* Use a different graphics plugin (GlideN64) if flickering occurs.
+* Change the `Counter Factor` setting to `1`, or try a different graphics plugin (GlideN64) if flickering occurs.
 * You'll need to load the ROM so the game-specific settings are available in the Settings window.
 
 ### Nemu 64
