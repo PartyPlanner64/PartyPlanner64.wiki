@@ -7,7 +7,7 @@ The **space event table** begins abruptly, and simply acts as a mapping structur
     struct EventTableEntry {
       u16 space_index;
       u16 padding;
-      void \*event_list;
+      void *event_list;
     }
 
 The end of the table is signified by `space_index == 0xFFFF (-1)`.
@@ -24,8 +24,8 @@ An event list is an array of the following structure:
 
     struct EventListEntry {
       u16 activation_type;
-      u16 mystery;
-      void \*event_fn;
+      u16 execution_type;
+      void *event_fn;
     }
 
 The end of the list is signified by an `EventListEntry` composed of all `0x00`s.
@@ -41,8 +41,19 @@ The **activation type** determines under what situations the event code will exe
 | `0x7` | Per-turn event. |
 | `0x8` | Walk over or start on the space. |
 
+### Execution Types
+
+The **execution type** determines how the event function is executed
+
+| Type  | Description |
+| :-----| :---------- |
+| `0x1` | The game `JALR`s the function directly. |
+| `0x2` | The game's process system is used to execute the function. |
+
 ## Event Function
 
 The event function is simply a MIPS function that executes the event logic.
 
-> TODO: What arguments are passed to these functions?
+`A0` seems to be set to the current space index, though in practice you could obtain that from other places in RAM.
+
+> TODO: Is A0 the same for process-executed functions?
