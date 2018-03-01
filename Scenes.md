@@ -1,4 +1,4 @@
-Scenes are loaded into RAM at a fixed location, though the scene table is flexible enough to change this location.
+**Scenes** are loaded into RAM at a fixed location, though the scene table is flexible enough to change this location. A more technical term for these "scenes" is **overlay**, as they are a [memory overlay](https://en.wikipedia.org/wiki/Overlay_(programming)) in implementation.
 
 Default location of the scene tables:
 
