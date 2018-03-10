@@ -87,7 +87,21 @@ Each game has a unique set of values (an enum basically) that represent each typ
 
 ##### Mario Party 3 Space Types
 
-Not enough time has been spent trying out the different types to document them. It appears they are the same as Mario Party 2.
+| Type   | Description |
+| :----- | :-------------- |
+| `0x0`  | Start/Invisible space |
+| `0x1`  | Blue space |
+| `0x2`  | Red space |
+| `0x3`  | Invisible space |
+| `0x4`  | Happening space |
+| `0x5`  | Chance space |
+| `0x6`  | Item space |
+| `0x7`  | Bank space |
+| `0x8`  | Invisible space |
+| `0x9`  | Battle space |
+| `0xC`  | Bowser space |
+| `0xE`  | Star space |
+| `0xF`  | Game Guy space |
 
 ### Chains
 
