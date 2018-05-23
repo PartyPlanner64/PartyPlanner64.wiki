@@ -86,3 +86,12 @@ Symbols defined in the [symbols repository](https://github.com/PartyPlanner64/sy
 * If you type `JAL` followed by a space, and press Ctrl+Space, you'll be presented with the function symbols that are available based on the Supported Games you've chosen for your event.
 * In other contexts, Ctrl+Space will show all symbols (functions as well as memory addresses with known values).
 * Pressing `.` (dot) followed by Ctrl+Space will show you the available assembler directives.
+
+## Known issues
+
+* If a ROM with custom events is re-loaded into PP64, the custom events are not parsed.
+* Events are identified by their name, so if you load two boards in succession that have the same named event with different code, the latter one will override it in your event list. (Probably a "won't fix" bug, just FYI that's how it works.)
+
+## Future ideas
+
+* Ability to have "parameters" for events to make the reusable. For example, so you can create a "Give Player N Coins" event rather than individual events hard coded with coin amounts. The editor UI would expose a way for the end user to enter _N_ in this example.
