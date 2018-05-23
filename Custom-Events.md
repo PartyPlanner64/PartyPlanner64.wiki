@@ -37,6 +37,44 @@ For PartyPlanner64 to understand an event file, it must have a comment header wi
 | `GAMES` | A comma-delimited list of game titles that the event is compatible with. |
 | `EXECUTION` | Controls how the event is executed by the engine. For simpler events, `Direct` is usually the right option. Using `Process` will only be useful for very advanced programmers, as it requires advanced game engine knowledge. |
 
+### Assembler features
+
+The assembler used is a simple [JavaScript assembler](https://github.com/wnayes/mips-assembler), which is loosely based on armips.
+
+#### Directives
+
+Directives are useful to write extra binary data to the ROM, or to add additional symbols. See the [directives assembler documentation](https://github.com/wnayes/mips-assembler#directives).
+
+For example, if you find a function in RAM you want to call, you can use `.definelabel` to make a symbol for it. (But then also contribute it to the symbols repository!)
+
+    .definelabel InRamFunction,0x8012321
+
+If you need to create an array of spaces, which are usually represented by 16-bit indices, the `.halfword` directive would be useful.
+
+    .halfword 0x10,0x20,0x30
+
+> Do **not** use `.org` or `.orga` currently. PP64 automatically does an `.org` based on where your event will be placed in memory. `.orga` may be supported in the future for you to do additional patches to other places in the ROM, let me know if you want that capability.
+
+> Do **not** put data (from `.byte` or others) at the top of your event code! As stated, the game will `JAL` (make a function call) to the top of the assembled data, so you want it to be instruction code.
+
+#### Functions
+
+The assembler supports a few [functions](https://github.com/wnayes/mips-assembler#built-in-functions).
+
+A common task will be loading 32-bit addresses into registers. The `hi` and `lo` functions can help with that, as the assembler does not support macros like armips does. `hi` and `lo` support being passed symbols or raw values.
+
+For example, if I had a string I wanted to pass to the `DrawDebugText` function, I'd use `hi` and `lo` to write the string pointer into the argument register.
+
+    LUI A2 hi(message)
+    ADDIU A2 A2 lo(message)
+
+    JAL DrawDebugText
+    NOP
+    ...
+    message:
+    .asciiz "TEST test"
+
+
 ### Editor features
 
 #### Symbols
