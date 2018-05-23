@@ -212,8 +212,6 @@ Some spaces have implied events that are always performed. These include:
 
 > It is not usual to have more than one event on a space. The only exception is if you have different events for walking over a space vs. landing on it.
 
-> Event support is not ready for Mario Party 2 and 3 yet. These titles do have more space types that perform implied events though, so there is still some variety available.
-
 #### Mario Party 1 events
 
 The following events are available for use in Mario Party 1:
