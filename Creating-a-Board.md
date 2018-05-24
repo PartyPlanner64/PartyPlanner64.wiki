@@ -190,7 +190,7 @@ There are restrictions on the number of gates you can add. The limit right now i
 
 ### Events
 
-Certain spaces should be marked to indicate that they trigger **events**. In the original boards, there are a lot of various custom events, mostly triggered on Happening Spaces. PartyPlanner64 supports creating boards with a small subset of these events that form the core gameplay features.
+Certain spaces should be marked to indicate that they trigger **events**. In the original boards, there are a lot of various custom events, mostly triggered on Happening Spaces. PartyPlanner64 supports creating boards with a small subset of these events that form the core gameplay features, and recently has added support for [custom events](https://github.com/PartyPlanner64/PartyPlanner64/wiki/Custom-Events).
 
 When you select a space, the Space Properties toolbox will have a **Events** section where you can select one or more events that will occur on a space.
 
