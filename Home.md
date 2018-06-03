@@ -21,6 +21,7 @@ The following are resources for using and contributing to **PartyPlanner64**, th
         * [String Encoding](/PartyPlanner64/PartyPlanner64/wiki/String-Encoding)
     * [Audio](/PartyPlanner64/PartyPlanner64/wiki/Audio)
         * [Audio Tracks](/PartyPlanner64/PartyPlanner64/wiki/Audio-Tracks)
+        * [Sounds](/PartyPlanner64/PartyPlanner64/wiki/Sounds)
 * [Compression](/PartyPlanner64/PartyPlanner64/wiki/Compression)
 * File types
     * [Board Definition](/PartyPlanner64/PartyPlanner64/wiki/Board-Definition)
