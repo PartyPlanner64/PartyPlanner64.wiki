@@ -12,7 +12,37 @@ A sound can be played with the `PlaySound` function, passing the index as an arg
 | :---- | :------------- |
 | `0x3` | Player selected a direction |
 | `0x4` | Cancel a dialog |
-| `0x` |  |
+| `0x5` | Your action cannot be done |
+| `0x9` | Coin add (when?) |
+| `0x101` | Stepping over a space |
+| `0x102` | Initiate a dice roll |
+| `0x103` | Dice hit |
+| `0x104` | Cursor moving over mini-game selection |
+| `0x105` | Cursor decides mini-game |
+| `0x106` | Coin add (during board play) |
+| `0x107` | Players swap spaces |
+| `0x108` | Land on neutral space |
+| `0x109` | Coin minus (during board play) |
+| `0x10A` | Cash register noise (from bank) |
+| `0x10C` | Character start turn |
+| `0x10D` | Dice hit |
+| `0x10E` | Hidden block appears |
+| `0x10F` | Star appears out of hidden block |
+| `0x111` | Cursed dice start roll |
+| `0x115` | Bank building disappearing |
+| `0x11F` | Shuffling of mini-game results screen standings |
+| `0x138` | Acknowledging text dialog |
+| `0x154` | Enter into mini-game |
+| `0x15F` | Coin change on mini-game results screen |
+| `0x251` | START |
+| `0x253` | FINISH |
+| `0x32F` | Stroke boat paddle |
+| `0x332` | Bullet bill launched |
+| `0x3ED` | Drumroll finish |
+| `0x405` | Drum hit (A) |
+| `0x406` | Drum hit (B) |
+| `0x407` | Drum hit (Z) |
+| `0x436` | Smash baby bowser (Pipe Cleaners) |
 | `0x` |  |
 | `0x` |  |
 | `0x` |  |
