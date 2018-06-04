@@ -31,6 +31,8 @@ A sound can be played with the `PlaySound` function, passing the index as an arg
 | `0x10F` | Star appears out of hidden block |
 | `0x111` | Mushroom dice start roll |
 | `0x115` | Bank building disappearing |
+| `0x116` | Duel coin amount cycling |
+| `0x117` | Duel coin amount selected |
 | `0x11B` | Star appears |
 | `0x11D` | Message box opening |
 | `0x11F` | Shuffling of mini-game results screen standings |
@@ -57,6 +59,7 @@ A sound can be played with the `PlaySound` function, passing the index as an arg
 | `0x447` | Card shuffling magical sound |
 | `0x448` | Card shuffling magical sound |
 | `0x449` | Card shuffling magical sound (descending) |
+| `0x4FC` | Chance Time intense dice hit |
 | `0x526` | Game Guy: player hopping on number |
 | `0x527` | Game Guy: player hopping on number |
 | `0x` |  |
