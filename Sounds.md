@@ -13,6 +13,7 @@ A sound can be played with the `PlaySound` function, passing the index as an arg
 | `0x3` | Player selected a direction |
 | `0x4` | Cancel a dialog |
 | `0x5` | Your action cannot be done |
+| `0x8` | Timer tick in final seconds |
 | `0x9` | Coin add (when?) |
 | `0x101` | Stepping over a space |
 | `0x102` | Initiate a dice roll |
@@ -32,18 +33,23 @@ A sound can be played with the `PlaySound` function, passing the index as an arg
 | `0x115` | Bank building disappearing |
 | `0x11F` | Shuffling of mini-game results screen standings |
 | `0x138` | Acknowledging text dialog |
+| `0x13F` | Green player changing to red/blue before mini-game |
 | `0x154` | Enter into mini-game |
 | `0x15F` | Coin change on mini-game results screen |
+| `0x24F` | GAME OVER |
 | `0x251` | START |
 | `0x253` | FINISH |
 | `0x32F` | Stroke boat paddle |
 | `0x332` | Bullet bill launched |
+| `0x3B3` | Soaring sound (Aces High) |
 | `0x3ED` | Drumroll finish |
 | `0x405` | Drum hit (A) |
 | `0x406` | Drum hit (B) |
 | `0x407` | Drum hit (Z) |
 | `0x436` | Smash baby bowser (Pipe Cleaners) |
-| `0x` |  |
+| `0x447` | Card shuffling magical sound |
+| `0x448` | Card shuffling magical sound |
+| `0x449` | Card shuffling magical sound (descending) |
 | `0x` |  |
 | `0x` |  |
 | `0x` |  |
