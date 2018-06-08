@@ -87,6 +87,8 @@ Each game has a unique set of values (an enum basically) that represent each typ
 
 ##### Mario Party 3 Space Types
 
+###### Normal
+
 | Type   | Description |
 | :----- | :-------------- |
 | `0x0`  | Start/Invisible space |
@@ -102,6 +104,22 @@ Each game has a unique set of values (an enum basically) that represent each typ
 | `0xC`  | Bowser space |
 | `0xE`  | Star space |
 | `0xF`  | Game Guy space |
+
+###### Duel
+
+| Type   | Description |
+| :----- | :-------------- |
+| `0x0`  | Invisible space |
+| `0x1`  | Invisible space |
+| `0x2`  | Happening space |
+| `0x3`  | Game Guy space |
+| `0x4`  | Invisible space |
+| `0x5`  | Reverse space |
+| `0x6`  | Basic space |
+| `0x7`  | Red Team Start space |
+| `0x8`  | Mini-Game space |
+| `0x9`  | Blue Team Start space |
+| `0xA`  | Power-Up space |
 
 ### Chains
 
