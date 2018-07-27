@@ -2,6 +2,8 @@ Support for **custom events** has been incorporated into PartyPlanner64. Unlike 
 
 > Custom event support is currently an "advanced" feature, hidden behind a switch in the Settings page.
 
+> Example events are hosted in [the `events` repository](https://github.com/PartyPlanner64/events).
+
 ## Creating custom events
 
 The top toolbar displays an Events button. This will take you to the Event List view, where you can see the current events that you have created or imported.
