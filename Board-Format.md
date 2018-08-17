@@ -14,6 +14,8 @@ The board format is essentially a JSON object with a specific structure and prop
 
 `game`: Game version being targeted (`Number`, `1`, `2`, or `3`)
 
+`type`: Type of board (`"NORMAL"` or `"DUEL"`)
+
 `difficulty`: Difficulty of the board (`Number`)
 
 `audioIndex`: Index of the audio track to play during board play (`Number`)
