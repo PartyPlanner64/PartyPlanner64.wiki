@@ -43,6 +43,7 @@ The board format is essentially a JSON object with a specific structure and prop
 | `x` | X offset of the space, from the upper left corner of the board (`Number`) |
 | `y` | Y offset of the space, from the upper left corner of the board (`Number`) |
 | `type` | Space type (see Unified Space Type enum below) |
+| `rotation` | Rotation of arrow space, only present for user-customized arrow spaces |
 
 `links`: Mapping of space index to one or more space indices (`Object`). This forms the connections on the board. Values may be an array of space indices or just a space index.
 
