@@ -116,7 +116,9 @@ The original boards were ranked 1 - 3 stars to indicate level of difficulty. Par
 
 When all the assets have been added to the board in PartyPlanner64, you should place the spaces.
 
-The available space types are found in the **Toolbox** window starting with the simple blue space. The space types available are based on the game version you are targetting.
+> Mario Party 3 has a limit of 128 spaces before instability may occur. Mario Party 1 and 2 essentially have no limit.
+
+The available space types are found in the **Toolbox** window starting with the simple blue space. The space types available are based on the game version you are targeting.
 
 Just as a refresher, Mario Party 1 has the following space types:
 * **Blue**: Gives +3 coins normally.
