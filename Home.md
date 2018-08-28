@@ -30,6 +30,7 @@ The following are resources for using and contributing to **PartyPlanner64**, th
     * [Image Pack](/PartyPlanner64/PartyPlanner64/wiki/Image-Pack)
     * [MTNX](/PartyPlanner64/PartyPlanner64/wiki/MTNX)
     * [RGBA5551](/PartyPlanner64/PartyPlanner64/wiki/RGBA5551)
+* [CPU Player AI](/PartyPlanner64/PartyPlanner64/wiki/CPU-Player-AI)
 
 ## PP64 Details
 
