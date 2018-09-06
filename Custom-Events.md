@@ -107,9 +107,14 @@ The following types of parameters are supported:
 
 | Type | Description |
 |------|-------------|
-| | |
-| | |
-| | |
+| `Number` | An integer, positive or negative, supplied by the board creator. |
+| `+Number` | A positive integer supplied by the board creator. |
+| `Boolean` | A true/false value. The assembly will see `1` or `0`. |
+| `Space` | A reference to a space. A space parameter named `target_space` would result in a `target_space` symbol equal to the space index of the referenced space. Additionally, `target_space_chain_index` will equal that space's chain index, and `target_space_chain_space_index` will equal the index of that space in its chain.
+
+Parameters are specified in the event file with `PARAM` headers.
+
+    ; PARAM: Number|coins
 
 ## Known issues
 
