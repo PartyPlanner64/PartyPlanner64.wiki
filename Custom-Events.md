@@ -9,19 +9,19 @@ Support for **custom events** has been incorporated into PartyPlanner64. Unlike 
 The top toolbar displays an Events button. This will take you to the Event List view, where you can see the current events that you have created or imported.
 
 From the top toolbar in the Event List:
-* The Create Event button will take you to the Event Editor.
-* The Import Event button will prompt you to open an assembly `.s` file.
+* The Create Event button will take you to the Event Editor. Use this if you want to make your own custom events.
+* The Import Event button will prompt you to open an assembly `.s` file. Use this if you download an event and want to add it to your board.
 
 In the listing of events:
 * The trash can icon will delete an event from PartyPlanner64.
-* The download icon will export the event as an assembly `.s` file.
-* Clicking on the event text will bring you to the event assembly editor to edit the chosen event.
+* The download icon will export the event as an assembly `.s` file. Use this if you want to share your event with others.
+* Clicking on the event text will bring you to the Event Editor to edit the chosen event.
 
 ### Event Editor
 
 When you open the Event Editor, you are presented with a programming text area and a few other controls. This text area is enhanced to give you MIPS syntax highlighting and supports autocomplete.
 
-An "event" is a function that will execute when the player passes or lands on a space. So for your convenience, the text area is pre-populated with an example call stack setup. (The game will `JAL` your event code starting at the top.)
+An "event" is a MIPS function that will execute when the player passes or lands on a space. So for your convenience, the text area is pre-populated with an example call stack setup. (The game will `JAL` your event code starting at the top.)
 
 When you attempt to save your event, it will be test assembled to verify that it is valid. The editor will also test assemble custom events prior to allowing users to overwrite boards with them.
 
@@ -38,6 +38,12 @@ For PartyPlanner64 to understand an event file, it must have a comment header wi
 | `NAME` | A descriptive name for your event. This will appear when users go to select an event for a space. |
 | `GAMES` | A comma-delimited list of game titles that the event is compatible with. |
 | `EXECUTION` | Controls how the event is executed by the engine. For simpler events, `Direct` is usually the right option. Using `Process` will only be useful for very advanced programmers, as it requires advanced game engine knowledge. |
+
+There are optional fields:
+
+| Field | Description |
+|-------|-------------|
+| `PARAM` | Specifies a parameter that users can set. There can be more than one `PARAM` field in the header. A parameter has the format `type\|name`. See the section on Event Parameters below for more details. |
 
 ### Assembler features
 
@@ -89,6 +95,22 @@ Symbols defined in the [symbols repository](https://github.com/PartyPlanner64/sy
 * In other contexts, Ctrl+Space will show all symbols (functions as well as memory addresses with known values).
 * Pressing `.` (dot) followed by Ctrl+Space will show you the available assembler directives.
 
+#### Event Parameters
+
+A custom event can be given parameters, which the user will need to specify when they add the event to a space on their board. Parameters allow an event to be reusable in different scenarios. For example:
+- A generic [Adjust Current Player Coins event](https://github.com/PartyPlanner64/events/blob/master/Adjust%20Current%20Player%20Coins.s) could be written once, and have a `coins` numeric parameter. Board creators that use the event can specify how many coins are gained or lost each time they add the event.
+- A generic warp event could be written that takes a space parameter. Board creators that use the event can drag to select the warp destination.
+
+A parameter is given a name, which becomes a symbol available to the assembly code. The symbol is given the value the user chooses.
+
+The following types of parameters are supported:
+
+| Type | Description |
+|------|-------------|
+| | |
+| | |
+| | |
+
 ## Known issues
 
 * If a ROM with custom events is re-loaded into PP64, the custom events are not parsed.
@@ -96,4 +118,4 @@ Symbols defined in the [symbols repository](https://github.com/PartyPlanner64/sy
 
 ## Future ideas
 
-* Ability to have "parameters" for events to make the reusable. For example, so you can create a "Give Player N Coins" event rather than individual events hard coded with coin amounts. The editor UI would expose a way for the end user to enter _N_ in this example.
+* [Static data and functions](https://github.com/PartyPlanner64/PartyPlanner64/issues/64)
