@@ -9,6 +9,7 @@ These are enhancements I generally plan to work on at some point.
 - [ ] Support for PAL and JPN ROMs
 
 ### Bug fixes
+- [ ] Computer AI path choices are broken ([#17](../issues/17))
 - [ ] Spaces do not line up in the editor ([#20](../issues/20))
 
 ### Event Enhancements
