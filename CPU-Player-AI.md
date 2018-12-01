@@ -40,7 +40,7 @@ The node type determines what the `node_data` is, how it gets interpreted, and c
 | 1      | `u32` coin count | Node is accepted if player has the amount of coins. |
 | 2      | Star bit flags | Node is accepted if current star matches one of the flagged bits.  |
 | 3      | Remaining spaces bit flags | Node is accepted if `node_data & (1 << remaining_spaces)` is non-zero. |
-| 4      | ? | Has 4 sub-cases based on value of 0xXXX00000. Compares to value at `0x800ED154`.
+| 4      | `00HJXXXX` | Perform one of the many (`J`) comparisons using `XXXX` and a specific halfword `H` from the global board state memory (starting at `0x800ED154` in MP1).<br />* `J == 0`: Accept node if `(u16[])0x800ED154[H] == XXXX`<br />* `J == 1`: Accept node if `(u16[])0x800ED154[H] != XXXX`<br />* `J == 2`: Accept node if `(u16[])0x800ED154[H] < XXXX`<br />* `J == 3`: Accept node if `(u16[])0x800ED154[H] <= XXXX`<br />* `J == 4`: Accept node if `(u16[])0x800ED154[H] > XXXX`<br />* `J == 5`: Accept node if `(u16[])0x800ED154[H] >= XXXX`<br />
 | 5      | Three bit flags? | Node is accepted based on a heuristic that determines how many players are "beating" the current player. The heuristic appears to be derived from coin and star totals (?). For example, `001` would match if the player is being beaten by one other, `110` matches if the player is beaten by 2 players or all 3 other players. |
 | 6      | Function pointer | Runs a custom function to decide. Basically a hook for custom AI logic. Function should return a true bit if the check passes. |
 | 7      | Number turns elapsed | Node is accepted if the number of turns elapsed is at least equal to the value in `node_data`. |
