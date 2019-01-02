@@ -13,7 +13,7 @@ Unfortunately, due to several factors (glTF being a very new format, the Mario P
 3. Select the `model.gltf` file for import
 
 If you don't see an option for importing glTF, you aren't in the future yet and will need to install a Blender addon to add support for glTF import. I would recommend this one, and following the instructions to install it.
-* https://github.com/ThaumRystra/gltf-blender-importer ([Instructions](https://github.com/ThaumRystra/gltf-blender-importer/blob/master/INSTALL.md))
+* https://github.com/KhronosGroup/glTF-Blender-IO
 
 ### Sketchfab 
 
