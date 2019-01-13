@@ -38,16 +38,16 @@ The first "file" in a set of HVQ tiles is a bit of metadata that describes how t
       f32 unknown;
 
       f32 camera_eye_position_x;
-      f32 camera_eye_position_y;
       f32 camera_eye_position_z;
+      f32 camera_eye_position_y;
 
       f32 lookat_point_x;
-      f32 lookat_point_y;
       f32 lookat_point_z;
+      f32 lookat_point_y;
 
       f32 camera_up_vector_x;
-      f32 camera_up_vector_y;
       f32 camera_up_vector_z;
+      f32 camera_up_vector_y;
     }
 
 _Credit @gamemasterplc for the camera-related struct details._
