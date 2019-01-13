@@ -24,6 +24,34 @@ The `JAL` at this address is called with 3 arguments; the two important ones are
 
 With this knowledge, it is certainly possible to make an effort to reverse the format, but the time investment is prohibitive. If PartyPlanner64 had an HVQ decoding implementation, we would be one step closer to an accurate board viewer, and with an encoding implementation, we could remove the need to use an Expansion Pak.
 
+### HVQ Metadata
+
+The first "file" in a set of HVQ tiles is a bit of metadata that describes how the camera should be set up.
+
+    struct HVQMetadata {
+      u32 tile_width;
+      u32 tile_height;
+      u32 tile_count_x; // or y?
+      u32 tile_count_y; // or x?
+
+      f32 fov;
+      f32 unknown;
+
+      f32 camera_eye_position_x;
+      f32 camera_eye_position_y;
+      f32 camera_eye_position_z;
+
+      f32 lookat_point_x;
+      f32 lookat_point_y;
+      f32 lookat_point_z;
+
+      f32 camera_up_vector_x;
+      f32 camera_up_vector_y;
+      f32 camera_up_vector_z;
+    }
+
+_Credit @gamemasterplc for the camera-related struct details._
+
 ### HVQ 2.0 File format
 
 **HVQ 2.0** is listed in the header of all Mario Party 1 HVQ files. This version number is interestingly lower than the one in the (presumably newer) leaked SDKs.
