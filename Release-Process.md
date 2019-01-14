@@ -11,3 +11,4 @@ For my own reference, here's the steps needed to release a new version of PP64.
 9. `git push`
 10. `gulp publish`
 11. Finish up release notes on Github and click publish
+12. `git fetch --tags`
