@@ -10,7 +10,7 @@ These are the most likely enhancements coming in the future (out of the overall 
 
 ### Bug fixes
 - [ ] Computer AI path choices are broken ([#17](../../issues/17))
-- [ ] Spaces do not line up in the editor ([#20](../../issues/20))
+- [x] Spaces do not line up in the editor ([#20](../../issues/20))
 
 ### Event Enhancements
 - [ ] Shared statics and public data for custom events ([#64](../../issues/64))
