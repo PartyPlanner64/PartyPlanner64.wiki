@@ -51,6 +51,10 @@ The node type determines what the `node_data` is, how it gets interpreted, and c
 | 7      | Number turns elapsed | Node is accepted if the number of turns elapsed is at least equal to the value in `node_data`. |
 | 8      | Item type | Node is accepted if the player has the specified item. Item type 1 (skeleton key) is commonly checked. (Confirmed for MP3 only.) |
 | 9      | Number of spaces | Node is accepted if the player's actual space count remaining is at least the "number of spaces" the node indicates. (Confirmed for MP3 only.) |
-| 10 (`0xA`) | `00CCSSEE` | Node is accepted if the players current chain and space index is within the bounds provided. The player must be on chain index `0xCC` and `0xSS <=` their current chain space index `<= 0xEE`. (Confirmed for MP3 only.) |
+| 10 (`0xA`) | `00CCSSEE` | Node is accepted if the player's current chain and space index is within the bounds provided. The player must be on chain index `0xCC` and `0xSS <=` their current chain space index `<= 0xEE`. (Confirmed for MP3 only.) |
 | 11 (`0xB`) | `00CCSSEE` | Seems similar to type 10, except checks if any _other_ player falls into the given range. However, the logic (`800DA4B0` MP3 USA) doesn't appear to ever accept a node? |
 | 12 (`0xC`) | `u32` coin count | Node is accepted if player does _not_ have the amount of counts. (Confirmed for MP3 only.) |
+| 13 (`0xD`) | `u32` player | Node is accepted if player is the one specified. (Is the player Mario (0)? Luigi (1)? etc. Confirmed for MP3 only.) |
+| 14 (`0xE`) | `PPCCSSEE` | Node is accepted if player `0xPP`'s current chain and space index is within the bounds provided. The player must be on chain index `0xCC` and `0xSS <=` their current chain space index `<= 0xEE`. (Confirmed for MP3 only.) |
+| 15 (`0xF`) | `00CCSSEE` | Node is accepted if the player index at `0x80102BC2`'s current chain and space index is within the bounds provided. The player must be on chain index `0xCC` and `0xSS <=` their current chain space index `<= 0xEE`. (Confirmed for MP3 only.) |
+| 16 (`0x10`) | `u32` coin count | Tests if any other player has a certain amount of coins. Like type 11, I don't see where it actually accepts a node based on this test. (Confirmed for MP3 only.) |
