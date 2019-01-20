@@ -6,9 +6,14 @@ This page documents some findings on the **artificial intelligence** of the CPU 
 
 The CPU players use a hard coded decision tree at each board junction to decide the direction they will take. The design of the board, as well as the current state of the game, are taken into consideration. When a leaf node of the decision tree is reached, probabilities present in that node are combined with RNG to decide whether the AI "obeys" the decision or not.
 
-### AI Data Structures
+The AI handling code is slightly different for each game.
 
-> The AI data parsing routine is at `8003E9B0` in Mario Party 1.
+| Game              | RAM Address  |
+| ----------------- |:-------------|
+| Mario Party 1 (U) | `8003E9B0`   |
+| Mario Party 3 (U) | `800DA190` (Note: this is in an overlay, only present when applicable) | 
+
+### AI Data Structures
 
 A decision tree "grouper" node is passed to the AI data parsing routine. The grouper contains a list of decision nodes.
 
