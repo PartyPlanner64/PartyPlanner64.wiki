@@ -51,3 +51,4 @@ The node type determines what the `node_data` is, how it gets interpreted, and c
 | 7      | Number turns elapsed | Node is accepted if the number of turns elapsed is at least equal to the value in `node_data`. |
 | 8      | Item type | Node is accepted if the player has the specified item. Item type 1 (skeleton key) is commonly checked. (Confirmed for MP3 only.) |
 | 9      | Number of spaces | Node is accepted if the player's actual space count remaining is at least the "number of spaces" the node indicates. (Confirmed for MP3 only.) |
+| 10 (`0xA`) | `00CCSSEE` | Node is accepted if the players current chain and space index is within the bounds provided. The player must be on chain index `0xCC` and `0xSS <=` their current chain space index `<= 0xEE`. (Confirmed for MP3 only.) |
