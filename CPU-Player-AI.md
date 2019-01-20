@@ -29,6 +29,7 @@ A node can be one of several types, and is either a leaf or non-leaf node. Non-l
         u32 next_grouper_ptr;
     }
 
+    // Mario Party 1
     struct DecisionTreeLeafNode {
         u32 type;
         u32 node_data; // Varies based on type.
@@ -36,6 +37,16 @@ A node can be one of several types, and is either a leaf or non-leaf node. Non-l
         u8 normal_hard_probability; // Percent likelihood of Normal/Hard CPUs taking the decision.
         u8 easy_probability;        // Percent likelihood of Easy CPUs taking the decision.
     }
+
+    // Mario Party 3
+    struct DecisionTreeLeafNode {
+        u32 type;
+        u32 node_data; // Varies based on type.
+        // There is a decision and 4 probabilities packed into the remaining 32 bits.
+        // Decision, Super Hard, Hard, Normal, Easy
+        DDDD SSSS SSSH HHHH HHNN NNNN NEEE EEEE
+    }
+
 
 The node type determines what the `node_data` is, how it gets interpreted, and consequently, whether a non-leaf node is followed, or a leaf node decision is taken.
 
