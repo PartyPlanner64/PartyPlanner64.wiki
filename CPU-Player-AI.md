@@ -49,3 +49,5 @@ The node type determines what the `node_data` is, how it gets interpreted, and c
 | 5      | Three bit flags? | Node is accepted based on a heuristic that determines how many players are "beating" the current player. The heuristic appears to be derived from coin and star totals (?). For example, `001` would match if the player is being beaten by one other, `110` matches if the player is beaten by 2 players or all 3 other players. |
 | 6      | Function pointer | Runs a custom function to decide. Basically a hook for custom AI logic. Function should return a true bit if the check passes. |
 | 7      | Number turns elapsed | Node is accepted if the number of turns elapsed is at least equal to the value in `node_data`. |
+| 8      | Item type | Node is accepted if the player has the specified item. Item type 1 (skeleton key) is commonly checked. (Confirmed for MP3 only.) |
+| 9      | Number of spaces | Node is accepted if the player's actual space count remaining is at least the "number of spaces" the node indicates. (Confirmed for MP3 only.) |
