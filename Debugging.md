@@ -8,9 +8,17 @@ Go to **Settings -> Debug features** to enable various debugging features of PP6
 
 The space indices for each space will be overlaid in the board renderer. This is helpful when trying to debug the running game, as the space indices are how the game refers to each space.
 
-#### File System Import/Export
+#### Debug output
 
-You will see two new toolbar options, **Import file dump** and **Export file dump**. These will let you download and upload a zip of decompressed files from the game's filesystem.
+The browser console will fill with anything that has been `$$log`ged when the debug features are enabled. This can help with debugging what PP64 is doing.
+
+#### Debug view
+
+The header toolbar will contain a "Debug" option, which opens a view that provides several debug features.
+
+##### File System Import/Export
+
+These will let you download and upload a zip of decompressed files from the game's filesystem.
 
 A typical way to use this is:
 * Extract the entire file dump.
@@ -20,16 +28,18 @@ A typical way to use this is:
 
 Preferably, only include the files/folders that you have modified when you create a new zip file, because the import will take every file you give it and overwrite the in-memory copies. That would undo a board overwrite if you did the import after the overwrite, for example.
 
-#### Debug output
-
-The browser console will fill with anything that has been `$$log`ged when the debug features are enabled. This can help with debugging what PP64 is doing.
-
-### Export images
-
-There is no UI for this, but just go to the browser console and execute the following:
-
-`PP64.utils.dump.images();`
+##### Export images
 
 This will go through the loaded ROM and attempt to extract every image PP64 can find. A zip file will then be downloaded with the images in PNG.
 
 The images come from the main filesystem, so the folders/file numbers correspond to the main filesystem indices.
+
+##### Address conversion
+
+ROM to RAM address conversion is available here. The conversion considers memory overlays when relevant.
+
+##### Overlay options
+
+- Overlay binaries can be downloaded.
+- An overlay can be replaced with a copy you upload.
+- Overlay details can be printed to the console.
