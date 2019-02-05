@@ -7,6 +7,8 @@ Support for **custom events** has been incorporated into PartyPlanner64. Unlike 
 ## Creating custom events
 
 The top toolbar displays an Events button. This will take you to the Event List view, where you can see the current events that you have created or imported.
+* Events that are part of the currently viewed board are in the top section.
+* Events in your "library" are towards the bottom. The event library is simply a storage place for events that are not associated with any particular board.
 
 From the top toolbar in the Event List:
 * The Create Event button will take you to the Event Editor. Use this if you want to make your own custom events.
@@ -15,6 +17,7 @@ From the top toolbar in the Event List:
 In the listing of events:
 * The trash can icon will delete an event from PartyPlanner64.
 * The download icon will export the event as an assembly `.s` file. Use this if you want to share your event with others.
+* The copy icons will allow you to copy an event between the current board and your event library.
 * Clicking on the event text will bring you to the Event Editor to edit the chosen event.
 
 ### Event Editor
@@ -115,11 +118,6 @@ The following types of parameters are supported:
 Parameters are specified in the event file with `PARAM` headers.
 
     ; PARAM: Number|coins
-
-## Known issues
-
-* If a ROM with custom events is re-loaded into PP64, the custom events are not parsed.
-* Events are identified by their name, so if you load two boards in succession that have the same named event with different code, the latter one will override it in your event list. (Probably a "won't fix" bug, just FYI that's how it works.)
 
 ## Future ideas
 
