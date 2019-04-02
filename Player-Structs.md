@@ -12,6 +12,7 @@ The Mario Party games internally have a struct that holds data about each player
 | `1`         | `u8` CPU difficulty  |
 | `2`         | `u8` Player controller number |
 | `3`         | `u8` Character |
+| `4`         | `u8` Flags? `value & 1 == Player is CPU` |
 | `10 (0x0A)` | `u16` Coin count |
 | `14 (0x0E)` | `u8` Star count |
 | `15 (0x0F)` | `u8` Current chain index |
