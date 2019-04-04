@@ -4,7 +4,7 @@ This format is interpreted by the game engine at runtime and converted into a fo
 
 ## Structure
 
-FORM is simply the name of the file format because the first magic in each file is FORM, but in reality the contents nested within the FORM have the exact same structure but with a different magic; it is a generic data container format.
+The file format is [Interchange File Format](https://en.wikipedia.org/wiki/Interchange_File_Format), with custom chunks. FORM is the given name of the file format on this wiki because the FORM chunk type is the only one used.
 
     struct FormEntry {
         u32/u64 entry_magic; // "FORM" or another identifier
