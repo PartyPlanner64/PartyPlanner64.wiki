@@ -4,11 +4,12 @@ This format is interpreted by the game engine at runtime and converted into a fo
 
 ## Structure
 
-The file format is [Interchange File Format](https://en.wikipedia.org/wiki/Interchange_File_Format), with custom chunks. FORM is the given name of the file format on this wiki because the FORM chunk type is the only one used.
+The file format is [Interchange File Format](https://en.wikipedia.org/wiki/Interchange_File_Format), with custom chunks. FORM is the given name of the file format on this wiki because the FORM chunk type is the only one used (and it was written prior to discovering IFF).
 
     struct FormEntry {
-        u32/u64 entry_magic; // "FORM" or another identifier
-        u32 entry_len; // Length of the entire entry starting just after this u32.
+        u32 entry_magic; // "FORM" or another identifier
+        u32 entry_len; // Length of the contents
+        u32 form_type; // "HBIN" (only present on the outer FORM chunk)
         u8 contents[entry_len];
     }
 
@@ -21,7 +22,7 @@ The `entry_len` is byte-accurate, but the format will always pad the next `FormE
 | Type        | Description    |
 | :---------- | :------------- |
 | `FORM`      | Always just a wrapper around a series of entries. |
-| `HBINMODE`  | Unknown |
+| `MODE`      | Unknown |
 | `OBJ1`      | Objects |
 | `COL1`      | Colors |
 | `MAT1`      | Materials |
