@@ -36,6 +36,22 @@ The `character_index` allows you to specify a character's image to appear inside
 | `0xC` | Whomp (Gray) |
 | `0xD` | Toad with red body / green head |
 | `0xE` | Blue pipe |
-| | More? |
+| `0xF` | (?) pipe |
+| `0x10` | (?) pipe |
+| `0x11` | (?) pipe |
+| `0x12` | (?) pipe |
+| `0x13` | (?) Green thing |
+| `0x14` | (?) Yellow thing |
+| `0x15` | Tumble |
+| `0x16` | Millennium Star |
+| `0x17` | Koopa (Green) |
+| `0x18` | Goomba |
+| `0x18` | Goomba |
+| `0x18` | Goomba |
+| `0x18` | Goomba |
+| `0x18` | Goomba |
+| `0x18` | Goomba |
+| `0x18` | Goomba |
+| `0x18` | Goomba |
 
 See the [events repository](https://github.com/PartyPlanner64/events) example of showing a message.
