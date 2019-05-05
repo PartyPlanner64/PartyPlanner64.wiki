@@ -68,5 +68,22 @@ The `character_index` allows you to specify a character's image to appear inside
 | `0x2C` | Lucky Lamp |
 | `0x2D` | Golden Mushroom |
 | `0x2E` | Boo Bell |
+| `0x2F` | Boo Repellent |
+| `0x30` | Bowser Suit |
+| `0x31` | Magic Lamp |
+| `0x32` | Item Bag |
+| `0x33` | Koopa Kard |
+| `0x34` | Barter Box |
+| `0x35` | Game Guy Coin |
+| `0x36` | Wacky Watch |
+| `0x37` | Giant Mr. Blizzard |
+| `0x38` | Skeleton Key |
+| `0x39` | Angler Fish |
+| `0x3A` | Blooper |
+| `0x3B` | Sushi |
+| `0x3C` | Jeanie |
+| `0x3D` | Monty Mole |
+| `0x3E` | Woody |
+| `0x3F` | Warukio |
 
 See the [events repository](https://github.com/PartyPlanner64/events) example of showing a message.
