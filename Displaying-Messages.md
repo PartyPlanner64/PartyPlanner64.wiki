@@ -46,12 +46,27 @@ The `character_index` allows you to specify a character's image to appear inside
 | `0x16` | Millennium Star |
 | `0x17` | Koopa (Green) |
 | `0x18` | Goomba |
-| `0x18` | Goomba |
-| `0x18` | Goomba |
-| `0x18` | Goomba |
-| `0x18` | Goomba |
-| `0x18` | Goomba |
-| `0x18` | Goomba |
-| `0x18` | Goomba |
+| `0x19` | Toad |
+| `0x1A` | Bob-Omb |
+| `0x1B` | Boo |
+| `0x1C` | Whomp |
+| `0x1D` | Snifit |
+| `0x1E` | Piranha Plant |
+| `0x1F` | Chain Chomp |
+| `0x20` | Thwomp |
+| `0x21` | Mr. Blizzard |
+| `0x22` | Bowser Jr. |
+| `0x23` | Mushroom |
+| `0x24` | Skeleton Key |
+| `0x25` | Poison Mushroom |
+| `0x26` | Reverse Mushroom |
+| `0x27` | Cellular Shopper |
+| `0x28` | Warp Block |
+| `0x29` | Plunder Chest |
+| `0x2A` | Bowser Phone |
+| `0x2B` | Dueling Glove |
+| `0x2C` | Lucky Lamp |
+| `0x2D` | Golden Mushroom |
+| `0x2E` | Boo Bell |
 
 See the [events repository](https://github.com/PartyPlanner64/events) example of showing a message.
