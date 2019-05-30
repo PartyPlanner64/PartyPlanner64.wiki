@@ -11,6 +11,7 @@ The AI handling code is slightly different for each game.
 | Game              | RAM Address  |
 | ----------------- |:-------------|
 | Mario Party 1 (U) | `8003E9B0`   |
+| Mario Party 2 (U) | `80044800`   |
 | Mario Party 3 (U) | `800DA190` (Note: this is in an overlay, only present when applicable) | 
 
 ### AI Data Structures
