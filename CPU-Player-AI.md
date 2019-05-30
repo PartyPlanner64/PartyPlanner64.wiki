@@ -29,7 +29,7 @@ A node can be one of several types, and is either a leaf or non-leaf node. Non-l
         u32 next_grouper_ptr;
     }
 
-    // Mario Party 1
+    // Mario Party 1, 2
     struct DecisionTreeLeafNode {
         u32 type;
         u32 node_data; // Varies based on type.
