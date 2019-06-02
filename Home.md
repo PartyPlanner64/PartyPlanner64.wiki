@@ -4,6 +4,7 @@ The following are resources for using and contributing to **PartyPlanner64**, th
 
 * [Creating a Board](/PartyPlanner64/PartyPlanner64/wiki/Creating-a-Board)
 * [Emulator Setup](/PartyPlanner64/PartyPlanner64/wiki/Emulator-Setup)
+* [Custom Events](/PartyPlanner64/PartyPlanner64/wiki/Custom-Events)
 
 ## Game Details
 
