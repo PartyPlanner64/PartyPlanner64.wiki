@@ -68,6 +68,21 @@ If you need to create an array of spaces, which are usually represented by 16-bi
 
 > Do **not** put data (from `.byte` or others) at the top of your event code! As stated, the game will `JAL` (make a function call) to the top of the assembled data, so you want it to be instruction code.
 
+##### Static data/code
+
+There are many cases where code or data is essentially static. In other words, no matter how many copies of an event are used on a board, there really only needs to be one copy of some code or data; all the events could share it.
+
+Within your event code, you can define a region as static with the `.beginstatic` and `.endstatic` directives.
+
+    .beginstatic
+    some_constant:
+    .word 0x123
+    .endstatic
+
+A static region should not be at the top of your event file.
+
+The typical use case for this is to avoid duplication of helper functions. It may also be useful for multiple copies of an event to reference the same data. (Such data would not persist between turns however.)
+
 #### Functions
 
 The assembler supports a few [functions](https://github.com/wnayes/mips-assembler#built-in-functions).
@@ -118,7 +133,3 @@ The following types of parameters are supported:
 Parameters are specified in the event file with `PARAM` headers.
 
     ; PARAM: Number|coins
-
-## Future ideas
-
-* [Static data and functions](https://github.com/PartyPlanner64/PartyPlanner64/issues/64)
