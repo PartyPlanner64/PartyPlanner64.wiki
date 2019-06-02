@@ -1,0 +1,37 @@
+Support was added for **additional backgrounds** for boards. This allows for custom boards to use different backgrounds throughout a game.
+
+> Additional background support is shown when enabling the "advanced" settings.
+
+> Additional background support is only available for Mario Party 3 at this time.
+
+## Adding additional backgrounds
+
+Additional backgrounds can be added underneath Board Properties.
+
+![Additional Boards UI](https://i.imgur.com/rtiNiaFl.png)
+
+To see the additional background in the editor (instead of the main one) click and hold the background that you added.
+
+## Choosing the background
+
+In order to use an additional background during gameplay, you must write a small bit of MIPS assembly. Click the gear icon beside the "Additional backgrounds" area to access the code editor.
+
+Your assembly is a function that returns which background to use, so the logic you write can be as elaborate as you'd like. As with conventional MIPS functions, you must return a value in the V0 register.
+
+The default code provided is as follows. This code simply always picks the main background.
+
+```
+ADDIU SP SP -4
+SW RA 0(SP)
+
+; Return the background index in V0.
+LI V0 DEFAULT_BG
+
+LW RA 0(SP)
+JR RA
+ADDIU SP SP 4
+```
+
+The `DEFAULT_BG` value is a special constant provided inside this function, representing the default main background. So the code above returns that constant in V0 to indicate the default background should be used.
+
+To pick one of the additional backgrounds, you can use special `ADDITIONAL_BG_#` constants provided by the editor. For example, if you have two additional backgrounds, symbols `ADDITIONAL_BG_1` and `ADDITIONAL_BG_2` will be available.
