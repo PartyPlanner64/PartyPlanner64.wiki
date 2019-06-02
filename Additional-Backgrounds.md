@@ -2,7 +2,7 @@ Support was added for **additional backgrounds** for boards. This allows for cus
 
 > Additional background support is shown when enabling the "advanced" settings.
 
-> Additional background support is only available for Mario Party 3 at this time.
+> Additional background support is not yet available for MP2.
 
 ## Adding additional backgrounds
 
@@ -35,3 +35,5 @@ ADDIU SP SP 4
 The `DEFAULT_BG` value is a special constant provided inside this function, representing the default main background. So the code above returns that constant in V0 to indicate the default background should be used.
 
 To pick one of the additional backgrounds, you can use special `ADDITIONAL_BG_#` constants provided by the editor. For example, if you have two additional backgrounds, symbols `ADDITIONAL_BG_1` and `ADDITIONAL_BG_2` will be available.
+
+See the events repository for [some additional background code examples](https://github.com/PartyPlanner64/events/tree/master/Additional%20Background%20Examples).
