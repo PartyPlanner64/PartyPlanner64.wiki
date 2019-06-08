@@ -144,6 +144,46 @@ For an example, see `0x1539E40` in Mario Party (U).
         u32 count;
     }
 
+
+## T3 Format
+
+A custom sound effects container used in Mario Party 1. This has to be a play on "B1", "S2", etc...
+
+    struct T3Header {
+        u16 magic; "T3"
+        u16 soundfx_count;
+        T3SfxTableEntry[soundfx_count];
+        u32 zeroes;
+        u32 raw_count;
+        u32 unknown;
+        u32 tbl_offset; // Relative to T3RawTableEntry[] below
+        u32 unknown;
+        u32 tbl_length;
+        u32 unknown;
+        u32 * 4 unknown
+        T3RawTableEntry[raw_count];
+        TBL
+    }
+
+    struct T3SfxTableEntry {
+        u4 unknown;
+        u12 unknown; // Seems like this could almost be sound index too at times.
+        s16 unknown;
+        u4 unknown;
+        u12 raw_sound_index;
+        u16 sample_rate;
+    }
+
+    struct T3RawTableEntry {
+        u32 env_offset;
+        u32 zeroes;
+        u32 wave_offset
+        u8 sample_pan;
+        u8 sample_volume;
+        u8 flags;
+        u8 _zero;
+    }
+
 ## MBF0 Format
 
 This custom container format is used in the sequels, instead of an S2/B1 container.
@@ -225,45 +265,6 @@ This custom container format is used in the sequels for storing sound effects.
         u16 unknown;
         u16 unknown;
         u32 info_offset;
-    }
-
-## T3 Format
-
-A custom sound effects container used in Mario Party 1. This has to be a play on "B1", "S2", etc...
-
-    struct T3Header {
-        u16 magic; "T3"
-        u16 soundfx_count;
-        T3SfxTableEntry[soundfx_count];
-        u32 zeroes;
-        u32 raw_count;
-        u32 unknown;
-        u32 tbl_offset; // Relative to T3RawTableEntry[] below
-        u32 unknown;
-        u32 tbl_length;
-        u32 unknown;
-        u32 * 4 unknown
-        T3RawTableEntry[raw_count];
-        TBL
-    }
-
-    struct T3SfxTableEntry {
-        u4 unknown;
-        u12 unknown; // Seems like this could almost be sound index too at times.
-        s16 unknown;
-        u4 unknown;
-        u12 raw_sound_index;
-        u16 sample_rate;
-    }
-
-    struct T3RawTableEntry {
-        u32 env_offset;
-        u32 zeroes;
-        u32 wave_offset
-        u8 sample_pan;
-        u8 sample_volume;
-        u8 flags;
-        u8 _zero;
     }
 
 ## FXD0 Format
