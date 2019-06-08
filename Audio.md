@@ -38,7 +38,9 @@ This is a MIDI listing table. For an example, see `0x15396A0` in Mario Party (U)
 
 ## B1 Format
 
-This is a soundbank format. For an example, see `0x1539E40` in Mario Party (U).
+This is a soundbank format. This is pretty much the standard ALBank structure used in first party titles. Only Mario Party 1 uses the full B1 format. The sequels use many of the same AL* structures packaged in a different way.
+
+For an example, see `0x1539E40` in Mario Party (U). 
 
     struct B1 {
         u16 magic; // "B1"
@@ -48,9 +50,9 @@ This is a soundbank format. For an example, see `0x1539E40` in Mario Party (U).
 
     struct ALBank {
         u16 count;
-        u16 flags;
-        u16 pad;
-        u16 sample_rate; // 0x7D00 (320000) for example
+        u8 flags;
+        u8 pad;
+        u32 sample_rate; // 0x7D00 (320000) for example
         u32 percussion_offset; // May be null
         u32 instrument_offsets[count]; // From start of B1, offsets point to ALInst structs
     }
@@ -86,6 +88,7 @@ This is a soundbank format. For an example, see `0x1539E40` in Mario Party (U).
         u32 attack_time;
         u32 decay_time;
         u32 release_time;
+        // In MP1, these following two are 16-bit.
         u8 attack_volume;
         u8 decay_volume;
         u16 zero_pad;
@@ -114,8 +117,8 @@ This is a soundbank format. For an example, see `0x1539E40` in Mario Party (U).
     }
 
     struct ALADPCMWaveInfo {
-        ALADPCMLoop loop;
-        ALADPCMBook book;
+        ALADPCMLoop *loop;
+        ALADPCMBook *book;
     }
 
     struct ALADPCMLoop {
@@ -130,3 +133,107 @@ This is a soundbank format. For an example, see `0x1539E40` in Mario Party (U).
         u32 npredictors;
         s16 predictors[order * npredictors * 8];
     }
+
+    struct ALRawWaveInfo {
+        ALADPCMLoop *loop;
+    }
+
+    struct ALRawLoop {
+        u32 start;
+        u32 end;
+        u32 count;
+    }
+
+## MBF0 Format
+
+This custom container format is used in the sequels, instead of an S2/B1 container.
+
+    struct MBF0Header {
+        u32 magic; "MBF0"
+        u32 midi_count;
+        u32 zeroes;
+        u32 zeroes;
+        u16 mystery;
+        u16 mystery;
+        u16 mystery; // sample rate?
+        u16 mystery;
+        u16 mystery;
+        // ... etc. total header size 0x40
+        MBF0TableEntry[midi_count];
+        u32 b1_offset;
+        u32 b1_length;
+        u32 tbl_offset;
+        u32 tbl_length;
+        // Followed by midi data
+    }
+
+    struct MBF0TableEntry {
+        u8 mystery; // boolean?
+        u8 mystery;
+        u8 soundbank_index;
+        u8 zero;
+        u32 0x07000000
+        u32 midi_offset; // from MBF0Header
+        u32 midi_length;
+    }
+
+## SBF0 Format
+
+This custom container format is used in the sequels for storing sound effects.
+
+    struct SBF0Header {
+        u32 magic; "SBF0"
+        u32 soundfx_count;
+        u32 zeroes;
+        u32 zeroes;
+        u16 mystery;
+        u16 mystery;
+        u16 mystery; // sample rate?
+        u16 mystery;
+        u16 mystery;
+        ... more fields
+        0x44: u32 raw_count;
+        0x54: u32 tbl_offset;
+        0x58: u32 tbl_length;
+        ... more fields
+        0x70: u32 ?;
+        SBF0RawTableEntry[raw_count];
+        TBL
+        SBF0SfxTableEntryOffsets[soundfx_count]; (0x1EEA64C in MP3)
+        SBF0SfxTableEntry entries follow
+    }
+
+    struct SBF0RawTableEntry {
+        u32 env_offset;
+        u32 sample_rate;
+        u32 wave_offset
+        u8 sample_pan;
+        u8 sample_volume;
+        u8 flags;
+        u8 _zero;
+    }
+
+    struct SBF0SfxTableEntry {
+        u8 num_infos;
+        u8 unknown;
+        u16 zeroes?;
+        u32 zeroes?;
+        SBF0SfxTableEntryInner[num_infos];
+    }
+
+    struct SBF0SfxTableEntryInner {
+        u16 unknown;
+        u16 unknown;
+        u32 info_offset;
+    }
+
+## FXD0 Format
+
+Unknown file format used in all games, the last thing found in every ROM.
+
+    struct FXD0Header {
+        u32 magic; "FXD0"
+        u32 count; // Count of "hunks"
+    }
+
+    // Starting at offset 0x10, there are hunks of size 0x208.
