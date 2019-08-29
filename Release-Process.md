@@ -8,6 +8,6 @@ For my own reference, here's the steps needed to release a new version of PP64.
 7. `npm run electron-publish`
 8. `git tag -d vX.X.X`
 9. `git push`
-10. `npm run deploy`
-11. Finish up release notes on Github and click publish
-12. `git fetch --tags`
+10. Finish up release notes on Github and click publish
+11. `git fetch --tags`
+12. `npm run deploy`
