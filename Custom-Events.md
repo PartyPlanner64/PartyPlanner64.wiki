@@ -1,4 +1,6 @@
-Support for **custom events** has been incorporated into PartyPlanner64. Unlike other features of the editor, custom events require knowledge of MIPS assembly in order to create. However, once a custom event is made, it can be shared with others, and will be embedded into the board JSON files for distribution.
+Support for **custom events** has been incorporated into PartyPlanner64. Unlike other features of the editor, custom events require programming knowledge in order to create. However, once a custom event is made, it can be shared with others, and will be embedded into the board JSON files for distribution.
+
+Originally, events were only able to be written in MIPS assembly. More recently, they can now be written in the C language.
 
 > Custom event support is currently an "advanced" feature, hidden behind a switch in the Settings page.
 
@@ -12,21 +14,21 @@ The top toolbar displays an Events button. This will take you to the Event List 
 
 From the top toolbar in the Event List:
 * The Create Event button will take you to the Event Editor. Use this if you want to make your own custom events.
-* The Import Event button will prompt you to open an assembly `.s` file. Use this if you download an event and want to add it to your board.
+* The Import Event button will prompt you to open an `.s` or `.c` file. Use this if you download an event and want to add it to your board.
 
 In the listing of events:
 * The trash can icon will delete an event from PartyPlanner64.
-* The download icon will export the event as an assembly `.s` file. Use this if you want to share your event with others.
+* The download icon will export the event to either an `.s` or `.c` file. Use this if you want to share your event with others.
 * The copy icons will allow you to copy an event between the current board and your event library.
 * Clicking on the event text will bring you to the Event Editor to edit the chosen event.
 
 ### Event Editor
 
-When you open the Event Editor, you are presented with a programming text area and a few other controls. This text area is enhanced to give you MIPS syntax highlighting and supports autocomplete.
+When you open the Event Editor, you are presented with a programming text area and a few other controls. This text area is enhanced to give syntax highlighting. The MIPS version also supports some autocomplete.
 
-An "event" is a MIPS function that will execute when the player passes or lands on a space. So for your convenience, the text area is pre-populated with an example call stack setup. (The game will `JAL` your event code starting at the top.)
+An "event" is a function that will execute when the player passes or lands on a space. So for your convenience, the text area is pre-populated with an example setup.
 
-When you attempt to save your event, it will be test assembled to verify that it is valid. The editor will also test assemble custom events prior to allowing users to overwrite boards with them.
+When you attempt to save your event, it will be test compiled/assembled to verify that it is valid. The editor will also test custom events prior to allowing users to overwrite boards with them.
 
 ### Event file format
 
@@ -48,7 +50,9 @@ There are optional fields:
 |-------|-------------|
 | `PARAM` | Specifies a parameter that users can set. There can be more than one `PARAM` field in the header. A parameter has the format `type\|name`. See the section on Event Parameters below for more details. |
 
-### Assembler features
+### MIPS Events
+
+Board creators can choose to write MIPS assembly directly for their events.
 
 The assembler used is a simple [JavaScript assembler](https://github.com/wnayes/mips-assembler), which is loosely based on armips.
 
@@ -113,7 +117,19 @@ Symbols defined in the [symbols repository](https://github.com/PartyPlanner64/sy
 * In other contexts, Ctrl+Space will show all symbols (functions as well as memory addresses with known values).
 * Pressing `.` (dot) followed by Ctrl+Space will show you the available assembler directives.
 
-#### Event Parameters
+### C Events
+
+It is expected that most board creators will opt to use the C language for their events. This gives a high level programming experience similar to what the original game creators had.
+
+When writing an event in C, you must have a `main` function. This is the entry point to your event. You can add other functions or data surrounding it.
+
+C code has access to the same symbols that MIPS events have. Additionally,
+- You can write calls to existing functions as `func_80123456` and symbols will be created for you.
+- You can access RAM locations via `D_80123456` and symbols will be created for you.
+
+The C language support is through the [SmallerC compiler](https://github.com/alexfru/SmallerC) and is pretty extensive. You will likely find it useful to define structs and extern function definitions for interacting with existing game code.
+
+### Event Parameters
 
 A custom event can be given parameters, which the user will need to specify when they add the event to a space on their board. Parameters allow an event to be reusable in different scenarios. For example:
 - A generic [Adjust Current Player Coins event](https://github.com/PartyPlanner64/events/blob/master/Adjust%20Current%20Player%20Coins.s) could be written once, and have a `coins` numeric parameter. Board creators that use the event can specify how many coins are gained or lost each time they add the event.
@@ -133,3 +149,5 @@ The following types of parameters are supported:
 Parameters are specified in the event file with `PARAM` headers.
 
     ; PARAM: Number|coins
+
+You can think of parameters as `definelabel` directives for MIPS events, or `#define` preprocessor aliases in C events.
