@@ -14,11 +14,19 @@ To see the additional background in the editor (instead of the main one) click a
 
 ## Choosing the background
 
-In order to use an additional background during gameplay, you must write a small bit of MIPS assembly. Click the gear icon beside the "Additional backgrounds" area to access the code editor.
+In order to use an additional background during gameplay, you must write a small bit of code. Click the gear icon beside the "Additional backgrounds" area to access the code editor.
 
-Your assembly is a function that returns which background to use, so the logic you write can be as elaborate as you'd like. As with conventional MIPS functions, you must return a value in the V0 register.
+You must write a function that returns which background to use, in either C or MIPS. The logic you write can be as elaborate as you'd like. 
 
-The default code provided is as follows. This code simply always picks the main background.
+When writing in MIPS, standard function conventions should be followed. You must return a numeric value in the V0 register.
+
+The default C and MIPS code provided is as follows. These codes simply always pick the main background.
+
+```c
+int PickBackground() {
+    return DEFAULT_BG;
+}
+```
 
 ```
 ADDIU SP SP -4
@@ -32,7 +40,7 @@ JR RA
 ADDIU SP SP 4
 ```
 
-The `DEFAULT_BG` value is a special constant provided inside this function, representing the default main background. So the code above returns that constant in V0 to indicate the default background should be used.
+The `DEFAULT_BG` value is a special constant provided inside this function, representing the default main background. So the code above returns that constant to indicate the default background should be used.
 
 To pick one of the additional backgrounds, you can use special `ADDITIONAL_BG_#` constants provided by the editor. For example, if you have two additional backgrounds, symbols `ADDITIONAL_BG_1` and `ADDITIONAL_BG_2` will be available.
 
