@@ -192,9 +192,13 @@ There are restrictions on the number of gates you can add. The limit right now i
 
 ### Events
 
-Certain spaces should be marked to indicate that they trigger **events**. In the original boards, there are a lot of various custom events, mostly triggered on Happening Spaces. PartyPlanner64 supports creating boards with a small subset of these events that form the core gameplay features, and recently has added support for [custom events](https://github.com/PartyPlanner64/PartyPlanner64/wiki/Custom-Events).
+In the original boards, there are a lot of various custom events, mostly triggered on Happening Spaces. PartyPlanner64 supports creating boards with a small subset of these events that form the core gameplay features, and recently has added support for [custom events](https://github.com/PartyPlanner64/PartyPlanner64/wiki/Custom-Events).
 
-When you select a space, the Space Properties toolbox will have a **Events** section where you can select one or more events that will occur on a space.
+Most commonly, events are associated with space actions, like landing on a space or passing over it. Events can also be associated with the board; such events can fire before each player's turn for example.
+
+To assign an event to a space, select it by clicking on it. The Space Properties toolbox will then show a **Events** section where you can select one or more events that will occur on a space.
+
+To assign an event to the board itself, you'll find an event selection list in the Board Properties toolbox.
 
 ![Boo Event Example](http://i.imgur.com/AT63gQr.png)
 
