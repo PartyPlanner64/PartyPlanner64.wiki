@@ -200,7 +200,7 @@ To assign an event to a space, select it by clicking on it. The Space Properties
 
 To assign an event to the board itself, you'll find an event selection list in the Board Properties toolbox.
 
-![Boo Event Example](http://i.imgur.com/AT63gQr.png)
+![Boo Event Example](https://i.imgur.com/Ra0ushfl.png)
 
 The above space shows a typical example of a Boo event. The invisible space has the _e_ badge to indicate it has one or more events. The "Visit Boo" event is configured to fire when the space is walked over, as indicated by the small blue legs walking.
 
