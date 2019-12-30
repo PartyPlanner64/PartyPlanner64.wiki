@@ -289,3 +289,12 @@ If your board is simple enough to be inserted into the ROM, you will be able to 
 > Currently, you can only overwrite specific original boards.
 
 > Even if you receive no warnings, there could be problems when running the game. File an Issue if you think there is a board validation rule that should be added, or something should be working when it is not.
+
+## Testing Boards
+
+After overwriting one or more of the original boards, click the **Save ROM** button to download a copy of your modified ROM.
+
+### Known Gotchas
+
+* The game's camera never goes beyond the board background. This means that placing spaces too close to the edge of the board may exhibit strange behaviors. The player will not be centered on screen if they go to close to the edge of the board, for example.
+    * Use the new **Telescope** tool in the toolbox to simulate what the camera will look like during actual gameplay. While using the telescope, you will see a black box drawn around the region considered "safe" for the player and spaces to be placed within, as guidance.
