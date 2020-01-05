@@ -127,7 +127,17 @@ C code has access to the same symbols that MIPS events have. Additionally,
 - You can write calls to existing functions as `func_80123456` and symbols will be created for you.
 - You can access RAM locations via `D_80123456` and symbols will be created for you.
 
-The C language support is through the [SmallerC compiler](https://github.com/alexfru/SmallerC) and is pretty extensive. You will likely find it useful to define structs and extern function definitions for interacting with existing game code.
+The C language support is through the [SmallerC compiler](https://github.com/alexfru/SmallerC) and is pretty extensive. However, the compiler has been modified to work better with the Nintendo 64 target platform. Please report any issues with C code that you think is valid, but not working for some reason. It would also be good to familiarize with the [currently reported C compiler issues](https://github.com/PartyPlanner64/PartyPlanner64/labels/compiler).
+
+#### Includes
+
+There are some "includes" available to C events, to provide some pre-made types.
+
+| Include | Description |
+| ------- | ----------- |
+| `#include "ultra64.h"` | Provides types from the N64 SDK. This includes convenience types like `u32`. |
+
+You will likely find it useful to define your own structs and extern function definitions for interacting with existing game code.
 
 ### Event Parameters
 
