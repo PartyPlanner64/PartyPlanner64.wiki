@@ -27,15 +27,17 @@ Credit for this information goes to @gamemasterplc.
 ## Mario Party 3
 
 | Number | Description |
-|---|---|
+|--------|-------------|
 | `0x01` | Hand Line and Sinker Mini-Game |
 | `0x0B` | Pizza Eating Mini-Game |
 | `0x13` | Log Cutting Mini-Game |
 | `0x15` | Treadmill Grill Mini-Game |
 | `0x16` | Break Blocks and Become Big Mini-Game |
+| `0x18` | Bounce n' Trounce Mini-Game |
 | `0x20` | Drum Mini-Game |
 | `0x26` | Cheep Cheep Chase Mini-Game |
 | `0x27` | Pipe Cleaners Mini-Game |
+| `0x28` | Snowball Summit Mini-Game |
 | `0x38` | Crowd Cover Mini-Game |
 | `0x48` | Chilly Waters |
 | `0x4F` | Announce Results of Board Game |
