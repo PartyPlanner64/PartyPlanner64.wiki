@@ -38,6 +38,7 @@ Credit for this information goes to @gamemasterplc.
 | `0x27` | Pipe Cleaners Mini-Game |
 | `0x38` | Crowd Cover Mini-Game |
 | `0x48` | Chilly Waters |
+| `0x4F` | Results of Board Game |
 | `0x53` | Welcome to Board, roll initial dice, etc. |
 | `0x70` | Mini-Game pre-play screen |
 | `0x71` | Mini-Game Results  |
