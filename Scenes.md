@@ -30,6 +30,7 @@ Credit for this information goes to @gamemasterplc.
 |---|---|
 | `0x01` | Hand Line and Sinker Mini-Game |
 | `0x0B` | Pizza Eating Mini-Game |
+| `0x13` | Log Cutting Mini-Game |
 | `0x15` | Treadmill Grill Mini-Game |
 | `0x16` | Break Blocks and Become Big Mini-Game |
 | `0x20` | Drum Mini-Game |
