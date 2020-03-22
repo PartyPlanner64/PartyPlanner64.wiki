@@ -29,13 +29,21 @@ Credit for this information goes to @gamemasterplc.
 | Number | Description |
 |--------|-------------|
 | `0x01` | Hand Line and Sinker Mini-Game |
+| `0x04` | Boulder Ball Mini-Game |
+| `0x09` | River Raiders Mini-Game |
 | `0x0B` | Pizza Eating Mini-Game |
 | `0x0C` | Baby Bowser Broadside Mini-Game |
 | `0x13` | Log Cutting Mini-Game |
 | `0x15` | Treadmill Grill Mini-Game |
-| `0x16` | Break Blocks and Become Big Mini-Game |
+| `0x16` | Toadstool Titan Mini-Game |
 | `0x18` | Bounce n' Trounce Mini-Game |
+| `0x1E` | Picture Imperfect Mini-Game |
+| `0x1F` | Mario's Puzzle Party Mini-Game |
 | `0x20` | Drum Mini-Game |
+| `0x22` | Curtain Call Mini-Game |
+| `0x23` | Water Whirled Mini-Game |
+| `0x24` | Frigid Bridges Mini-Game |
+| `0x25` | Awful Tower Mini-Game |
 | `0x26` | Cheep Cheep Chase Mini-Game |
 | `0x27` | Pipe Cleaners Mini-Game |
 | `0x28` | Snowball Summit Mini-Game |
