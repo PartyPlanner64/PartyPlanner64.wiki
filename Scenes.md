@@ -23,3 +23,22 @@ A scene table entry has the following format:
     }
 
 Credit for this information goes to @gamemasterplc.
+
+## Mario Party 3
+
+| Number | Description |
+|---|---|
+| `0x01` | Hand Line and Sinker Mini-Game |
+| `0x0B` | Pizza Eating Mini-Game |
+| `0x15` | Treadmill Grill Mini-Game |
+| `0x16` | Break Blocks and Become Big Mini-Game |
+| `0x20` | Drum Mini-Game |
+| `0x26` | Cheep Cheep Chase Mini-Game |
+| `0x48` | Chilly Waters |
+| `0x53` | Welcome to Board, roll initial dice, etc. |
+| `0x70` | Mini-Game pre-play screen |
+| `0x71` | Mini-Game Results  |
+| `0x77` | Lobby  |
+| `0x78` | Star Lift (configuring game)  |
+| `0x79` | Select Save Game / Mode  |
+|   |   |
