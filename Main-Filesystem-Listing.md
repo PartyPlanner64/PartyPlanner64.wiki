@@ -849,11 +849,108 @@ Limbo Dance assets.
 | 18 | Very small white circle |
 | 19 | Large white circle |
 | 20 | Western Land icon shadow |
+| 21 | Pirate Land icon shadow |
+| 22 | Horror Land icon shadow |
+| 23 | Space Land icon shadow |
+| 24 | Mystery Land icon shadow |
+| 25 | Bowser Land icon shadow |
+| 26 | Options Lab. icon shadow |
+| 27 | Mini-Game Land icon shadow |
+| 28 | Rules Land icon shadow |
 | 29 | Bowser Land icon |
 | 30 | Western Land board select image |
 | 71 | Tiny Western Land board select image |
+| 31 | Pirate Land board select image |
+| 32 | Horror Land board select image |
+| 33 | Space Land board select image |
+| 34 | Mystery Land board select image |
+| 35 | Bowser Land board select image |
+| 36 | Rules Land board select image |
+| 37 | Mini-Game Land board select image |
+| 38 | Options Lab. board select image |
+| 39 | Saved data board select image |
+| 40 | Medium speech bubble, left |
+| 41 | Short speech bubble, left |
+| 42 | Short speech bubble, bottom |
+| 43 | Tallest speech bubble, left |
+| 44 | Medium speech bubble, top left |
+| 45 | Medium speech bubble, top right |
+| 46 | Small/medium speech bubble, left |
+| 47 | Blue/Orange playlist books |
+| 48 | Credits machine |
+| 49 | Credits machine red knob |
+| 50 | MTNX |
+| 51 | Garbage pail |
+| 52 | MTNX |
+| 53 | Sound Machine |
+| 54 | Sound Machine |
+| 55 | MTNX |
+| 56 | Blue/Orange playlist books |
+| 57 | MTNX |
+| 58 | Blue/Orange playlist books |
+| 59 | MTNX |
+| 60 | Sound Machine |
+| 61 |  |
+| 62 |  |
+| 63 |  |
+| 64 | Transparent vertical rectangle? |
+| 65 | Game data icon - Mario |
+| 66 | Game data icon - Luigi |
+| 67 | Game data icon - Peach |
+| 68 | Game data icon - Yoshi |
+| 69 | Game data icon - Wario |
+| 70 | Game data icon - DK |
+| 71 | Game data icon - Western Land |
+| 72 | Game data icon - Pirate Land |
+| 73 | Game data icon - Horror Land |
+| 74 | Game data icon - Space Land |
+| 75 | Game data icon - Mystery Land |
+| 76 | Game data icon - Bowser Land |
+| 77 | Game data icon - "TOTAL" |
+| 78 | Game data icon - "TIMES PLAYED" |
+| 79 | Game data icon - "TIMES WON" |
+| 80 |  |
+| 81 |  |
+| 82 | Game data icon - "MINI GAME RECORDS" |
+| 83 | Game data icon - "DRIVER'S ED RECORDS" |
+| 84-91 | Toads Model/animation data |
+| 92-100 | Prof's model/animation data |
+| 101-109 | Trash Toad's model/animation data |
+| 111 | Game setup tunnel |
+| 112 | How many turns module 20, 35, 50 |
+| 113-121 | Game setup tunnel pistons |
+| 122 | Game setup tunnel 2 |
+| 123-125 | Game setup tunnel pistons |
+| 126 | Game setup tunnel 3 |
+| 127 | How many turns module 10, 20, 30 |
+| 128 |  |
+| 129 | How many players? board |
+| 130 | Player sprite |
+| 131 | CPU sprite |
+| 132 | Choose character board |
+| 133 | "HARD" icon |
+| 134 | "NORMAL" icon |
+| 135 | "EASY" icon |
+| 136 | CPU skill level back board |
+| 137 | "BONUS" |
+| 138 | "NO BONUS" |
+| 139 | "HARD" speech bubble |
+| 140 | "NORMAL" speech bubble |
+| 141 | "EASY" speech bubble |
+| 142 | "1P" |
+| 143 | "2P" |
+| 144 | "3P" |
+| 145 | "4P" |
+| 146 | "COM" |
+| 147 | Black square |
+| 148 | Mario Character select icon |
+| 149 | Luigi Character select icon |
+| 150 | Peach Character select icon |
+| 151 | Yoshi Character select icon |
+| 152 | Wario Character select icon |
+| 153 | DK Character select icon |
 | 154 | SUPER HARD Star |
-| 155 | SUPER HARD Bubble |
+| 155 | SUPER HARD speech bubble |
 | 214 | Battle Mode graphic |
 | 215 | Duel Mode graphic |
 | 215 | 3-Win Match graphic |
