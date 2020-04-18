@@ -830,6 +830,14 @@ Limbo Dance assets.
 | 4 | France flag |
 | 5 | Full background with characters' faces |
 | 6 | German flag |
+| 7 | Information Center graphics |
+| 8 |  |
+| 9 | Warp pipe plate, toad plate |
+| 10 | More Information Center graphics |
+| 11 | Option Laboratory Entrance |
+| 12 | Transparent light graphic |
+| 13 | Board select suspension spring |
+| 14 | Entrance to mini game land |
 | 15 | Board select thing with all board icons |
 | 16 | White circle |
 | 17 | Small white circle |
