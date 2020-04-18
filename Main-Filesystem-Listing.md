@@ -2,6 +2,11 @@ The following is notes on the contents of the main filesystem, describing the kn
 
 The tables are grouped by directory, and a lot of files haven't been identified yet.
 
+Skip to<br>
+[Mario Party 1](https://github.com/PartyPlanner64/PartyPlanner64/wiki/Main-Filesystem-Listing#mario-party-1)<br>
+[Mario Party 2](https://github.com/PartyPlanner64/PartyPlanner64/wiki/Main-Filesystem-Listing#mario-party-2)<br>
+[Mario Party 3](https://github.com/PartyPlanner64/PartyPlanner64/wiki/Main-Filesystem-Listing#mario-party-3)<br>
+
 # Mario Party 1
 
 ## Directory 0
