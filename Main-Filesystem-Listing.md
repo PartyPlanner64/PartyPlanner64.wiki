@@ -844,10 +844,10 @@ Limbo Dance assets.
 | 13 | Board select suspension spring |
 | 14 | Entrance to mini game land |
 | 15 | Board select thing with all board icons |
-| 16 | White circle |
-| 17 | Small white circle |
-| 18 | Very small white circle |
-| 19 | Large white circle |
+| 16 | "think bubble" |
+| 17 | Small "think bubble" |
+| 18 | Very small "think bubble" |
+| 19 | Large "think bubble" |
 | 20 | Western Land icon shadow |
 | 21 | Pirate Land icon shadow |
 | 22 | Horror Land icon shadow |
@@ -889,11 +889,11 @@ Limbo Dance assets.
 | 57 | MTNX |
 | 58 | Orange playlist book |
 | 59 | MTNX |
-| 60 | Prof Toad's typewriter |
-| 61 |  |
-| 62 |  |
-| 63 |  |
-| 64 | Transparent vertical rectangle? |
+| 60 | Prof's typewriter |
+| 61 | Prof's paper 1 |
+| 62 | Prof's paper 2 |
+| 63 | Crumpled paper |
+| 64 | Transparent vertical rectangle ??? |
 | 65 | Game data icon - Mario |
 | 66 | Game data icon - Luigi |
 | 67 | Game data icon - Peach |
@@ -909,14 +909,14 @@ Limbo Dance assets.
 | 77 | Game data icon - "TOTAL" |
 | 78 | Game data icon - "TIMES PLAYED" |
 | 79 | Game data icon - "TIMES WON" |
-| 80 |  |
-| 81 |  |
+| 80 | ??? |
+| 81 | ??? |
 | 82 | Game data icon - "MINI GAME RECORDS" |
 | 83 | Game data icon - "DRIVER'S ED RECORDS" |
-| 84-91 | Toads Model/animation data |
-| 92-100 | Prof's model/animation data |
+| 84-91 | Toad with Bow Model/animation data |
+| 92-100 | Prof. Fungi's model/animation data |
 | 101-109 | Trash Toad's model/animation data |
-| 110 | Game setup tunnel |
+| 110 | Game setup tunnel 1 |
 | 111 | Game setup tunnel 2 |
 | 112 | How many turns module 20, 35, 50 |
 | 113-121 | Game setup tunnel pistons |
@@ -968,12 +968,38 @@ Limbo Dance assets.
 | 169 | Small "50" Coin |
 | 170 | Mini game land waterfalls|
 | 171 | Mini game land water horizon |
-| 172 | |
-| 173 | |
-| 174 | |
-| 175 | | 
-| 176 | Water ripple? |
+| 172-175 | White shape ??? |
+| 176 | Water ripple ??? |
 | 177 | Cliffside |
+| 178 | Mini-Game Park |
+| 179 | Mini-Game Stadium |
+| 180 | Mini-Game Coaster |
+| 181 | Coin Box |
+| 182 | Big island |
+| 183 | Small island |
+| 184 | Fish |
+| 185 | Woody's board |
+| 186 | Woody's stick |
+| 187 | Woody (low res) |
+| 188 | Woody (high res) |
+| 189 | Woody (inhale) |
+| 190 | Mini-Game Park backdrop |
+| 191 | Game setup Tunnel 4 |
+| 192 | Game setup Tunnel 4 exit |
+| 193 | Mini-Game Land backdrop |
+| 194 | ??? |
+| 195 | Driver's Ed pear |
+| 196 | Mini-Game apples |
+| 197 | Mini-Game type icons |
+| 198 | Description bubble |
+| 199 | Selection arrow (left) |
+| 200 | Selection arrow (right) |
+| 201 | ??? File |
+| 202 | Red tree |
+| 203 | Pink tree |
+| 204 | Green tree |
+| 205 | Blue tree |
+| 206 | Yellow tree |
 | 214 | Battle Mode graphic |
 | 215 | Duel Mode graphic |
 | 215 | 3-Win Match graphic |
