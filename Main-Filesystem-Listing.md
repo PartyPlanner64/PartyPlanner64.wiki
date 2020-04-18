@@ -835,10 +835,10 @@ Limbo Dance assets.
 | 4 | France flag |
 | 5 | Full background with characters' faces |
 | 6 | German flag |
-| 7 | Information Center graphics |
-| 8 |  |
-| 9 | Warp pipe plate, toad plate |
-| 10 | More Information Center graphics |
+| 7 | Information Center|
+| 8 | Warp pipe |
+| 9 | Warp pipe plate|
+| 10 | Mini-Game Land entrance |
 | 11 | Option Laboratory Entrance |
 | 12 | Transparent light graphic |
 | 13 | Board select suspension spring |
@@ -876,20 +876,20 @@ Limbo Dance assets.
 | 44 | Medium speech bubble, top left |
 | 45 | Medium speech bubble, top right |
 | 46 | Small/medium speech bubble, left |
-| 47 | Blue/Orange playlist books |
+| 47 | Options Laboratory |
 | 48 | Credits machine |
-| 49 | Credits machine red knob |
+| 49 | Credits machine red lever |
 | 50 | MTNX |
 | 51 | Garbage pail |
 | 52 | MTNX |
-| 53 | Sound Machine |
-| 54 | Sound Machine |
+| 53 | Sound Machine 1 speaker |
+| 54 | Sound Machine 2 speaker |
 | 55 | MTNX |
-| 56 | Blue/Orange playlist books |
+| 56 | Blue playlist book |
 | 57 | MTNX |
-| 58 | Blue/Orange playlist books |
+| 58 | Orange playlist book |
 | 59 | MTNX |
-| 60 | Sound Machine |
+| 60 | Prof Toad's typewriter |
 | 61 |  |
 | 62 |  |
 | 63 |  |
@@ -916,14 +916,15 @@ Limbo Dance assets.
 | 84-91 | Toads Model/animation data |
 | 92-100 | Prof's model/animation data |
 | 101-109 | Trash Toad's model/animation data |
-| 111 | Game setup tunnel |
+| 110 | Game setup tunnel |
+| 111 | Game setup tunnel 2 |
 | 112 | How many turns module 20, 35, 50 |
 | 113-121 | Game setup tunnel pistons |
-| 122 | Game setup tunnel 2 |
+| 122 | Game setup tunnel 3 |
 | 123-125 | Game setup tunnel pistons |
-| 126 | Game setup tunnel 3 |
+| 126 | Game setup tunnel exit |
 | 127 | How many turns module 10, 20, 30 |
-| 128 |  |
+| 128 | Jets holding up board |
 | 129 | How many players? board |
 | 130 | Player sprite |
 | 131 | CPU sprite |
@@ -951,6 +952,28 @@ Limbo Dance assets.
 | 153 | DK Character select icon |
 | 154 | SUPER HARD Star |
 | 155 | SUPER HARD speech bubble |
+| 156 | "BATTLE" icon |
+| 157 | "TRIAL" icon |
+| 158 | "DUEL" icon |
+| 159 | "0" Coin |
+| 160 | "10" Coin |
+| 161 | "20" Coin |
+| 162 | "30" Coin |
+| 163 | "40 Coin" |
+| 164 | "50" Coin |
+| 165 | Small "10" Coin |
+| 166 | Small "20" Coin |
+| 167 | Small "30" Coin |
+| 168 | Small "40" Coin |
+| 169 | Small "50" Coin |
+| 170 | Mini game land waterfalls|
+| 171 | Mini game land water horizon |
+| 172 | |
+| 173 | |
+| 174 | |
+| 175 | | 
+| 176 | Water ripple? |
+| 177 | Cliffside |
 | 214 | Battle Mode graphic |
 | 215 | Duel Mode graphic |
 | 215 | 3-Win Match graphic |
