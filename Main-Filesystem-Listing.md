@@ -825,9 +825,8 @@ Limbo Dance assets.
 # Mario Party 2
 
 ## Directory 9
+Assets for anything game setup related. Ranging Information Center, warp tube setup screens, mini game land, etc.
 
-| Index | Notes |
-| :---- | :---- |
 | Index | Notes |
 | :---- | :---- |
 | 0 | Nintendo 64 boot splashscreen |
@@ -1050,7 +1049,7 @@ Limbo Dance assets.
 | 253 | ??? |
 | 254 | Street sign and barrier |
 | 255 | Black arrow ??? |
-| 256 | Black box ???
+| 256 | Black box ??? |
 
 ## Directory 10
 
