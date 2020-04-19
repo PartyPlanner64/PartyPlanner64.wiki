@@ -825,7 +825,7 @@ Limbo Dance assets.
 # Mario Party 2
 
 ## Directory 9
-Assets for anything game setup related. Ranging Information Center, warp tube setup screens, mini game land, etc.
+Assets for anything game setup related. Ranging from the Information Center, warp tube setup screens, mini game land, etc.
 
 | Index | Notes |
 | :---- | :---- |
