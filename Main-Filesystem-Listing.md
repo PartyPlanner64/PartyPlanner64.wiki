@@ -828,6 +828,8 @@ Limbo Dance assets.
 
 | Index | Notes |
 | :---- | :---- |
+| Index | Notes |
+| :---- | :---- |
 | 0 | Nintendo 64 boot splashscreen |
 | 1 | Nintendo logo boot splashscreen |
 | 2 | Hudson logo boot splashscreen |
@@ -837,7 +839,7 @@ Limbo Dance assets.
 | 6 | German flag |
 | 7 | Information Center|
 | 8 | Warp pipe |
-| 9 | Warp pipe plate|
+| 9 | Warp pipe cover |
 | 10 | Mini-Game Land entrance |
 | 11 | Option Laboratory Entrance |
 | 12 | Transparent light graphic |
@@ -879,16 +881,16 @@ Limbo Dance assets.
 | 47 | Options Laboratory |
 | 48 | Credits machine |
 | 49 | Credits machine red lever |
-| 50 | MTNX |
+| 50 | Credits machine MTNX |
 | 51 | Garbage pail |
-| 52 | MTNX |
+| 52 | Garbage pail MTNX |
 | 53 | Sound Machine 1 speaker |
 | 54 | Sound Machine 2 speaker |
-| 55 | MTNX |
-| 56 | Blue playlist book |
-| 57 | MTNX |
-| 58 | Orange playlist book |
-| 59 | MTNX |
+| 55 | Sound machine MTNX |
+| 56 | Blue playlist |
+| 57 | Blue playlist MTNX |
+| 58 | Orange playlist |
+| 59 | Orange playlist MTNX |
 | 60 | Prof's typewriter |
 | 61 | Prof's paper 1 |
 | 62 | Prof's paper 2 |
@@ -916,14 +918,14 @@ Limbo Dance assets.
 | 84-91 | Toad with Bow Model/animation data |
 | 92-100 | Prof. Fungi's model/animation data |
 | 101-109 | Trash Toad's model/animation data |
-| 110 | Game setup tunnel 1 |
-| 111 | Game setup tunnel 2 |
+| 110 | Game setup tube |
+| 111 | Game setup tube exit |
 | 112 | How many turns module 20, 35, 50 |
-| 113-121 | Game setup tunnel pistons |
-| 122 | Game setup tunnel 3 |
-| 123-125 | Game setup tunnel pistons |
-| 126 | Game setup tunnel exit |
-| 127 | How many turns module 10, 20, 30 |
+| 113-121 | Game setup tube pistons |
+| 122 | Game setup tube 2 |
+| 123-125 | Game setup tube pistons |
+| 126 | Game setup tube 2 exit |
+| 127 | How many turns? 10, 20, 30 |
 | 128 | Jets holding up board |
 | 129 | How many players? board |
 | 130 | Player sprite |
@@ -943,15 +945,15 @@ Limbo Dance assets.
 | 144 | "3P" |
 | 145 | "4P" |
 | 146 | "COM" |
-| 147 | Black square |
+| 147 | Character select black square |
 | 148 | Mario Character select icon |
 | 149 | Luigi Character select icon |
 | 150 | Peach Character select icon |
 | 151 | Yoshi Character select icon |
 | 152 | Wario Character select icon |
 | 153 | DK Character select icon |
-| 154 | SUPER HARD Star |
-| 155 | SUPER HARD speech bubble |
+| 154 | "SUPER HARD" icon |
+| 155 | "SUPER HARD" speech bubble |
 | 156 | "BATTLE" icon |
 | 157 | "TRIAL" icon |
 | 158 | "DUEL" icon |
@@ -966,11 +968,11 @@ Limbo Dance assets.
 | 167 | Small "30" Coin |
 | 168 | Small "40" Coin |
 | 169 | Small "50" Coin |
-| 170 | Mini game land waterfalls|
-| 171 | Mini game land water horizon |
-| 172-175 | White shape ??? |
-| 176 | Water ripple ??? |
-| 177 | Cliffside |
+| 170 | Mini game land waterfalls |
+| 171 | Mini game background |
+| 172-175 | Water ??? |
+| 176 | Water ripple (under selected island) |
+| 177 | Woody's island |
 | 178 | Mini-Game Park |
 | 179 | Mini-Game Stadium |
 | 180 | Mini-Game Coaster |
@@ -983,13 +985,13 @@ Limbo Dance assets.
 | 187 | Woody (low res) |
 | 188 | Woody (high res) |
 | 189 | Woody (inhale) |
-| 190 | Mini-Game Park backdrop |
-| 191 | Game setup Tunnel 4 |
-| 192 | Game setup Tunnel 4 exit |
-| 193 | Mini-Game Land backdrop |
-| 194 | ??? |
+| 190 | Mini-Game Park background |
+| 191 | Driver's Ed setup tube |
+| 192 | Driver's Ed setup tube exit |
+| 193 | Mini-Game Land background and bridges|
+| 194 | Water ripple (Mini-Game Land sign) |
 | 195 | Driver's Ed pear |
-| 196 | Mini-Game apples |
+| 196 | Mini-Game tree apples |
 | 197 | Mini-Game type icons |
 | 198 | Description bubble |
 | 199 | Selection arrow (left) |
@@ -1000,11 +1002,55 @@ Limbo Dance assets.
 | 204 | Green tree |
 | 205 | Blue tree |
 | 206 | Yellow tree |
-| 214 | Battle Mode graphic |
-| 215 | Duel Mode graphic |
-| 215 | 3-Win Match graphic |
-| 246 | Full background, from VS minigame mode? |
-| 247 | Full background, from VS minigame mode? |
+| 207 | Mini-Game Land background 2 |
+| 208 | Mini-Game Land background 3 |
+| 209-210 | Piranha Plant's  model/animation data |
+| 211 | Mini-Game records jar |
+| 212 | Mini-Game records paper (in jar) |
+| 213 | Mini-Game records paper (out of jar) |
+| 214 | "Battle Mode" graphic |
+| 215 | "Duel Mode" graphic |
+| 216 | "3-Win Match" graphic |
+| 217 | "5-Win Match" graphic |
+| 218 | "7-Win Match" graphic |
+| 219 | "4-player Game" graphic |
+| 220 | "1 VS 3 Game" graphic |
+| 221 | "2 VS 2 Game" graphic |
+| 222 | "Battle Game" graphic |
+| 223 | "1P" icon |
+| 224 | "2P" icon |
+| 225 | "3P" icon |
+| 226 | "4P" icon |
+| 227 | "VS" icon |
+| 228 | Beige container ??? |
+| 229 | Blue container ??? |
+| 230 | Trophy graphic |
+| 231 | 4P 3-win match table |
+| 232 | Table line |
+| 233 | Black table box |
+| 234 | 4P 5-win match table |
+| 235 | Table line |
+| 236 | Black table box |
+| 237 | 4P 7-win match table |
+| 238 | Table line |
+| 239 | Black table box |
+| 240 | 2P 3-win match table |
+| 241 | Black table box |
+| 242 | 2P 5-win match table |
+| 243 | Black table box |
+| 244 | 2P 7-win match table |
+| 245 | Black table box |
+| 246 | Full background, 4P minigame stadium |
+| 247 | Full background, 2P minigame stadium |
+| 248 | Hand - pointing finger and grabbing |
+| 249 | Pointing hand - 1P, 2P, 3P, 4P, COM |
+| 250 | "PRACTICE" |
+| 251 | "QUIT PRACTICE" |
+| 252 | Bubble (Mini-Game rules) |
+| 253 | ??? |
+| 254 | Street sign and barrier |
+| 255 | Black arrow ??? |
+| 256 | Black box ???
 
 ## Directory 10
 
