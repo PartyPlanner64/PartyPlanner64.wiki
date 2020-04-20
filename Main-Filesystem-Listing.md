@@ -824,6 +824,176 @@ Limbo Dance assets.
 
 # Mario Party 2
 
+## Directory 0
+
+Leftover/unused assets 1
+
+| Index | Notes |
+| :---- | :---- |
+
+## Directory 1
+
+Leftover/unused assets 2
+
+| Index | Notes |
+| :---- | :---- |
+
+## Directory 2
+
+Contains model/animation data for Mario
+
+| Index | Notes |
+| :---- | :---- |
+| 0 | Idle animation |
+| 1 | Walk animation |
+| 2 | Run animation |
+| 3 | Punch animation |
+| 4 | Jump animation |
+| 5 | Kick animation |
+| 6 | Ground-pound animation |
+| 7 | Climb animation |
+| 8 | Dizzy animation |
+| 9 | Swim animation |
+| 10 | Head shake animation ??? |
+| 11 | Drowning animation |
+| 12 | Drowned animation |
+| 13 | Floating backflip animation |
+| 14 | Idle swim animation |
+| 15 | ??? animation |
+| 16 | Ground-pound get up animation |
+| 17 | Get up from ground animation |
+| 18 | Fall forward animation |
+| 19 | Hold object animation |
+| 20 | Tired animation |
+| 21 | Put down object animation |
+| 22 | On ground dizzy animation |
+| 23 | Hit dice block animation |
+| 24 | Land from dice block animation ??? |
+| 25 | Hammer idle animation |
+| 26 | Hammer down swing animation |
+| 27 | Hammer side swing animation |
+| 28 | In air holding bottom animation |
+| 29 | Skating idle animation |
+| 30 | Skating forward animation |
+| 31 | Skating up ramp animation |
+| 32 | Tight-rope walk animation |
+| 33 | Tight-rope losing balance animation |
+| 34 | Sneak animation ??? |
+| 35 | Drill animation |
+| 36 | Falling animation ??? |
+| 37 | Falling animation 2 ??? |
+| 38 | Crane Game idle animation |
+| 39 | Crane Game grab animation |
+| 40 | Crane Game drop animation |
+| 41 | Dungeon Dash right step animation |
+| 42 | Dungeon Dash left step animation |
+| 43 | Over head swing animation ??? |
+| 44 | Run right animation ??? |
+| 45 | Run left animation ??? |
+| 46 | Fast jump animation ??? |
+| 47 | Hit (front) animation |
+| 48 | Hit (back) animation |
+| 49 | fast kick animation ??? |
+| 50 | Shake head, get back up animation |
+| 51 | Get back up, shake head animation |
+| 52 | Bowl animation |
+| 53 | Stabilize animation ??? |
+| 54 | Hold something and walk animation ??? |
+| 55 | Fist pump animation ??? |
+| 56 | Pulling animation |
+| 57 | Tight-rope idle animation |
+| 58 | Bobsled enter animation |
+| 59 | Bobsled idle animation |
+| 60 | Bobsled run animation |
+| 61 | Pull rope animation |
+| 62 | Pulled rope animation |
+| 63 | Looking around animation |
+| 64 | Look behind animation |
+| 65 | Look up animation |
+| 66 | Losing rope animation |
+| 67 | Sitting animation |
+| 68 | Strafe right animation |
+| 69 | Walk with bow down animation |
+| 69 | Load bow animation |
+| 70 | Shoot bow animation |
+| 71 | Look right animation |
+| 72 | Look left animation |
+| 73 | Grab cake animation |
+| 74 | Place cake animation |
+| 75 | Balloon float animation |
+| 76 | Balloon B flag animation |
+| 77 | Balloon A flag animation |
+| 78 | Victory animation 1 |
+| 79 | Victory animation 2 |
+| 80 | Victory animation 3 |
+| 81 | Victory animation 4 |
+| 82 | Victory animation 5 |
+| 83 | Victory animation 6 |
+| 84 | Get Star animation |
+| 85 | Lose animation 1 |
+| 86 | Lose animation 2 |
+| 87 | Lose animation 3 |
+| 88 | Lose animation 4 |
+| 89 | Lose animation 5 |
+| 90 | Thinking animation |
+| 91 | Tight-rope animation |
+| 92 | Tight-rope walk back animation |
+| 93 | Losing balance animation ??? |
+| 94 | Hold wall animation ??? |
+| 95 | Pull wall animation ??? |
+| 96 | Walk with bow up animation |
+| 97 | Hold bomb forward animation |
+| 98 | Hold bomb right animation |
+| 99 | Hold bomb left animation |
+| 100 | Throw bomb forward animation |
+| 101 | Throw bomb right animation |
+| 102 | Throw bomb left animation |
+| 103 | Failed catch forward animation |
+| 104 | Failed catch right animation |
+| 105 | Failed catch left animation |
+| 106 | Hold bomb head shake animation ??? |
+| 107 | Failed cake grab animation |
+| 108 | Floating fist pump animation ??? |
+| 109 | Falling animation ??? |
+| 110 | Idle quick draw animation |
+| 111 | Quick draw animation |
+| 112 | Quick draw slow-mo animation |
+| 113 | Hammer Slammer ready animation |
+| 114 | Hammer Slammer charge animation |
+| 115 | Hammer Slammer hit animation |
+| 116 | Move to the music idle animation |
+| 117 | Move to the music miss animation |
+| 118 | Move to the music up animation |
+| 119 | Move to the music down animation |
+| 120 | Move to the music right animation |
+| 121 | Move to the music left animation |
+| 122 | Move to the music A animation |
+| 123 | Move to the music B animation |
+| 124 | Move to the music Z animation |
+| 125 | Fall animation ??? |
+| 126 | Looking left animation ??? |
+| 127 | Give me a brake lever animation |
+| 128 | Pull lever animation ??? |
+| 129 | Mecha-Marathon crank animation |
+| 130 | Sneak 'n' Snore idle animation |
+| 131 | Sneak 'n' Snore walk animation |
+| 132 | Sneak 'n' Snore hide animation |
+| 133 | Sneak 'n' Snore caught animation |
+| 134 | Sitting animation 1 ??? |
+| 135 | Sitting animation 2 ??? |
+| 136 | Sitting animation 3 ??? |
+| 137 | Sitting animation 4 ??? |
+| 138 | Sitting animation 5 ??? |
+| 139 | Climb up animation ??? |
+| 140 | Climb fail animation ??? |
+| 141 | Idle animation |
+| 142 | Throwing animation ??? |
+| 143 | Throwing animation 2 ??? |
+| 144 | Throwing animation 3 ??? |
+| 145 | ??? |
+| 146 | Crane Game victory animation |
+| 147 | Crane Game pull animation (unused ???)|
+
 ## Directory 9
 Assets for anything game setup related. Ranging from the Information Center, warp tube setup screens, mini game land, etc.
 
@@ -1124,6 +1294,525 @@ This directory appears to have maintained its "general asset dump" role.
 | 544 | BOWSER PARADE logo |
 | 547 | Bowser Land logo |
 | 581 | Horror Land logo |
+
+## Directory 11
+
+Mini-game how to play menu
+
+| Index | Notes |
+| :---- | :---- |
+
+## Directory 12
+
+Battle Mini-Game Results
+
+| Index | Notes |
+| :---- | :---- |
+
+## Directory 15
+
+Game Intro Assets
+
+| Index | Notes |
+| :---- | :---- |
+
+## Directory 17
+
+Item mini-game
+Bowser Slots
+
+| Index | Notes |
+| :---- | :---- |
+
+## Directory 18
+
+Item mini-game
+Roll Out the Barrels
+
+
+| Index | Notes |
+| :---- | :---- |
+
+## Directory 19
+
+Item mini-game
+Coffin Congestion
+
+| Index | Notes |
+| :---- | :---- |
+
+## Directory 20
+
+Item mini-game
+Hammer Slammer
+
+| Index | Notes |
+| :---- | :---- |
+
+## Directory 21
+
+Item mini-game
+Give Me a Brake!
+
+| Index | Notes |
+| :---- | :---- |
+
+## Directory 22
+
+Item mini-game
+Mallet-Go-Round
+
+| Index | Notes |
+| :---- | :---- |
+
+## Directory 23
+
+4-player mini-game
+Grab Bag
+
+| Index | Notes |
+| :---- | :---- |
+
+## Directory 24
+
+4-player mini-game
+Lava Tile Isle
+
+| Index | Notes |
+| :---- | :---- |
+
+## Directory 25
+
+Battle mini-game
+Bumper Balloon Cars
+
+| Index | Notes |
+| :---- | :---- |
+
+## Directory 26
+
+4-player mini-game
+Rakin' 'em In
+
+| Index | Notes |
+| :---- | :---- |
+
+## Directory 27
+
+Battle mini-game
+Day at the Races
+
+| Index | Notes |
+| :---- | :---- |
+| 27/11 | Mario icon |
+
+## Directory 28
+
+Battle mini-game
+Hot Bob-omb
+
+| Index | Notes |
+| :---- | :---- |
+
+## Directory 29
+
+4-player mini-game
+Hot Rope Jump
+
+| Index | Notes |
+| :---- | :---- |
+
+## Directory 30
+
+1 vs. 3 mini-game
+Bowl Over
+
+| Index | Notes |
+| :---- | :---- |
+| 30/11 | Mario pin low res |
+| 30/18 | Mario pin med res |
+
+## Directory 31
+
+1 vs. 3 mini-game
+Rainbow Run
+
+| Index | Notes |
+| :---- | :---- |
+
+## Directory 32
+
+1 vs. 3 mini-game
+Crane Game
+
+| Index | Notes |
+| :---- | :---- |
+
+## Directory 33
+
+1 vs. 3 mini-game
+Move to the Music
+
+| Index | Notes |
+| :---- | :---- |
+
+## Directory 34
+
+1 vs. 3 mini-game
+Bob-omb Barrage
+
+| Index | Notes |
+| :---- | :---- |
+
+## Directory 35
+
+1 vs. 3 mini-game
+Look Away
+
+| Index | Notes |
+| :---- | :---- |
+
+## Directory 36
+
+1 vs. 3 mini-game
+Shock Drop or Roll
+
+| Index | Notes |
+| :---- | :---- |
+
+## Directory 37
+
+1 vs. 3 mini-game
+Lights Out
+
+| Index | Notes |
+| :---- | :---- |
+
+## Directory 38
+
+1 vs. 3 mini-game
+Filet Relay
+
+| Index | Notes |
+| :---- | :---- |
+
+
+## Directory 39
+
+1 vs. 3 mini-game
+Archer-ival
+
+| Index | Notes |
+| :---- | :---- |
+
+## Directory 40
+
+2 vs. 2 mini-game
+Toad's Bandstand
+
+| Index | Notes |
+| :---- | :---- |
+
+## Directory 41
+
+2 vs. 2 mini-game
+Bobsled Run
+
+| Index | Notes |
+| :---- | :---- |
+| 41/23 | Mario head |
+
+## Directory 42
+
+2 vs. 2 mini-game
+Handcar Havoc
+
+| Index | Notes |
+| :---- | :---- |
+
+
+## Directory 43
+
+2 vs. 2 mini-game
+Balloon Burst
+
+| Index | Notes |
+| :---- | :---- |
+
+## Directory 44
+
+2 vs. 2 mini-game
+Sky Pilots
+
+| Index | Notes |
+| :---- | :---- |
+| 44/24 | Mario |
+
+## Directory 45
+
+2 vs. 2 mini-game
+Speed Hockey
+
+| Index | Notes |
+| :---- | :---- |
+| 45/27 | Mario |
+
+## Directory 46
+
+2 vs. 2 mini-game
+Cake Factory
+
+| Index | Notes |
+| :---- | :---- |
+
+## Directory 47
+
+2 vs. 2 mini-game
+Dungeon Dash
+
+| Index | Notes |
+| :---- | :---- |
+
+
+## Directory 48
+
+2 vs. 2 mini-game
+Magnet Carta
+
+| Index | Notes |
+| :---- | :---- |
+| 48/13 | Mario Head |
+
+## Directory 49
+
+Battle mini-game
+Face Lift
+
+| Index | Notes |
+| :---- | :---- |
+
+## Directory 50
+
+4-player mini-game
+Shell Shocked
+
+| Index | Notes |
+| :---- | :---- |
+| 50/5 | Mario Tank | 
+| 50/18 | Koopa Tank | 
+
+## Directory 51
+
+Battle mini-game
+Crazy Cutters
+
+| Index | Notes |
+| :---- | :---- |
+
+## Directory 52
+
+4-player mini-game
+Toad in the Box
+
+| Index | Notes |
+| :---- | :---- |
+
+## Directory 53
+
+4-player mini-game
+Mecha-Marathon
+
+| Index | Notes |
+| :---- | :---- |
+| 53/12 | Shyguy |
+| 53/34 | Mario cranking |
+
+## Directory 54
+
+4-player mini-game
+Roll Call
+
+| Index | Notes |
+| :---- | :---- |
+
+## Directory 55
+
+4-player mini-game
+Abandon Ship
+
+| Index | Notes |
+| :---- | :---- |
+
+## Directory 56
+
+4-player mini-game
+Platform Peril
+
+| Index | Notes |
+| :---- | :---- |
+
+## Directory 57
+
+4-player mini-game
+Totem Pole Pound
+
+| Index | Notes |
+| :---- | :---- |
+
+## Directory 58
+
+4-player mini-game
+Bumper Balls
+
+| Index | Notes |
+| :---- | :---- |
+
+## Directory 59
+
+4-player mini-game
+Bombs Away
+
+| Index | Notes |
+| :---- | :---- |
+
+## Directory 60
+
+4-player mini-game
+Tipsy Tourney
+
+| Index | Notes |
+| :---- | :---- |
+
+## Directory 61
+
+4-player mini-game
+Honey Comb Havoc
+
+| Index | Notes |
+| :---- | :---- |
+
+## Directory 62
+
+4-player mini-game
+Hexagon Heat
+
+| Index | Notes |
+| :---- | :---- |
+
+4-player mini-game
+## Directory 63
+
+Skateboard Scamper
+
+| Index | Notes |
+| :---- | :---- |
+
+## Directory 64
+
+4-player mini-game
+Slot Car derby
+
+| Index | Notes |
+| :---- | :---- |
+
+## Directory 65
+
+4-player mini-game
+Shy Guy Says
+
+| Index | Notes |
+| :---- | :---- |
+| 65/0 | Mario arm and flag |
+
+## Directory 66
+
+4-player mini-game
+Sneak and Snore
+
+| Index | Notes |
+| :---- | :---- |
+| 66/0 | Mario barrel |
+| 66/6 | Mario model |
+
+## Directory 67
+
+Special mini-game
+Driver's Ed
+
+| Index | Notes |
+| :---- | :---- |
+
+## Directory 68
+
+Chance Time
+
+| Index | Notes |
+| :---- | :---- |
+
+## Directory 69
+
+4-player mini-game
+Crazy Cutters
+
+| Index | Notes |
+| :---- | :---- |
+
+## Directory 70
+
+4-player mini-game
+Dizzy Dancing
+
+| Index | Notes |
+| :---- | :---- |
+
+## Directory 71
+
+4-player mini-game
+Tile Driver
+
+| Index | Notes |
+| :---- | :---- |
+
+## Directory 72
+
+1 vs. 3 mini-game
+Quicksand Cache
+
+| Index | Notes |
+| :---- | :---- |
+
+## Directory 73
+
+Battle mini-game
+Bowser's Big Blast
+
+| Index | Notes |
+| :---- | :---- |
+
+## Directory 74
+
+2 vs. 2 mini-game
+Torpedo Targets
+
+| Index | Notes |
+| :---- | :---- |
+| 74/24 | Mario head |
+
+## Directory 75
+
+2 vs. 2 mini-game
+Destruction Duet
+
+| Index | Notes |
+| :---- | :---- |
+
+## Directory 76
+
+4-player mini-game
+Deep Sea Salvage
+
+| Index | Notes |
+| :---- | :---- |
 
 # Mario Party 3
 
