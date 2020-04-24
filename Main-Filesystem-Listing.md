@@ -842,158 +842,249 @@ Leftover/unused assets 2
 
 Contains model/animation data for Mario
 
+## Directory 2
+
+Contains model/(MTNX) data for Mario
+
 | Index | Notes |
 | :---- | :---- |
-| 0 | Idle animation |
-| 1 | Walk animation |
-| 2 | Run animation |
-| 3 | Punch animation |
-| 4 | Jump animation |
-| 5 | Kick animation |
-| 6 | Ground-pound animation |
-| 7 | Climb animation |
-| 8 | Dizzy animation |
-| 9 | Swim animation |
-| 10 | Head shake animation ??? |
-| 11 | Drowning animation |
-| 12 | Drowned animation |
-| 13 | Floating backflip animation |
-| 14 | Idle swim animation |
-| 15 | ??? animation |
-| 16 | Ground-pound get up animation |
-| 17 | Get up from ground animation |
-| 18 | Fall forward animation |
-| 19 | Hold object animation |
-| 20 | Tired animation |
-| 21 | Put down object animation |
-| 22 | On ground dizzy animation |
-| 23 | Hit dice block animation |
-| 24 | Land from dice block animation ??? |
-| 25 | Hammer idle animation |
-| 26 | Hammer down swing animation |
-| 27 | Hammer side swing animation |
-| 28 | In air holding bottom animation |
-| 29 | Skating idle animation |
-| 30 | Skating forward animation |
-| 31 | Skating up ramp animation |
-| 32 | Tight-rope walk animation |
-| 33 | Tight-rope losing balance animation |
-| 34 | Sneak animation ??? |
-| 35 | Drill animation |
-| 36 | Falling animation ??? |
-| 37 | Falling animation 2 ??? |
-| 38 | Crane Game idle animation |
-| 39 | Crane Game grab animation |
-| 40 | Crane Game drop animation |
-| 41 | Dungeon Dash right step animation |
-| 42 | Dungeon Dash left step animation |
-| 43 | Over head swing animation ??? |
-| 44 | Run right animation ??? |
-| 45 | Run left animation ??? |
-| 46 | Fast jump animation ??? |
-| 47 | Hit (front) animation |
-| 48 | Hit (back) animation |
-| 49 | fast kick animation ??? |
-| 50 | Shake head, get back up animation |
-| 51 | Get back up, shake head animation |
-| 52 | Bowl animation |
-| 53 | Stabilize animation ??? |
-| 54 | Hold something and walk animation ??? |
-| 55 | Fist pump animation ??? |
-| 56 | Pulling animation |
-| 57 | Tight-rope idle animation |
-| 58 | Bobsled enter animation |
-| 59 | Bobsled idle animation |
-| 60 | Bobsled run animation |
-| 61 | Pull rope animation |
-| 62 | Pulled rope animation |
-| 63 | Looking around animation |
-| 64 | Look behind animation |
-| 65 | Look up animation |
-| 66 | Losing rope animation |
-| 67 | Sitting animation |
-| 68 | Strafe right animation |
-| 69 | Walk with bow down animation |
-| 69 | Load bow animation |
-| 70 | Shoot bow animation |
-| 71 | Look right animation |
-| 72 | Look left animation |
-| 73 | Grab cake animation |
-| 74 | Place cake animation |
-| 75 | Balloon float animation |
-| 76 | Balloon B flag animation |
-| 77 | Balloon A flag animation |
-| 78 | Victory animation 1 |
-| 79 | Victory animation 2 |
-| 80 | Victory animation 3 |
-| 81 | Victory animation 4 |
-| 82 | Victory animation 5 |
-| 83 | Victory animation 6 |
-| 84 | Get Star animation |
-| 85 | Lose animation 1 |
-| 86 | Lose animation 2 |
-| 87 | Lose animation 3 |
-| 88 | Lose animation 4 |
-| 89 | Lose animation 5 |
-| 90 | Thinking animation |
-| 91 | Tight-rope animation |
-| 92 | Tight-rope walk back animation |
-| 93 | Losing balance animation ??? |
-| 94 | Hold wall animation ??? |
-| 95 | Pull wall animation ??? |
-| 96 | Walk with bow up animation |
-| 97 | Hold bomb forward animation |
-| 98 | Hold bomb right animation |
-| 99 | Hold bomb left animation |
-| 100 | Throw bomb forward animation |
-| 101 | Throw bomb right animation |
-| 102 | Throw bomb left animation |
-| 103 | Failed catch forward animation |
-| 104 | Failed catch right animation |
-| 105 | Failed catch left animation |
-| 106 | Hold bomb head shake animation ??? |
-| 107 | Failed cake grab animation |
-| 108 | Floating fist pump animation ??? |
-| 109 | Falling animation ??? |
-| 110 | Idle quick draw animation |
-| 111 | Quick draw animation |
-| 112 | Quick draw slow-mo animation |
-| 113 | Hammer Slammer ready animation |
-| 114 | Hammer Slammer charge animation |
-| 115 | Hammer Slammer hit animation |
-| 116 | Move to the music idle animation |
-| 117 | Move to the music miss animation |
-| 118 | Move to the music up animation |
-| 119 | Move to the music down animation |
-| 120 | Move to the music right animation |
-| 121 | Move to the music left animation |
-| 122 | Move to the music A animation |
-| 123 | Move to the music B animation |
-| 124 | Move to the music Z animation |
-| 125 | Fall animation ??? |
-| 126 | Looking left animation ??? |
-| 127 | Give me a brake lever animation |
-| 128 | Pull lever animation ??? |
-| 129 | Mecha-Marathon crank animation |
-| 130 | Sneak 'n' Snore idle animation |
-| 131 | Sneak 'n' Snore walk animation |
-| 132 | Sneak 'n' Snore hide animation |
-| 133 | Sneak 'n' Snore caught animation |
-| 134 | Sitting animation 1 ??? |
-| 135 | Sitting animation 2 ??? |
-| 136 | Sitting animation 3 ??? |
-| 137 | Sitting animation 4 ??? |
-| 138 | Sitting animation 5 ??? |
-| 139 | Climb up animation ??? |
-| 140 | Climb fail animation ??? |
-| 141 | Idle animation |
-| 142 | Throwing animation ??? |
-| 143 | Throwing animation 2 ??? |
-| 144 | Throwing animation 3 ??? |
-| 145 | ??? |
-| 146 | Crane Game victory animation |
-| 147 | Crane Game pull animation (unused ???)|
-
+| 0 | Idle (MTNX) |
+| 1 | Walk (MTNX) |
+| 2 | Run (MTNX) |
+| 3 | Punch (MTNX) |
+| 4 | Jump (MTNX) |
+| 5 | Kick (MTNX) |
+| 6 | Ground-pound (MTNX) |
+| 7 | Climb (MTNX) |
+| 8 | Dizzy (MTNX) |
+| 9 | Swim (MTNX) |
+| 10 | Head shake (MTNX) |
+| 11 | Drowning (MTNX) |
+| 12 | Drowned (MTNX) |
+| 13 | Floating backflip (MTNX) |
+| 14 | Idle swim (MTNX) |
+| 15 | Slide (MTNX) |
+| 16 | Ground-pound get up (MTNX) |
+| 17 | Get up from ground (MTNX) |
+| 18 | Fall forward (MTNX) |
+| 19 | Hold object (MTNX) |
+| 20 | Tired (MTNX) |
+| 21 | Put down object (MTNX) |
+| 22 | On ground dizzy (MTNX) |
+| 23 | Hit dice block (MTNX) |
+| 24 | Land from dice block (MTNX) |
+| 25 | Hammer idle (MTNX) |
+| 26 | Hammer down swing (MTNX) |
+| 27 | Hammer side swing (MTNX) |
+| 28 | In air holding bottom (MTNX) |
+| 29 | Skating idle (MTNX) |
+| 30 | Skating forward (MTNX) |
+| 31 | Skating up ramp (MTNX) |
+| 32 | Tight-rope walk (MTNX) |
+| 33 | Tight-rope losing balance (MTNX) |
+| 34 | Sneak (MTNX) |
+| 35 | Drill (MTNX) |
+| 36 | Falling (MTNX) |
+| 37 | Falling (MTNX) 2 |
+| 38 | Crane Game idle (MTNX) |
+| 39 | Crane Game grab (MTNX) |
+| 40 | Crane Game drop (MTNX) |
+| 41 | Dungeon Dash right step (MTNX) |
+| 42 | Dungeon Dash left step (MTNX) |
+| 43 | Over head swing (MTNX) |
+| 44 | Run right (MTNX) |
+| 45 | Run left (MTNX) |
+| 46 | Fast jump (MTNX) |
+| 47 | Hit (front) (MTNX) |
+| 48 | Hit (back) (MTNX) |
+| 49 | fast kick (MTNX) |
+| 50 | Shake head, get back up (MTNX) |
+| 51 | Get back up, shake head (MTNX) |
+| 52 | Bowl (MTNX) |
+| 53 | Stabilize (MTNX) |
+| 54 | Hold something and walk (MTNX) |
+| 55 | Fist pump (MTNX) |
+| 56 | Pulling (MTNX) |
+| 57 | Tight-rope idle (MTNX) |
+| 58 | Tobaggon enter (MTNX) |
+| 59 | Tobaggon idle (MTNX) |
+| 60 | Tobaggon run (MTNX) |
+| 61 | Pull rope (MTNX) |
+| 62 | Pulled rope (MTNX) |
+| 63 | Looking around (MTNX) |
+| 64 | Look behind (MTNX) |
+| 65 | Look up (MTNX) |
+| 66 | Losing rope (MTNX) |
+| 67 | Sitting (MTNX) |
+| 68 | Strafe right (MTNX) |
+| 69 | Walk with bow down (MTNX) |
+| 69 | Load bow (MTNX) |
+| 70 | Shoot bow (MTNX) |
+| 71 | Look right (MTNX) |
+| 72 | Look left (MTNX) |
+| 73 | Grab cake (MTNX) |
+| 74 | Place cake (MTNX) |
+| 75 | Balloon float (MTNX) |
+| 76 | Balloon B flag (MTNX) |
+| 77 | Balloon A flag (MTNX) |
+| 78 | Victory (MTNX) 1 |
+| 79 | Victory (MTNX) 2 |
+| 80 | Victory (MTNX) 3 |
+| 81 | Victory (MTNX) 4 |
+| 82 | Victory (MTNX) 5 |
+| 83 | Victory (MTNX) 6 |
+| 84 | Get Star (MTNX) |
+| 85 | Lose (MTNX) 1 |
+| 86 | Lose (MTNX) 2 |
+| 87 | Lose (MTNX) 3 |
+| 88 | Lose (MTNX) 4 |
+| 89 | Lose (MTNX) 5 |
+| 90 | Thinking (MTNX) |
+| 91 | Tight-rope (MTNX) |
+| 92 | Tight-rope walk back (MTNX) |
+| 93 | Losing balance (MTNX) |
+| 94 | Hold wall (MTNX) |
+| 95 | Pull wall (MTNX) |
+| 96 | Walk with bow up (MTNX) |
+| 97 | Hold bomb forward (MTNX) |
+| 98 | Hold bomb right (MTNX) |
+| 99 | Hold bomb left (MTNX) |
+| 100 | Throw bomb forward (MTNX) |
+| 101 | Throw bomb right (MTNX) |
+| 102 | Throw bomb left (MTNX) |
+| 103 | Failed catch forward (MTNX) |
+| 104 | Failed catch right (MTNX) |
+| 105 | Failed catch left (MTNX) |
+| 106 | Hold bomb head shake (MTNX) |
+| 107 | Failed cake grab (MTNX) |
+| 108 | Floating fist pump (MTNX) |
+| 109 | Falling (MTNX) |
+| 110 | Idle quick draw (MTNX) |
+| 111 | Quick draw (MTNX) |
+| 112 | Quick draw slow-mo (MTNX) |
+| 113 | Hammer Slammer ready (MTNX) |
+| 114 | Hammer Slammer charge (MTNX) |
+| 115 | Hammer Slammer hit (MTNX) |
+| 116 | Move to the music idle (MTNX) |
+| 117 | Move to the music miss (MTNX) |
+| 118 | Move to the music up (MTNX) |
+| 119 | Move to the music down (MTNX) |
+| 120 | Move to the music right (MTNX) |
+| 121 | Move to the music left (MTNX) |
+| 122 | Move to the music A (MTNX) |
+| 123 | Move to the music B (MTNX) |
+| 124 | Move to the music Z (MTNX) |
+| 125 | Fall (MTNX) |
+| 126 | Looking left (MTNX) |
+| 127 | Give me a brake lever (MTNX) |
+| 128 | Pull lever (MTNX) |
+| 129 | Mecha-Marathon crank (MTNX) |
+| 130 | Sneak 'n' Snore idle (MTNX) |
+| 131 | Sneak 'n' Snore walk (MTNX) |
+| 132 | Sneak 'n' Snore hide (MTNX) |
+| 133 | Sneak 'n' Snore caught (MTNX) |
+| 134 | Sitting (MTNX) 1 |
+| 135 | Sitting (MTNX) 2 |
+| 136 | Sitting (MTNX) 3 |
+| 137 | Sitting (MTNX) 4 |
+| 138 | Sitting (MTNX) 5 |
+| 139 | Climb up (MTNX) |
+| 140 | Climb fail (MTNX) |
+| 141 | Idle (MTNX) |
+| 142 | Throwing (MTNX) |
+| 143 | Throwing 2 (MTNX) |
+| 144 | Throwing 3 (MTNX) |
+| 145 | Victory? (MTNX) |
+| 146 | Crane Game victory (MTNX) |
+| 147 | Crane Game pull (MTNX) |
+| 148 | Hot Bob-omb hold (MTNX) |
+| 149 | Hot Bob-omb fumble (MTNX) |
+| 150 | Hot Bob-omb hit (MTNX) |
+| 151 | Hot Bob-omb watching bomb (MTNX) |
+| 152 | Slow jump (MTNX) |
+| 153 | Lift bomb (MTNX) |
+| 154 | Ready bomb throw (MTNX) |
+| 155 | Lean forward (MTNX) |
+| 156 | Victory (MTNX) 7 |
+| 157 | Fist up (MTNX) |
+| 158 | Quick draw (MTNX) |
+| 159 | Slow draw (MTNX) |
+| 160 | Shoot (MTNX) |
+| 161 | Fast Shoot (MTNX) |
+| 162 | Counting (MTNX) |
+| 163 | Sit knock (MTNX) |
+| 164 | Burnt bum (MTNX) |
+| 165 | Honey Comb Havoc jump (MTNX) |
+| 166 | Arms out (MTNX) |
+| 167 | Arms out 2 (MTNX) |
+| 168 | Arms out 3 (MTNX) |
+| 169 | Toad's Band Stand flute idle (MTNX) |
+| 170 | Toad's Band Stand flute use (MTNX) |
+| 171 | Toad's Band Stand flute fail (MTNX) |
+| 172 | Toad's Band Stand flute wait (MTNX) |
+| 173 | Toad's Band Stand lift drum stick (MTNX) |
+| 174 | Toad's Band Stand lift drum stick idle (MTNX) |
+| 175 | Ready bat (MTNX) |
+| 176 | Swing bat  (MTNX) |
+| 177 | Ready bat 2 (MTNX) |
+| 178 | pick up (MTNX) |
+| 179 | pick up 2 (MTNX) |
+| 180 | hold and walk  (MTNX) |
+| 181 | drop item and sit  (MTNX) |
+| 182 | kneel and look around (MTNX) |
+| 183 | look up and get up (MTNX) |
+| 184 | hold mouth and walk  (MTNX) |
+| 185 | nodding yes (MTNX) |
+| 186 | crouch (MTNX) |
+| 187 | ready throw (MTNX) |
+| 188 | idle arms out (MTNX) |
+| 189 | one arm out (MTNX) |
+| 190 | arm up in air (MTNX) |
+| 191 | dizzy walk (MTNX) |
+| 192 | pull up (MTNX) |
+| 193 | pull middle (MTNX) |
+| 194 | pull low (MTNX) |
+| 195 | pull lower (MTNX) |
+| 196 | pull lowest (MTNX) |
+| 197 | fail 1 (MTNX) |
+| 198 | surf (MTNX) |
+| 199 | another victory pose (MTNX)|
+| 200 | fail 2 (MTNX) |
+| 201 | hand stand info back flip victory pose (MTNX) |
+| 202 | yet another victory pose  (MTNX) |
+| 203 | jump (MTNX)  |
+| 204 | pelvic thrust (MTNX)  |
+| 205 | fail 3 (MTNX) |
+| 206 | fail 4 (MTNX) |
+| 207 | fail 5 (MTNX) |
+| 208 | fail 6 (MTNX) |
+| 209 | High poly Mario (FORM) |
+| 210 | Med poly Mario (FORM) |
+| 211 | Low poly Mario (FORM) |
+| 212 | Low poly Western Land (FORM) |
+| 213 | High poly Western Land (FORM) |
+| 214 | Low poly Pirate Land (FORM) |
+| 215 | High poly Pirate Land (FORM) |
+| 216 | Low poly Horror Land (FORM) |
+| 217 | High poly Horror Land (FORM) |
+| 218 | Low poly Space Land (FORM) |
+| 219 | High poly Space land (FORM) |
+| 220 | Low poly Mystery land (FORM) |
+| 221 | High poly Mystery land (FORM) |
+| 222 | Eyes closed (Facial) |
+| 223 | blink (Facial) |
+| 224 | happy (Facial) |
+| 225 | sad (Facial) |
+| 226 | mad (Facial) |
+| 227 | stressed (Facial) |
+| 228 | hit (Facial) |
+| 229 | Confused (Facial) |
+| 230 | Dead (Facial) |
+| 231 | Sigh (Facial) |
+| 232 | Shock (Facial) |
+| 233 | Determined (Facial) |
+| 234 | Determined 2 (Facial) |
+| 235 | Happy blink (Facial) |
 ## Directory 9
 Assets for anything game setup related. Ranging from the Information Center, warp tube setup screens, mini game land, etc.
 
