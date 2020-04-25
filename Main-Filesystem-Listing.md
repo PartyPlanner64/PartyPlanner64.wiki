@@ -1334,9 +1334,6 @@ This directory appears to have maintained its "general asset dump" role.
 | 61 | Orange space 32x32 |
 | 62 | Purple space 32x32 |
 | 63 | Pink arrow space 32x32 |
-| 61 | Orange space |
-| 62 | Purple space |
-| 63 | Pink arrow space |
 | 64 | Western Land board definition |
 | 65 | Pirate Land board definition |
 | 66 | Horror Land board definition |
