@@ -1314,12 +1314,30 @@ Assets for anything game setup related. Ranging from the Information Center, war
 
 ## Directory 10
 
+## Directory 10
+
 This directory appears to have maintained its "general asset dump" role.
 
 | Index | Notes |
 | :---- | :---- |
 | 4 | Normal dice block faces |
 | 28 | Bowser Event logo |
+| 51 | Blue space 32x32 |
+| 52 | Red space 32x32 |
+| 53 | Battle space 32x32 |
+| 54 | Happening space 32x32 |
+| 55 | Item game space 32x32 |
+| 56 | Star space 32x32 |
+| 57 | Black star space 32x32 |
+| 58 | Bank space 32x32 |
+| 59 | Bowser space 32x32 |
+| 60 | Chance time space 32x32 |
+| 61 | Orange space 32x32 |
+| 62 | Purple space 32x32 |
+| 63 | Pink arrow space 32x32 |
+| 61 | Orange space |
+| 62 | Purple space |
+| 63 | Pink arrow space |
 | 64 | Western Land board definition |
 | 65 | Pirate Land board definition |
 | 66 | Horror Land board definition |
@@ -1337,6 +1355,70 @@ This directory appears to have maintained its "general asset dump" role.
 | 78 | Mini-Game minecart board definition |
 | 79 | Mini-Game minecart board definition |
 | 80 | Rules Land board definition |
+| 81 | Blue space 8x8 |
+| 82 | Red space 8x8 |
+| 83 | Battle space 8x8 |
+| 84 | Happening space 8x8 |
+| 85 | Chance time space 8x8 |
+| 86 | Star space 8x8 |
+| 87 | Black star space 8x8 |
+| 88 | Bowser space 8x8 |
+| 89 | Bank space 8x8 |
+| 90 | Item game space 8x8 |
+| 91 | Pink arrow space 8x8 |
+| 92 | Dark space 32x32 |
+| 93 | Yellow space 32x32 |
+| 94 | Toad space 32x32 |
+| 95 | Blue blurred space 32x32 |
+| 96 | Red/pink blurred 32x32 |
+| 97 | Mario head (FORM) |
+| 98 | Luigi head (FORM) |
+| 99 | Peach head (FORM) |
+| 100 | Yoshi head (FORM) |
+| 101 | Wario head (FORM) |
+| 102 | DK head (FORM) |
+| 103 | Bowser (FORM) |
+| 104 | Bowser jump (MTNX) |
+| 105 | ??? (MTNX) |
+| 106 | Bowser punch (MTNX) |
+| 107 | Bowser roar (MTNX) |
+| 108 | Bowser shoot (MTNX) |
+| 109 | Bowser walk (MTNX) |
+| 110 | Bowser dead (MTNX) |
+| 111 | Low poly Bowser (FORM) |
+| 112 | Bowser fall (MTNX) |
+| 113 | Green Koopa w/flag (FORM) |
+| 114 | Koopa walk (MTNX) |
+| 115 | Koopa run (MTNX) |
+| 116 | Low poly Green Koopa w/flag (FORM) |
+| 117 | Green Koopa's flag (FORM) |
+| 118 | Flag ??? (MTNX) |
+| 119 | Flag 2 ??? (MTNX) |
+| 120 | Very low poly Mario (FORM) |
+| 121 | Very low poly Luigi (FORM) |
+| 122 | Very low poly Peach (FORM) |
+| 123 | Very low poly Yoshi (FORM) |
+| 124 | Very low poly Wario (FORM) |
+| 125 | Very low poly DK (FORM) |
+| 126 | Super low poly Mario (FORM) |
+| 127 | Super low poly Luigi (FORM) |
+| 128 | Super low poly Peach (FORM) |
+| 129 | Super low poly Yoshi (FORM) |
+| 130 | Super low poly DK (FORM) |
+| 131 | Super low poly Wario (FORM) |
+| 132 | Low poly Boo (FORM) |
+| 133 | Boo (FORM) |
+| 134-145 | Unknown MTNX |
+| 146 |Low poly Baby Bowser |
+| 147 | Baby Bowser walk (MTNX) |
+| 149-153 | Eternal Star pieces (unused) |
+| 154 | Mini-Game Island raft (FORM, MP1 leftover) |
+| 155 | Koopa Troopa (FORM) |
+| 156 | Rock ? (FORM) |
+| 157 | Rope (FORM) |
+| 158 | Fire guy |
+| 159 | Fire graphic ? |
+
 | 167 | Mini-Game Stadium logo |
 | 168 | Peach's Birthday Cake graphic (unused)
 | 169 | Boo |
@@ -1374,6 +1456,7 @@ This directory appears to have maintained its "general asset dump" role.
 | 312 | DK START |
 | 313 | BOWSER START |
 | 364 | Board player info overlay - Luigi |
+| 368 | Board player info overlay - DK 
 | 406 | Western Land logo |
 | 410 | Western Land Bowser "Wanted" sign |
 | 411 | Image that covers the base of the Western Land Bowser intro sign |
@@ -1385,6 +1468,14 @@ This directory appears to have maintained its "general asset dump" role.
 | 544 | BOWSER PARADE logo |
 | 547 | Bowser Land logo |
 | 581 | Horror Land logo |
+| 606 | Mario pointing hand |
+| 612 | Flat Western Land Mario |
+| 618 | Flat Pirate Land Mario |
+| 624 | Flat Horror Land Mario |
+| 630 | Flat Space Land Mario |
+| 636 | Flat Mystery Land Mario |
+| 642 | Flat Bowser Land Mario |
+
 
 ## Directory 11
 
