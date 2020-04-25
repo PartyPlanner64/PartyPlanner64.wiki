@@ -840,10 +840,6 @@ Leftover/unused assets 2
 
 ## Directory 2
 
-Contains model/animation data for Mario
-
-## Directory 2
-
 Contains model/(MTNX) data for Mario
 
 | Index | Notes |
