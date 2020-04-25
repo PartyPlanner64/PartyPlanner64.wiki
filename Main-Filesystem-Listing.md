@@ -1312,7 +1312,6 @@ Assets for anything game setup related. Ranging from the Information Center, war
 | 255 | Black arrow ??? |
 | 256 | Black box ??? |
 
-## Directory 10
 
 ## Directory 10
 
@@ -1418,7 +1417,6 @@ This directory appears to have maintained its "general asset dump" role.
 | 157 | Rope (FORM) |
 | 158 | Fire guy |
 | 159 | Fire graphic ? |
-
 | 167 | Mini-Game Stadium logo |
 | 168 | Peach's Birthday Cake graphic (unused)
 | 169 | Boo |
@@ -1459,7 +1457,7 @@ This directory appears to have maintained its "general asset dump" role.
 | 368 | Board player info overlay - DK 
 | 406 | Western Land logo |
 | 410 | Western Land Bowser "Wanted" sign |
-| 411 | Image that covers the base of the Western Land Bowser intro sign |
+| 411 | Image that covers the base of the Western Land Bowser intro sign 
 | 412 | Straw ball from Western Land, possibly unused? |
 | 413 | Pirate Land logo |
 | 442 | Bowser Sphinx intro poster |
