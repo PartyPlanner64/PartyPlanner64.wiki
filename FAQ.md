@@ -22,8 +22,8 @@ Perhaps, but it may not necessarily make sense to include certain features in th
 
 ### How do I make custom happening space events?
 
-While PartyPlanner64 is designed to be easy to use for non-programmers, writing your own custom events requires MIPS assembly knowledge. You can find many resources online about MIPS assembly, even college course materials. You don't need to be an expert MIPS programmer, but you do need to know the basics (register manipulation, conventions surrounding stack and function calls, etc.)
+While PartyPlanner64 is designed to be easy to use for non-programmers, writing your own custom events requires C language or MIPS assembly programming knowledge. You can find many resources online about C programming and MIPS assembly, even college course materials. You don't need to be an expert programmer, but you do need to know the basics.
 
-Once you think you know MIPS, check out the [custom events](https://github.com/PartyPlanner64/PartyPlanner64/wiki/Custom-Events) page for details on what PartyPlanner64 provides for you to create custom events. In a nutshell, a custom event is a function written in MIPS that executes during gameplay.
+Once you think you know one of the supported programming languages, check out the [custom events](https://github.com/PartyPlanner64/PartyPlanner64/wiki/Custom-Events) page for details on what PartyPlanner64 provides for you to create custom events. In a nutshell, a custom event is a function that executes during gameplay.
 
 There is [a repository](https://github.com/PartyPlanner64/events) where I keep several examples of custom events, which you can draw inspiration from.
