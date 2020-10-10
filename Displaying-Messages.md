@@ -8,6 +8,56 @@ The game has a notion of receiving a "window handle" which you can populate with
 
 See the [events repository](https://github.com/PartyPlanner64/events) example of showing a message.
 
+## Mario Party 2
+
+A `character_index` parameter in message APIs lets you to specify a character's image to appear inside the message box, indicating the character that is speaking. There are several possible values:
+
+| Index | Character |
+|:----- |:--------- |
+| `0xFFFF` (-1) | None |
+| `0x0` | None |
+| `0x1` | Koopa (Red) |
+| `0x2` | Koopa (Green) |
+| `0x3` | Toad |
+| `0x4` | Bowser |
+| `0x5` | Koopa Kid / Baby Bowser |
+| `0x6` | Goomba |
+| `0x7` | Boo |
+| `0x8` | Steamer (The locomotive with a mustache) |
+| `0x9` | Skeleton Key (Black background) |
+| `0xA` | Picker (Black background. Unused item, is a floating arrow with eyes, would let you pick the minigame of your choice if it was kept) |
+| `0xB` | Mushroom |
+| `0xC` | Golden Mushroom |
+| `0xD` | Plunder Chest |
+| `0xE` | Bowser Bomb |
+| `0xF` | Dueling Glove |
+| `0x10` | Warp Block |
+| `0x11` | Boo Bell |
+| `0x12` | Bowser Suit |
+| `0x13` | Magic Lamp |
+| `0x14` | Skeleton Key (Transparent background) |
+| `0x15` | Picker (Transparent background) |
+| `0x16` | Wiggler (The one that hosts an hootenanny in Western Land) |
+| `0x17` | Sushi (The pesky shark on blue spaces in Pirate Land) |
+| `0x18` | Thwomp (The one that blocks your path in Pirate Land) |
+| `0x19` | Snufit (The commander of the Snifit Patrol in Space Land) |
+| `0x1A` | Bowser (Western Land outfit) |
+| `0x1B` | Bowser (Pirate Land outfit) |
+| `0x1C` | Shy Guy (The one running the Curse House in Mystery Land) |
+| `0x1D` | Bob-omb Buddy (The alien in Mystery Land) |
+| `0x1E` | Bowser (Space Land outfit) |
+| `0x1F` | Baby Bowser Banker (The Koopa Kid running the bank in Bowser Land) |
+| `0x20` | Baby Bowser Shopkeeper (The Koopa Kid running the shop in Bowser Land) |
+| `0x21` | Metallic Blooper (The ride in Bowser Land) |
+| `0x22` | Kamek (The seller of the Darkness Lamp in Horror Land) |
+| `0x23` | Bowser (Mystery Land outfit) |
+| `0x24` | Bowser (Horror Land outfit) |
+| `0x25` | Bowser (Bowser Land outfit) |
+| `0x26` | Big Mr. I (Warps you to another space in Horror Land) |
+| `0x27` | Whomp (The one that blocks your path in Horror Land) |
+| `0x28` | Big Boo (That giant Boo that steals from everyone in Horror Land) |
+| `0x29` | Battle T. (A Toad that hosts the Mini-Game Stadium) |
+
 ## Mario Party 3
 
 A message box is shown by calling `0x800EC8EC` (MP3 USA) with the following signature:
