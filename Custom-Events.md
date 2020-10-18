@@ -4,7 +4,7 @@ Originally, events were only able to be written in MIPS assembly. More recently,
 
 > Custom event support is currently an "advanced" feature, hidden behind a switch in the Settings page.
 
-> Example events are hosted in [the `events` repository](https://github.com/PartyPlanner64/events).
+> Example events are hosted in [the `events` repository](https://github.com/PartyPlanner64/events). Mario Party Legacy also hosts a [page where users upload custom events](https://www.mariopartylegacy.com/forum/index.php?action=downloads;cat=4).
 
 ## Creating custom events
 
