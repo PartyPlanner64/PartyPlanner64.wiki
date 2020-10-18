@@ -18,7 +18,22 @@ The board format is essentially a JSON object with a specific structure and prop
 
 `difficulty`: Difficulty of the board (`Number`)
 
+`audioType`: What type of background music is used by this board.
+
+| Value | Description |
+| :------------- | :------------- |
+| `0` | In-game music is used. Implies `audioIndex` must be set. |
+| `1` | Custom MIDI music is used. Implies `audioData` must be set. |
+
 `audioIndex`: Index of the audio track to play during board play (`Number`)
+
+`audioData`: An object containing several properties describing the background music audio (`Object`)
+
+| Property | Description |
+| :------- | :------------- |
+| `name` | Original file name of the audio file that was uploaded. This is mostly for informational purposes. |
+| `data` | A Data URI containing a midi file. |
+| `soundbankIndex` | Soundbank index to use with the midi file. |
 
 `bg`: Details about the main background (`Object`). The `bg` object has the following properties:
 
