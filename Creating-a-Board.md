@@ -104,7 +104,13 @@ In Mario Party 1, the original descriptions all start with _"Use your Star Power
 
 ### Background music
 
-This music is played while on the board itself and through conversations. Currently, you can only choose from the existing soundtrack of the game.
+This music is played while on the board itself and through conversations.
+
+You can choose from one of two music sources:
+1. In-Game Music Track: any of the songs present in the game.
+2. Custom Audio: you can upload a midi file, and indicate which game soundbank should be used when playing it.
+
+It is recommended that new users stick with in-game music tracks. If you want custom music, you will need to create or edit a midi to work with one of the games soundbanks, or find one that another user has already made compatible with the games.
 
 ### Difficulty
 
