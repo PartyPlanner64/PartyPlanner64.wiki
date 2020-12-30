@@ -162,3 +162,21 @@ Parameters are specified in the event file with `PARAM` headers.
     ; PARAM: Number|coins
 
 You can think of parameters as `definelabel` directives for MIPS events, or `#define` preprocessor aliases in C events.
+
+## Debugging Custom Events
+
+Unless you are very lucky, you will probably run into issues at some point when writing custom event code. Here are some general recommendations for debugging your event code.
+
+To get a debugger:
+1. Use Project64 (version >= 2.4 with the newer debugger).
+    * https://www.pj64-emu.com/nightly-builds
+2. Enable the debugger in the settings if it is not enabled.
+3. Open the Debugger -> Breakpoint window for a CPU debugger. Debugger -> Memory -> View will give you a RAM viewer.
+
+To find and debug your event:
+1. Enable the Advanced and Debug UI in PartyPlanner64 from the Settings page. In particular, this will change your board display so that each space has a number on top of it (in decimal and hex). These numbers are the space index for each space. Take note of the space index for the space that has the event you want to debug.
+2. Load up your board and open the Project64 memory viewer.
+3. Go to `807B0000` in the memory viewer. This is a location in Expansion Pak memory where PartyPlanner64 places all the custom event code for a board.
+4. Near the start of `807B0000` there will be a table that maps from each space index to _a list of_ events for that space. You'll see 8 byte entries in this table like `00SS 0000 80XXXXXX` where `SS` is a space index and `80XXXXXX` is a pointer to the list of events. Find your space index and navigate the memory viewer to the pointer associated with that space. (It should bring you a little bit further beyond `807B0000`.)
+5. Now you're looking at the list of events for your space. This may just be one list entry if there's only one event. The listings are of the form `000X 000X 80XXXXXX`. These pointers are going to be the actual event functions.
+6. Take the pointer to the function and put it in the Project64 CPU debugger address field, and you'll be able to set breakpoints and debug the MIPS assembly when the event executes.
