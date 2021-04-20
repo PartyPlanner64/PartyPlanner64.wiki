@@ -93,8 +93,8 @@ Mostly the same (details need to be added).
 | `0x09` | Begin seizure colors     | |
 | `0x0A` | `\n`     | |
 | `0x0B` | Feed old text away     | |
-| `0x0C` | Indicates location the "selection pointer" can move to | |
-| `0x0D` |      | |
+| `0x0C` | Choice Start (for pointer selection) | |
+| `0x0D` | Choice End (for pointer selection) | |
 | `0x0E` | `\t`     | |
 | `0x0F` | Start black outline on text    | |
 | `0x10` | `" "` (space)   | |
