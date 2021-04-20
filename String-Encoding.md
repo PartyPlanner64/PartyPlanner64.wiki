@@ -96,14 +96,14 @@ Mostly the same (details need to be added).
 | `0x0C` | Indicates location the "selection pointer" can move to | |
 | `0x0D` |      | |
 | `0x0E` | `\t`     | |
-| `0x0F` | _nothing_    | |
+| `0x0F` | Start black outline on text    | |
 | `0x10` | `" "` (space)   | |
 | `0x11` | Replaced with argument 1 in string format | |
 | `0x12` | Replaced with argument 2 in string format | |
 | `0x13` | Replaced with argument 3 in string format | |
 | `0x14` | Replaced with argument 4 in string format | |
 | `0x15` | Replaced with argument 5 in string format | |
-| `0x16` | Replaced with argument 6 in string format | |
+| `0x16` | End black outline on text | |
 | `0x17 - 0x20` | _unknown / nothing_ | |
 | `0x21` | A button icon | |
 | `0x22` | B button icon | |
