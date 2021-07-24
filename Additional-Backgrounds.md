@@ -44,4 +44,6 @@ The `DEFAULT_BG` value is a special constant provided inside this function, repr
 
 To pick one of the additional backgrounds, you can use special `ADDITIONAL_BG_#` constants provided by the editor. For example, if you have two additional backgrounds, symbols `ADDITIONAL_BG_1` and `ADDITIONAL_BG_2` will be available.
 
+The `DEFAULT_BG` and `ADDITIONAL_BG_X` symbols are available across any custom events you write as well. You might use these to dynamically change the board background for example.
+
 See the events repository for [some additional background code examples](https://github.com/PartyPlanner64/events/tree/master/Additional%20Background%20Examples).
