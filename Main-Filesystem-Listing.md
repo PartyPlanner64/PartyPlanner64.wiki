@@ -2046,6 +2046,11 @@ This contains Waluigi's model/animation data.
 
 This contains Daisy's model/animation data. Notably, Daisy likely shares data with Peach, because this directory is pretty sparse.
 
+## Directory 10
+This contains model/animation data for the other characters
+
+
+
 ## Directory 16
 
 Contains the start menu graphics.
