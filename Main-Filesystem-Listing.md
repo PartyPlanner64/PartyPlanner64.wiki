@@ -2066,6 +2066,8 @@ This directory now contains the board definitions (among other things not discov
 
 | Index | Notes |
 | :---- | :---- |
+| 237 | Kid Koopa head shot(18x18, black backing)|
+| 286 | 12 floating head shots of extra characters (40x40 each, black backing)|
 | 570 | Chilly Waters board definition |
 | 571 | Deep Bloober Sea board definition |
 | 572 | Spiny Desert board definition |
