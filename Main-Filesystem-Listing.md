@@ -2087,6 +2087,10 @@ This directory now contains the board definitions (among other things not discov
 
 Contains graphics related to the board selection process (board select images, number of players graphics, etc.).
 
+| Index | Notes |
+| :---- | :---- |
+| 65 | Kid Koopa head shot (40x40, white bordered with black backing)|
+
 ## Directory 22
 
 These are assets from the credits.
