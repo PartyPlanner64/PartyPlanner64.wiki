@@ -2014,6 +2014,16 @@ Deep Sea Salvage
 
 # Mario Party 3
 
+Directory 0
+
+Unknown. Lots of GUI assets.
+
+| Index | Notes |
+| :---- | :---- |
+| 66 | Kid Koopa head shot (white bordered) |
+| 265 | Kid Koopa sack image | 
+
+
 ## Directory 2
 
 This contains Mario's model/animation data.
@@ -2052,9 +2062,9 @@ This contains model/animation data for the other characters.
 
 | Index | Notes |
 | :---- | :---- |
-| 238 | Kid Koopa Model |
-| 257 | Kid Koopa Model |
-| 265 | Kid Koopa Model |
+| 238 | Kid Koopa model |
+| 257 | Kid Koopa model |
+| 265 | Kid Koopa model |
 
 ## Directory 16
 
@@ -2094,3 +2104,20 @@ Contains graphics related to the board selection process (board select images, n
 ## Directory 22
 
 These are assets from the credits.
+
+## Directory 75
+
+Unknown, most likely a mini game.
+
+| Index | Notes |
+| :---- | :---- |
+| 4 | Cartoon Kid Koopa (64x64) |
+
+## Directory 92
+
+Unknown
+
+| Index | Notes |
+| :---- | :---- |
+| 7 | Cartoon Kid Koopa head shot |
+
