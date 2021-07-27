@@ -1081,6 +1081,31 @@ Contains model/(MTNX) data for Mario
 | 233 | Determined (Facial) |
 | 234 | Determined 2 (Facial) |
 | 235 | Happy blink (Facial) |
+
+## Directory 3
+
+Contains model/animation (.FORM and .MTNX) data for Luigi
+
+## Directory 4
+
+Contains model/animation (.FORM and .MTNX) data for Yoshi
+
+## Directory 5
+
+Contains model/animation (.FORM and .MTNX) data for Wario
+
+## Directory 6
+
+Contains model/animation (.FORM and .MTNX) data for Donkey Kong
+
+## Directory 7
+
+Contains model/animation (.FORM and .MTNX) data for Peach
+
+## Directory 8
+
+Contains model/animation (.FORM and .MTNX) for the other characters
+
 ## Directory 9
 Assets for anything game setup related. Ranging from the Information Center, warp tube setup screens, mini game land, etc.
 
