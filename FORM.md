@@ -23,7 +23,7 @@ The `entry_len` is byte-accurate, but the format will always pad the next `FormE
 | :---------- | :------------- |
 | `FORM`      | Always just a wrapper around a series of entries. |
 | `MODE`      | Unknown |
-| `EFG`       | Unknown |
+| `EFG`       | ZYX rotation? |
 | `OBJ1`      | Objects |
 | `COL1`      | Colors |
 | `MAT1`      | Materials |
