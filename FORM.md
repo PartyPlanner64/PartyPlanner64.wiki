@@ -17,13 +17,13 @@ The `entry_len` is byte-accurate, but the format will always pad the next `FormE
 
 ### Entry Types
 
-`FORM` is always the outer entry that holds multiple entries. These are the known entry types and descriptions (if known).
+`FORM` is always the outer entry that holds multiple entries. These are the known entry types and descriptions, if known.
 
 | Type        | Description    |
 | :---------- | :------------- |
 | `FORM`      | Always just a wrapper around a series of entries. |
 | `MODE`      | Unknown |
-| `EFG`       | Unknown |
+| `EFG`       | Possibly global unique ID. For MP2, player models share same EFG value index 210, others are unconfirmed)|
 | `OBJ1`      | Objects |
 | `COL1`      | Colors |
 | `MAT1`      | Materials |
