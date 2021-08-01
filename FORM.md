@@ -141,7 +141,7 @@ Each face can specify an index to an attribute. Attributes define the behavior o
 
     struct ATR1Entry {
         u16 size;
-        u8 mystery1;
+        u8 mystery1; // Changing from 2A makes model darker?
         s16 mystery2;
         WrappingMode x_behavior;
         WrappingMode y_behavior;
