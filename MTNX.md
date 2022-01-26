@@ -72,6 +72,7 @@ There is a `u8` array of unknown flags. For the below example, all values are 0x
     }
 
 There is an asm jump table located at 0x80039D8C which checks for these values in this order;
+
         enum MTNX_Unknown_Track_Flags {
             0x0D    // default
             0x4E    // mystery
