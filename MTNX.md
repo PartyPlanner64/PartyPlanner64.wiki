@@ -8,7 +8,7 @@ This file format is found exclusively in the main filesystem, both compressed an
 | `0x4`    | `u32 byte_length` (excluding the magic above) |
 | `0x8`    | `u16 track_count` |
 | `0xA`    | `u16 total_keyframes` |
-| `0xC`    | `u32 unknown_offset` |
+| `0xC`    | `u32 unknown_track_flags_offset` |
 | `0x10`   | `u32 keyframes_offset` |
 | `0x14`   | `u32 data_offset` |
 | `0x18`   | `u32 track_offsets[track_count]` (points to `MTNXTrack` below)|
@@ -16,7 +16,7 @@ This file format is found exclusively in the main filesystem, both compressed an
 The remainder of the file is composed of four arrays of data.
 
     struct MNTXBody {
-        u8 unknowns[track_count];
+        u8 unknown_track_flags[track_count];
         u16 keyframes[];
         MTNXKeyframeData data[];
         MTNXTrack tracks[track_count];
@@ -53,9 +53,35 @@ A track associates data with keyframes.
         Z = 0x47
     }
 
-#### Unknown data
+#### Unknown Track Flags
 
-There is a `u8` array of data, need to investigate the purpose.
+There is a `u8` array of unknown flags. For the below example, all values are 0x0D. Setting any of the values to 0x00 will cause the corresponding animation track to be ignored. More information is needed about these flags.
+
+    Struct MTNX Unknown Track Flags {
+    // Mario's Punch (MP2)
+        u8 X position flag       // = 0x0D (model top joint)
+        u8 Y position flag       // =  0x0D (model top joint)
+        u8 Z position flag       // =  0x0D (model top joint)        
+        u8 X rotation flag       // =  0x0D (model top joint)
+        u8 Y rotation flag       // =  0x0D (model top joint)
+        u8 Z rotation flag       // =  0x0D (model top joint)
+        u8 X rotation flag       // =  0x0D (model head)
+        u8 Y rotation flag       // =  0x0D (model head)
+        u8 Z rotation flag       // =  0x0D (model head)   
+        // ... etc
+    }
+
+There is an asm jump table located at 0x80039D8C which checks for these values in this order;
+        enum MTNX unknown track flags {
+            0x0D    // default
+            0x4E    // mystery
+            0x4C    // mystery
+            0x4D    // mystery
+            0x17    // mystery
+            0x4F    // mystery
+            0xXX    // if here, ignore track
+        }
+
 
 #### Keyframes
 
