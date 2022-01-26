@@ -902,9 +902,9 @@ Contains model/(MTNX) data for Mario
 | 55 | Fist pump (MTNX) |
 | 56 | Pulling (MTNX) |
 | 57 | Tight-rope idle (MTNX) |
-| 58 | Tobaggon enter (MTNX) |
-| 59 | Tobaggon idle (MTNX) |
-| 60 | Tobaggon run (MTNX) |
+| 58 | Toboggan enter (MTNX) |
+| 59 | Toboggan idle (MTNX) |
+| 60 | Toboggan run (MTNX) |
 | 61 | Pull rope (MTNX) |
 | 62 | Pulled rope (MTNX) |
 | 63 | Looking around (MTNX) |
@@ -1054,9 +1054,9 @@ Contains model/(MTNX) data for Mario
 | 206 | fail 4 (MTNX) |
 | 207 | fail 5 (MTNX) |
 | 208 | fail 6 (MTNX) |
-| 209 | High poly Mario (FORM) |
-| 210 | Med poly Mario (FORM) |
-| 211 | Low poly Mario (FORM) |
+| 209 | High poly model (FORM) |
+| 210 | Medium poly model (FORM) |
+| 211 | Low poly model data (FORM) |
 | 212 | Low poly Western Land (FORM) |
 | 213 | High poly Western Land (FORM) |
 | 214 | Low poly Pirate Land (FORM) |
@@ -1067,20 +1067,20 @@ Contains model/(MTNX) data for Mario
 | 219 | High poly Space land (FORM) |
 | 220 | Low poly Mystery land (FORM) |
 | 221 | High poly Mystery land (FORM) |
-| 222 | Eyes closed (Facial) |
-| 223 | blink (Facial) |
-| 224 | happy (Facial) |
-| 225 | sad (Facial) |
-| 226 | mad (Facial) |
-| 227 | stressed (Facial) |
-| 228 | hit (Facial) |
-| 229 | Confused (Facial) |
-| 230 | Dead (Facial) |
-| 231 | Sigh (Facial) |
-| 232 | Shock (Facial) |
-| 233 | Determined (Facial) |
-| 234 | Determined 2 (Facial) |
-| 235 | Happy blink (Facial) |
+| 222 | Eyes closed (alternate face) |
+| 223 | blink (alternate image) |
+| 224 | happy (alternate image) |
+| 225 | sad (alternate face image) |
+| 226 | mad (alternate face image) |
+| 227 | stressed (alternate image) |
+| 228 | hit (alternate image) |
+| 229 | Confused (alternate image) |
+| 230 | Dead (alternate image) |
+| 231 | Sigh (alternate image) |
+| 232 | Shock (alternate image) |
+| 233 | Determined (alternate image) |
+| 234 | Determined 2 (alternate image) |
+| 235 | Happy blink (alternate image) |
 
 ## Directory 3
 
