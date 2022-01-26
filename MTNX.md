@@ -71,19 +71,6 @@ There is a `u8` array of unknown flags. For the below example, all values are 0x
         // ... etc
     }
 
-There is an asm jump table located at 0x80039D8C which checks for these values in this order;
-
-        enum MTNX_Unknown_Track_Flags {
-            0x0D    // default
-            0x4E    // mystery
-            0x4C    // mystery
-            0x4D    // mystery
-            0x17    // mystery
-            0x4F    // mystery
-            0xXX    // if here, ignore track
-        }
-
-
 #### Keyframes
 
 The keyframes data contains the keyframe numbers that `MTNXTrack` entries point to. This is simply a buffer of `u16`s, which typically are grouped into bunches of incrementing numbers.
