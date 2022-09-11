@@ -60,6 +60,24 @@ It should contain the title of the board in Mario Party 1 and 2. In Mario Party 
 
 This image should be `226 x 36`. It should be the text portion of your logo for Mario Party 3 logos. The game first shows the board logo, then adds the text on top of it.
 
+#### Board logo (medium)
+(![Mario Party 3 only](http://i.imgur.com/Wyn7gZ4.png))
+
+> Medium-sized logo shown on the pause game screen.
+
+This image should be `150 x 50`. It should resemble the large board logo. 
+
+This image is optional and the game experience is fine if you don't provide it. If you don't provide this image, the game will display a transparent image instead.
+
+#### Board logo (small)
+(![Mario Party 3 only](http://i.imgur.com/Wyn7gZ4.png))
+
+> Small-sized logo shown on the post-game results screen
+
+This image should be `100 x 46`. It should be similar to the small board logo. It is only shown if you press Start after the game ends to view detailed player statistics.
+
+This image is optional and the game experience is fine if you don't provide it. If you don't provide this image, the game will display a transparent image instead.
+
 ### Board select image
 (![Mario Party 1 only](http://i.imgur.com/1MaevC1.png), ![Mario Party 2 only](http://i.imgur.com/mXsckK5.png), ![Mario Party 3 only](http://i.imgur.com/Wyn7gZ4.png))
 
