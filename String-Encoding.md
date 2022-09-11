@@ -140,6 +140,31 @@ Mostly the same (details need to be added).
 | `0x82` | `,` (comma) | |
 | `0x83` | Upside down degree? | |
 | `0x85` | `.` (period) | |
+| `0x91` | `Ä` | |
+| `0x92` | `Ö` | |
+| `0x93` | `Ü` | |
+| `0x94` | `ß` | |
+| `0x95` | `À` | |
+| `0x96` | `Á` | |
+| `0x97` | `È` | |
+| `0x98` | `É` | |
+| `0x99` | `Í` | |
+| `0x9A` | `Ì` | |
+| `0x9B` | `Ó` | |
+| `0x9C` | `Ò` | |
+| `0x9D` | `Ú` | |
+| `0x9E` | `Ù` | |
+| `0x9F` | `Ñ` | |
+| `0xA0` | `0` (larger than normal 0) | |
+| `0xA1` | `1` (larger than normal 1) | |
+| `0xA2` | `2` (larger than normal 2) | |
+| `0xA3` | `3` (larger than normal 3) | |
+| `0xA4` | `4` (larger than normal 4) | |
+| `0xA5` | `5` (larger than normal 5) | |
+| `0xA6` | `6` (larger than normal 6) | |
+| `0xA7` | `7` (larger than normal 7) | |
+| `0xA8` | `8` (larger than normal 8) | |
+| `0xA9` | `9` (larger than normal 9) | |
 | `0xC0` | `“` (start double quote) | |
 | `0xC1` | `”` (end double quote) | |
 | `0xC2` | `!` | |
