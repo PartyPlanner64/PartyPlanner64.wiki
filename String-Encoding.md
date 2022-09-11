@@ -169,4 +169,23 @@ Mostly the same (details need to be added).
 | `0xC1` | `”` (end double quote) | |
 | `0xC2` | `!` | |
 | `0xC3` | `?` | |
+| `0xC4` | `?!` | |
+| `0xC5` | `!!` | |
+| `0xC6` | `¡` | |
+| `0xC7` | `¿` | |
+| `0xD1` | `¿` | |
+| `0xD2` | `â` | |
+| `0xD3` | `ä` | |
+| `0xD4` | `ç` | |
+| `0xD5` | `è` | |
+| `0xD6` | `é` | |
+| `0xD7` | `ê` | |
+| `0xD8` | `ë` | |
+| `0xD9` | `î` | |
+| `0xDA` | `ï` | |
+| `0xDB` | `ô` | |
+| `0xDC` | `ö` | |
+| `0xDD` | `ù` | |
+| `0xDE` | `û` | |
+| `0xDF` | `ü` | |
 | `0xFF` | Show prompt to continue arrow | |
