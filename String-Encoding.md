@@ -173,7 +173,7 @@ Mostly the same (details need to be added).
 | `0xC5` | `!!` | |
 | `0xC6` | `¡` | |
 | `0xC7` | `¿` | |
-| `0xD1` | `¿` | |
+| `0xD1` | `à` | |
 | `0xD2` | `â` | |
 | `0xD3` | `ä` | |
 | `0xD4` | `ç` | |
