@@ -135,11 +135,16 @@ Mostly the same (details need to be added).
 | `0x60` | _nothing_ | |
 | `0x61 - 0x7A` | `a - z` ASCII | |
 | `0x7B` | `:` | |
+| `0x7C` | `%` | |
+| `0x7D` | `•` | |
+| `0x7E` | `&` | |
 | `0x80` | `"` (double quote) | |
 | `0x81` | `°` (degree) | |
 | `0x82` | `,` (comma) | |
 | `0x83` | Upside down degree? | |
+| `0x84` | Upside down _ ? | |
 | `0x85` | `.` (period) | |
+| `0x86` | `_` | |
 | `0x91` | `Ä` | |
 | `0x92` | `Ö` | |
 | `0x93` | `Ü` | |
@@ -188,4 +193,13 @@ Mostly the same (details need to be added).
 | `0xDD` | `ù` | |
 | `0xDE` | `û` | |
 | `0xDF` | `ü` | |
+| `0xE0` | `á` | |
+| `0xE1` | `ì` | |
+| `0xE2` | `í` | |
+| `0xE3` | `ò` | |
+| `0xE4` | `ó` | |
+| `0xE5` | `ú` | |
+| `0xE6` | `ñ` | |
+| `0xFE` | `...` | |
+
 | `0xFF` | Show prompt to continue arrow | |
