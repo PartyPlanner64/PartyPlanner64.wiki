@@ -201,5 +201,4 @@ Mostly the same (details need to be added).
 | `0xE5` | `ú` | |
 | `0xE6` | `ñ` | |
 | `0xFE` | `...` | |
-
 | `0xFF` | Show prompt to continue arrow | |
