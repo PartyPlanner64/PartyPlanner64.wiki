@@ -104,7 +104,10 @@ Mostly the same (details need to be added).
 | `0x14` | Replaced with argument 4 in string format | |
 | `0x15` | Replaced with argument 5 in string format | |
 | `0x16` | End black outline on text | |
-| `0x17 - 0x20` | _unknown / nothing_ | |
+| `0x17 - 0x18` | _unknown / nothing_ | |
+| `0x19` | End color | |
+| `0x1A` | Tab | |
+| `0x1B - 0x20` | _unknown / nothing_ | |
 | `0x21` | A button icon | |
 | `0x22` | B button icon | |
 | `0x23` | C Up button icon | |
