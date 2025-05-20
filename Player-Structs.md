@@ -55,8 +55,8 @@ typedef struct {
 | `18 (0x12)` | `u8` Next space index |
 | `19 (0x13)` | `u8` (chain index?)  |
 | `20 (0x14)` | `u8` (space index?)  |
-| `21 (0x15)` | `u8` (chain index?)  |
-| `22 (0x16)` | `u8` (space index?)  |
+| `21 (0x15)` | `u8` Previous chain index   |
+| `22 (0x16)` | `u8` Previous space index  |
 | `23 (0x17)` | `u8` Flags  |
 | `24 (0x18)` | `u8` Item 1  |
 | `25 (0x19)` | `u8` Item 2  |
